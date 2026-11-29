@@ -42,7 +42,7 @@ export async function POST(req: Request) {
   if (req.method !== "POST") return json(405, { success: false, error: "Method not allowed." });
 
   let createdUserId: string | null = null;
-  let adminClient: ReturnType<typeof createClient> | null = null;
+  let adminClient: ReturnType<typeof createClient<any>> | null = null;
 
   try {
     const authorization = req.headers.get("Authorization");
@@ -58,7 +58,7 @@ export async function POST(req: Request) {
     }
 
     const token = authorization.slice(7).trim();
-    const authClient = createClient(supabaseUrl, anonKey, {
+    const authClient = createClient<any>(supabaseUrl, anonKey, {
       auth: { persistSession: false, autoRefreshToken: false },
       global: { headers: { Authorization: "Bearer " + token } },
     });
@@ -91,7 +91,7 @@ export async function POST(req: Request) {
     if (phone.length > 30) return json(400, { success: false, error: "Phone number must be 30 characters or fewer." });
 
     const redirectTo = resolveRedirectTo(req);
-    adminClient = createClient(supabaseUrl, serviceRoleKey, {
+    adminClient = createClient<any>(supabaseUrl, serviceRoleKey, {
       auth: { persistSession: false, autoRefreshToken: false },
     });
 

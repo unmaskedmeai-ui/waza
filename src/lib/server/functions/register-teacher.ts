@@ -11,7 +11,7 @@ const corsHeaders = {
 const attempts = new Map<string, { count: number; startedAt: number }>();
 const WINDOW_MS = 60 * 60 * 1000;
 const MAX_ATTEMPTS = 5;
-const ALLOWED_SUBJECTS = new Set(["mathematics", "integrated_science", "pre_technical"]);
+const ALLOWED_SUBJECTS = new Set<string>(["mathematics", "integrated_science", "pre_technical"]);
 
 function json(status: number, body: Record<string, unknown>) {
   return new Response(JSON.stringify(body), { status, headers: corsHeaders });
@@ -59,15 +59,15 @@ export async function POST(req: Request) {
   else attempts.set(ip, { ...prior, count: prior.count + 1 });
 
   let createdUserId: string | null = null;
-  let adminClient: ReturnType<typeof createClient> | null = null;
+  let adminClient: ReturnType<typeof createClient<any>> | null = null;
 
   try {
     const body = await req.json();
     const fullName = typeof body.fullName === "string" ? body.fullName.trim().replace(/\s+/g, " ") : "";
     const email = typeof body.email === "string" ? body.email.trim().toLowerCase() : "";
     const phone = typeof body.phone === "string" ? body.phone.trim() : "";
-    const subjects = Array.isArray(body.subjects)
-      ? [...new Set(body.subjects.filter((value: unknown): value is string => typeof value === "string"))]
+    const subjects: string[] = Array.isArray(body.subjects)
+      ? [...new Set<string>(body.subjects.filter((value: unknown): value is string => typeof value === "string"))]
       : [];
 
     if (fullName.length < 2 || fullName.length > 100 || !/^[\p{L}][\p{L} .'-]{0,98}$/u.test(fullName)) {
@@ -88,7 +88,7 @@ export async function POST(req: Request) {
     }
 
     const redirectTo = resolveRedirectTo(req);
-    adminClient = createClient(supabaseUrl, serviceRoleKey, {
+    adminClient = createClient<any>(supabaseUrl, serviceRoleKey, {
       auth: { persistSession: false, autoRefreshToken: false },
     });
 

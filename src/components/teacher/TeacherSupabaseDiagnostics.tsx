@@ -128,7 +128,14 @@ export const TeacherSupabaseDiagnostics: React.FC = () => {
       const start = performance.now();
       const localSources = await loadGrade7CurriculumSources();
       const duration = Math.round(performance.now() - start);
-      const totalConcepts = localSources.reduce((acc, s) => acc + (s.strand?.topics || []).reduce((tAcc: number, t: any) => tAcc + (t.concepts || []).length, 0), 0);
+      const totalConcepts = localSources.reduce<number>((sourceTotal, source) => {
+        const sourceConcepts = source.strand.topics.reduce<number>((topicTotal, topic) => {
+          if (!topic || typeof topic !== 'object') return topicTotal;
+          const concepts = (topic as { concepts?: unknown }).concepts;
+          return topicTotal + (Array.isArray(concepts) ? concepts.length : 0);
+        }, 0);
+        return sourceTotal + sourceConcepts;
+      }, 0);
 
       addLog(
         'Local Statically Bundled Fallback',
