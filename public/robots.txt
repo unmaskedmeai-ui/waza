@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /*?teacherSetup=*
+Disallow: /*?teacherReset=*
+Disallow: /*?registerTeacher=*
+
+Sitemap: https://www.wazaschool.app/sitemap.xml

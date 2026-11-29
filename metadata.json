@@ -1,0 +1,6 @@
+{
+  "name": "WazaSchool - CBE Online Education Platform",
+  "description": "Competency-Based Education (CBE) platform for Grades 7-9 supporting Mathematics, Pre-Technical Studies, and Integrated Science with structured lessons, mastery progression, Waza AI whiteboard, assessments, and school governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

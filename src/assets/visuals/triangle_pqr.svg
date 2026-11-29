@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="100%" height="100%">
+  <rect width="350" height="200" fill="#f8fafc" rx="16" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="175" y="25" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="12" fill="#0f172a">Triangle PQR with Algebraic Sides</text>
+  <polygon points="175,35 60,175 290,175" fill="#fef3c7" stroke="#1e293b" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="175" y="25" text-anchor="middle" font-family="mono" font-bold="true" fill="#0f172a">P</text>
+  <text x="45" y="185" text-anchor="middle" font-family="mono" font-bold="true" fill="#0f172a">Q</text>
+  <text x="305" y="185" text-anchor="middle" font-family="mono" font-bold="true" fill="#0f172a">R</text>
+  <text x="100" y="105" font-family="monospace" font-weight="bold" font-size="11" fill="#78350f">2x + 1</text>
+  <text x="245" y="105" font-family="monospace" font-weight="bold" font-size="11" fill="#78350f">3x - 4</text>
+  <text x="175" y="192" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="11" fill="#1e3a8a">x + 7</text>
+</svg>

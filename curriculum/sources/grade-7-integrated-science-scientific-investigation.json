@@ -1,0 +1,1794 @@
+{
+  "meta": {
+    "schema_version": "2.0.0",
+    "grade": 7,
+    "subject_id": "integrated-science",
+    "subject": "Integrated Science",
+    "curriculum_framework": "Kenyan CBE",
+    "source_key": "grade-7-integrated-science-scientific-investigation",
+    "title": "Grade 7 Integrated Science — Scientific Investigation",
+    "status": "draft_super_admin_review",
+    "approval_status": "draft",
+    "target_score_threshold": 70,
+    "needs_review": true,
+    "suggested_lessons": 42,
+    "notes": [
+      "Aligned to the KICD Grade 7 Integrated Science Curriculum Design, revised 2024.",
+      "Original WazaSchool teaching explanations, worked examples, guided practice, independent exercises and assessment questions are draft learning resources requiring subject-teacher and Super Admin review.",
+      "Visual aids are simplified original teaching diagrams. Teachers should supplement them with approved charts, models, apparatus and safe practical demonstrations.",
+      "No source in this bundle is approved or published."
+    ]
+  },
+  "strand": {
+    "id": "scientific-investigation",
+    "title": "Scientific Investigation",
+    "grade": 7,
+    "topics": [
+      {
+        "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science",
+        "title": "Introduction to Integrated Science",
+        "order": 1,
+        "suggested_lessons": 12,
+        "concepts": [
+          {
+            "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope",
+            "order": 1,
+            "title": "Integrated Science: meaning, branches and scope",
+            "learning_outcomes": [
+              "Explain Integrated Science as the study of the natural and technological world using ideas from biology, chemistry and physics.",
+              "Relate the three branches to familiar events in homes, farms, schools and communities.",
+              "Identify how scientific knowledge supports health, agriculture, industry, transport and careers."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy). Many everyday events involve more than one branch. For example, cooking involves heat transfer (physics) and changes in food materials (chemistry).",
+                  "Science uses careful observation, questions, fair tests, evidence and communication. A scientific explanation should be supported by evidence rather than guesswork."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.worked-example-1",
+                    "question": "A farmer notices that maize seedlings grow poorly in a waterlogged part of a field. Show how biology, chemistry and physics can each contribute to investigating the problem.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar.",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"branches teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><text x=\"320\" y=\"35\" text-anchor=\"middle\" font-size=\"20\" fill=\"#0f172a\">Integrated Science</text><path d=\"M320 48V80M320 80H130V110M320 80V110M320 80H510V110\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\"/><rect x=\"45\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#dbeafe\"/><rect x=\"235\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#dcfce7\"/><rect x=\"425\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#fef3c7\"/><text x=\"130\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#1e3a8a\">Biology</text><text x=\"320\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#166534\">Chemistry</text><text x=\"510\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#92400e\">Physics</text></svg>",
+                        "description": "Original simplified teaching diagram for Integrated Science: meaning, branches and scope. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"branches teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><text x=\"320\" y=\"35\" text-anchor=\"middle\" font-size=\"20\" fill=\"#0f172a\">Integrated Science</text><path d=\"M320 48V80M320 80H130V110M320 80V110M320 80H510V110\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\"/><rect x=\"45\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#dbeafe\"/><rect x=\"235\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#dcfce7\"/><rect x=\"425\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#fef3c7\"/><text x=\"130\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#1e3a8a\">Biology</text><text x=\"320\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#166534\">Chemistry</text><text x=\"510\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#92400e\">Physics</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.practice.q1",
+                    "stem": "Name the three main branches that contribute to Integrated Science.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.practice.q2",
+                    "stem": "Classify the study of bacteria, rusting iron and the motion of a bicycle under the most relevant branch.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.practice.q3",
+                    "stem": "Explain why a question about clean drinking water may require more than one branch of science.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy).  Many everyday events involve more than one branch.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.practice.q4",
+                    "stem": "Give two examples of science improving food production in Kenya.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.practice.q5",
+                    "stem": "Distinguish an observation from an inference using a classroom example.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.exercise.q1",
+                    "stem": "Prepare a table showing five familiar activities and the science branch or branches that help explain each.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy). Many everyday events involve more than one branch. For example, cooking involves heat transfer (physics) and changes in food materials (chemistry). Science uses careful observation, questions, fair tests, evidence and communication. A scientific explanation should be supported by evidence rather than guesswork.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.exercise.q2",
+                    "stem": "Choose a local problem such as food spoilage or soil erosion. Write one investigable question and identify evidence you would collect.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.exercise.q3",
+                    "stem": "Explain how scientific knowledge can help a family make a safer or healthier decision.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy). Many everyday events involve more than one branch. For example, cooking involves heat transfer (physics) and changes in food materials (chemistry). Science uses careful observation, questions, fair tests, evidence and communication. A scientific explanation should be supported by evidence rather than guesswork.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.exercise.q4",
+                    "stem": "Create a simple career chart showing four occupations that use science and the work each performs.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.exercise.q5",
+                    "stem": "Write a short conclusion from a stated observation, ensuring that it does not claim more than the evidence supports.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q1",
+                    "stem": "Define Integrated Science and name its three main contributing branches.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy).",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q2",
+                    "stem": "Explain how biology and chemistry can both help investigate food spoilage.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy). Many everyday events involve more than one branch. For example, cooking involves heat transfer (physics) and changes in food materials (chemistry). Science uses careful observation, questions, fair tests, evidence and communication. A scientific explanation should be supported by evidence rather than guesswork.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q3",
+                    "stem": "A bicycle slows down when its brakes are applied. Identify the branch that explains the force involved and justify your choice.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy). Many everyday events involve more than one branch. For example, cooking involves heat transfer (physics) and changes in food materials (chemistry). Science uses careful observation, questions, fair tests, evidence and communication. A scientific explanation should be supported by evidence rather than guesswork.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q4",
+                    "stem": "State three ways science contributes to health, agriculture or transport in Kenya.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q5",
+                    "stem": "A learner says, 'All science is done only in a laboratory.' Give two reasons why this statement is incorrect.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy).  Many everyday events involve more than one branch.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q6",
+                    "stem": "Distinguish an observation from an inference and provide one example of each.",
+                    "answer": "Biology helps examine seedling growth and roots; chemistry helps test soil nutrients and pH; physics helps investigate water movement, drainage and soil structure. The farmer can compare plants in well-drained and waterlogged plots while keeping other conditions similar. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q7",
+                    "stem": "Describe the steps you would take to investigate whether sunlight affects seedling growth.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy). Many everyday events involve more than one branch. For example, cooking involves heat transfer (physics) and changes in food materials (chemistry). Science uses careful observation, questions, fair tests, evidence and communication. A scientific explanation should be supported by evidence rather than guesswork.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q8",
+                    "stem": "Explain why a scientific conclusion must be based on recorded evidence.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy).  Many everyday events involve more than one branch.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q9",
+                    "stem": "Identify two science-related career pathways and describe one task performed in each.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy). Many everyday events involve more than one branch. For example, cooking involves heat transfer (physics) and changes in food materials (chemistry). Science uses careful observation, questions, fair tests, evidence and communication. A scientific explanation should be supported by evidence rather than guesswork.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.branches-and-scope.assessment.q10",
+                    "stem": "A community wants to improve water quality. Suggest two branches of science and explain the contribution of each.",
+                    "answer": "Integrated Science combines connected ideas from biology (living things), chemistry (materials and their changes) and physics (matter, forces and energy). Many everyday events involve more than one branch. For example, cooking involves heat transfer (physics) and changes in food materials (chemistry). Science uses careful observation, questions, fair tests, evidence and communication. A scientific explanation should be supported by evidence rather than guesswork.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          },
+          {
+            "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life",
+            "order": 2,
+            "title": "Importance and applications of science in daily life",
+            "learning_outcomes": [
+              "Explain how science supports health, agriculture, industry, transport, food and textiles.",
+              "Identify local examples of scientific applications and related career opportunities.",
+              "Communicate the value of science through a locally relevant chart or presentation."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport. Science also helps people evaluate product labels, health information and environmental claims.",
+                  "Scientific work involves many careers: laboratory technologists, nurses, agricultural officers, engineers, meteorologists, environmental scientists and food scientists. Responsible use of science considers safety, evidence and effects on the environment."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.worked-example-1",
+                    "question": "A village experiences frequent stomach illnesses after heavy rain. Explain two science-based actions that could reduce the risk.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance.",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"branches teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><text x=\"320\" y=\"35\" text-anchor=\"middle\" font-size=\"20\" fill=\"#0f172a\">Integrated Science</text><path d=\"M320 48V80M320 80H130V110M320 80V110M320 80H510V110\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\"/><rect x=\"45\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#dbeafe\"/><rect x=\"235\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#dcfce7\"/><rect x=\"425\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#fef3c7\"/><text x=\"130\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#1e3a8a\">Biology</text><text x=\"320\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#166534\">Chemistry</text><text x=\"510\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#92400e\">Physics</text></svg>",
+                        "description": "Original simplified teaching diagram for Importance and applications of science in daily life. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"branches teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><text x=\"320\" y=\"35\" text-anchor=\"middle\" font-size=\"20\" fill=\"#0f172a\">Integrated Science</text><path d=\"M320 48V80M320 80H130V110M320 80V110M320 80H510V110\" stroke=\"#2563eb\" stroke-width=\"4\" fill=\"none\"/><rect x=\"45\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#dbeafe\"/><rect x=\"235\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#dcfce7\"/><rect x=\"425\" y=\"110\" width=\"170\" height=\"70\" rx=\"12\" fill=\"#fef3c7\"/><text x=\"130\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#1e3a8a\">Biology</text><text x=\"320\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#166534\">Chemistry</text><text x=\"510\" y=\"151\" text-anchor=\"middle\" font-size=\"22\" fill=\"#92400e\">Physics</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.practice.q1",
+                    "stem": "Give two examples of science used in agriculture.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.practice.q2",
+                    "stem": "Explain how refrigeration helps preserve food.",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport. Science also helps people evaluate product labels, health information and environmental claims. Scientific work involves many careers: laboratory technologists, nurses, agricultural officers, engineers, meteorologists, environmental scientists and food scientists. Responsible use of science considers safety, evidence and effects on the environment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.practice.q3",
+                    "stem": "Name one scientific application in transport and describe its benefit.",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport. Science also helps people evaluate product labels, health information and environmental claims. Scientific work involves many careers: laboratory technologists, nurses, agricultural officers, engineers, meteorologists, environmental scientists and food scientists. Responsible use of science considers safety, evidence and effects on the environment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.practice.q4",
+                    "stem": "Why should people check instructions and safety labels on household products?",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport.  Science also helps people evaluate product labels, health information and environmental claims.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.practice.q5",
+                    "stem": "Identify one science career that helps protect the environment.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.exercise.q1",
+                    "stem": "Interview a family member about one way science has changed their daily work and summarise the response.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.exercise.q2",
+                    "stem": "Design a poster showing three safe-water practices and the scientific reason for each.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.exercise.q3",
+                    "stem": "Compare two food-preservation methods and state one advantage of each.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.exercise.q4",
+                    "stem": "Research one local science-related occupation and present its tools, tasks and community contribution.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.exercise.q5",
+                    "stem": "Write a paragraph explaining why scientific claims should be checked against reliable evidence.",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport.  Science also helps people evaluate product labels, health information and environmental claims.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q1",
+                    "stem": "Describe three ways science improves quality of life in a community.",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport. Science also helps people evaluate product labels, health information and environmental claims. Scientific work involves many careers: laboratory technologists, nurses, agricultural officers, engineers, meteorologists, environmental scientists and food scientists. Responsible use of science considers safety, evidence and effects on the environment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q2",
+                    "stem": "Explain how scientific knowledge is used to reduce the spread of infectious disease.",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport. Science also helps people evaluate product labels, health information and environmental claims. Scientific work involves many careers: laboratory technologists, nurses, agricultural officers, engineers, meteorologists, environmental scientists and food scientists. Responsible use of science considers safety, evidence and effects on the environment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q3",
+                    "stem": "Compare refrigeration and drying as methods of food preservation.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q4",
+                    "stem": "State two ways science contributes to textile production or industry.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q5",
+                    "stem": "A product label gives quantity, ingredients and safety instructions. Explain why each type of information matters.",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport.  Science also helps people evaluate product labels, health information and environmental claims.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q6",
+                    "stem": "Name two science-related careers and the problems each helps solve.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q7",
+                    "stem": "Suggest a scientific approach to reducing post-harvest losses among small-scale farmers.",
+                    "answer": "The community can protect water sources from runoff and use an approved treatment method such as boiling or correctly dosed water disinfection. It should also store treated water in clean, covered containers and seek public-health guidance. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q8",
+                    "stem": "Explain one positive and one possible environmental effect of electricity generation.",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport. Science also helps people evaluate product labels, health information and environmental claims. Scientific work involves many careers: laboratory technologists, nurses, agricultural officers, engineers, meteorologists, environmental scientists and food scientists. Responsible use of science considers safety, evidence and effects on the environment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q9",
+                    "stem": "Describe how science supports safer transport.",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport. Science also helps people evaluate product labels, health information and environmental claims. Scientific work involves many careers: laboratory technologists, nurses, agricultural officers, engineers, meteorologists, environmental scientists and food scientists. Responsible use of science considers safety, evidence and effects on the environment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.scientific-investigation.introduction-to-integrated-science.science-in-daily-life.assessment.q10",
+                    "stem": "Explain why a community should rely on evidence when evaluating a health claim.",
+                    "answer": "Scientific ideas are used in safe water treatment, vaccination, crop improvement, food preservation, construction materials, electricity generation and transport.  Science also helps people evaluate product labels, health information and environmental claims.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          }
+        ]
+      },
+      {
+        "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety",
+        "title": "Laboratory Safety",
+        "order": 2,
+        "suggested_lessons": 14,
+        "concepts": [
+          {
+            "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols",
+            "order": 1,
+            "title": "Laboratory hazards, hazard symbols and risk prevention",
+            "learning_outcomes": [
+              "Identify common laboratory hazards and symbols for flammable, corrosive, toxic, carcinogenic and radioactive substances.",
+              "Explain how unsafe handling, poor storage and careless behaviour can cause accidents.",
+              "Select preventive measures and appropriate personal protective equipment."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "A hazard is something that can cause harm; risk is the likelihood and seriousness of harm occurring. Common laboratory hazards include flames, hot equipment, broken glass, corrosive liquids, toxic substances and electrical equipment.",
+                  "Hazard labels communicate danger. Flammable materials can catch fire; corrosive substances damage skin or materials; toxic substances can poison; carcinogenic substances may cause cancer; radioactive sources emit ionising radiation. Never touch, taste or directly smell an unknown substance. Follow the teacher's instructions, wear suitable protection and report spills immediately."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.worked-example-1",
+                    "question": "A bottle carries a corrosive hazard label. What does the label mean and what precautions should a learner take?",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately.",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"hazard teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><g transform=\"translate(95 45)\"><path d=\"M55 0L110 100H0Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"7\"/><text x=\"55\" y=\"74\" text-anchor=\"middle\" font-size=\"54\" fill=\"#991b1b\">!</text></g><text x=\"245\" y=\"95\" font-size=\"26\" fill=\"#0f172a\">Read the label</text><text x=\"245\" y=\"135\" font-size=\"20\" fill=\"#334155\">Identify hazard • assess risk</text><text x=\"245\" y=\"170\" font-size=\"20\" fill=\"#334155\">Follow controls • report danger</text></svg>",
+                        "description": "Original simplified teaching diagram for Laboratory hazards, hazard symbols and risk prevention. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"hazard teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><g transform=\"translate(95 45)\"><path d=\"M55 0L110 100H0Z\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"7\"/><text x=\"55\" y=\"74\" text-anchor=\"middle\" font-size=\"54\" fill=\"#991b1b\">!</text></g><text x=\"245\" y=\"95\" font-size=\"26\" fill=\"#0f172a\">Read the label</text><text x=\"245\" y=\"135\" font-size=\"20\" fill=\"#334155\">Identify hazard • assess risk</text><text x=\"245\" y=\"170\" font-size=\"20\" fill=\"#334155\">Follow controls • report danger</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.practice.q1",
+                    "stem": "Define hazard and risk, showing how they differ.",
+                    "answer": "A hazard is something that can cause harm; risk is the likelihood and seriousness of harm occurring.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.practice.q2",
+                    "stem": "What danger is indicated by a flame hazard symbol?",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.practice.q3",
+                    "stem": "State two precautions when handling a substance labelled corrosive.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.practice.q4",
+                    "stem": "Why should learners never taste laboratory chemicals?",
+                    "answer": "A hazard is something that can cause harm; risk is the likelihood and seriousness of harm occurring.  Common laboratory hazards include flames, hot equipment, broken glass, corrosive liquids, toxic substances and electrical equipment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.practice.q5",
+                    "stem": "Name two items of personal protective equipment and state their purpose.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.exercise.q1",
+                    "stem": "Draw and label five common laboratory hazard symbols with a short explanation of each.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.exercise.q2",
+                    "stem": "Inspect a teacher-approved laboratory scenario and list three hazards and the control measure for each.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.exercise.q3",
+                    "stem": "Prepare a short safety briefing for a learner entering the laboratory for the first time.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.exercise.q4",
+                    "stem": "Explain how safe storage reduces risks from flammable and corrosive substances.",
+                    "answer": "A hazard is something that can cause harm; risk is the likelihood and seriousness of harm occurring. Common laboratory hazards include flames, hot equipment, broken glass, corrosive liquids, toxic substances and electrical equipment. Hazard labels communicate danger. Flammable materials can catch fire; corrosive substances damage skin or materials; toxic substances can poison; carcinogenic substances may cause cancer; radioactive sources emit ionising radiation. Never touch, taste or directly smell an unknown substance. Follow the teacher's instructions, wear suitable protection and report spills immediately.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.exercise.q5",
+                    "stem": "Create a checklist for safe movement, handling and storage of glassware.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q1",
+                    "stem": "Differentiate between a hazard and a risk using a laboratory example.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q2",
+                    "stem": "Identify the hazards represented by flammable, corrosive and toxic labels.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q3",
+                    "stem": "Explain why carcinogenic substances require strict handling controls.",
+                    "answer": "A hazard is something that can cause harm; risk is the likelihood and seriousness of harm occurring.  Common laboratory hazards include flames, hot equipment, broken glass, corrosive liquids, toxic substances and electrical equipment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q4",
+                    "stem": "State four general rules that should be followed before starting a practical activity.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q5",
+                    "stem": "A learner finds an unlabelled bottle. Describe the safe action to take.",
+                    "answer": "A hazard is something that can cause harm; risk is the likelihood and seriousness of harm occurring. Common laboratory hazards include flames, hot equipment, broken glass, corrosive liquids, toxic substances and electrical equipment. Hazard labels communicate danger. Flammable materials can catch fire; corrosive substances damage skin or materials; toxic substances can poison; carcinogenic substances may cause cancer; radioactive sources emit ionising radiation. Never touch, taste or directly smell an unknown substance. Follow the teacher's instructions, wear suitable protection and report spills immediately.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q6",
+                    "stem": "Explain why food and drink must not be consumed in a laboratory.",
+                    "answer": "A hazard is something that can cause harm; risk is the likelihood and seriousness of harm occurring.  Common laboratory hazards include flames, hot equipment, broken glass, corrosive liquids, toxic substances and electrical equipment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q7",
+                    "stem": "State two reasons for wearing safety goggles during practical work.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q8",
+                    "stem": "Describe how broken glass should be reported and handled safely.",
+                    "answer": "A hazard is something that can cause harm; risk is the likelihood and seriousness of harm occurring. Common laboratory hazards include flames, hot equipment, broken glass, corrosive liquids, toxic substances and electrical equipment. Hazard labels communicate danger. Flammable materials can catch fire; corrosive substances damage skin or materials; toxic substances can poison; carcinogenic substances may cause cancer; radioactive sources emit ionising radiation. Never touch, taste or directly smell an unknown substance. Follow the teacher's instructions, wear suitable protection and report spills immediately.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q9",
+                    "stem": "Explain why chemicals should be stored in labelled, appropriate containers.",
+                    "answer": "A hazard is something that can cause harm; risk is the likelihood and seriousness of harm occurring.  Common laboratory hazards include flames, hot equipment, broken glass, corrosive liquids, toxic substances and electrical equipment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.hazards-and-symbols.assessment.q10",
+                    "stem": "A class is using a flame and a flammable liquid is nearby. Identify the risk and state a safer arrangement.",
+                    "answer": "The substance can damage skin, eyes or materials. The learner should not handle it without explicit teacher supervision, use the specified eye and hand protection, keep it away from skin and eyes, and report any spill immediately. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          },
+          {
+            "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid",
+            "order": 2,
+            "title": "Common laboratory accidents, first aid and emergency response",
+            "learning_outcomes": [
+              "Explain common causes of burns, scalds, cuts and accidental ingestion of harmful substances.",
+              "Describe immediate first-aid responses and the importance of seeking qualified help.",
+              "Demonstrate safe reporting and emergency procedures through supervised role-play."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions. Prevention is always better than treatment. Learners must alert the teacher immediately when an accident occurs.",
+                  "For a minor thermal burn or scald, move away from the source and cool the affected area under cool running water for about 20 minutes; do not apply ice, oils or creams. For a cut, alert the teacher; a clean dressing and gentle pressure may help control bleeding. If a harmful substance is swallowed, do not induce vomiting or give a home remedy: alert the teacher and seek urgent professional or poison-centre advice. Follow the product safety instructions."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.worked-example-1",
+                    "question": "During a practical, a learner splashes a laboratory liquid onto their hand. What should nearby learners do first?",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances.",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"firstaid teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><rect x=\"65\" y=\"65\" width=\"120\" height=\"110\" rx=\"12\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M125 85V155M90 120H160\" stroke=\"#dc2626\" stroke-width=\"16\"/><path d=\"M235 120H565\" stroke=\"#2563eb\" stroke-width=\"5\"/><path d=\"M545 100L570 120L545 140\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-size=\"20\" fill=\"#0f172a\">Stop • alert teacher • follow instructions</text></svg>",
+                        "description": "Original simplified teaching diagram for Common laboratory accidents, first aid and emergency response. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"firstaid teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><rect x=\"65\" y=\"65\" width=\"120\" height=\"110\" rx=\"12\" fill=\"#fee2e2\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M125 85V155M90 120H160\" stroke=\"#dc2626\" stroke-width=\"16\"/><path d=\"M235 120H565\" stroke=\"#2563eb\" stroke-width=\"5\"/><path d=\"M545 100L570 120L545 140\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"5\"/><text x=\"400\" y=\"85\" text-anchor=\"middle\" font-size=\"20\" fill=\"#0f172a\">Stop • alert teacher • follow instructions</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.practice.q1",
+                    "stem": "State two common causes of laboratory cuts.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.practice.q2",
+                    "stem": "What is the immediate first-aid response for a minor thermal burn?",
+                    "answer": "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.practice.q3",
+                    "stem": "Why should a learner not induce vomiting after swallowing an unknown chemical?",
+                    "answer": "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions.  Prevention is always better than treatment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.practice.q4",
+                    "stem": "Who must be informed immediately when an accident occurs?",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.practice.q5",
+                    "stem": "Give two actions that can prevent accidents during heating.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.exercise.q1",
+                    "stem": "Role-play reporting a laboratory accident clearly, including what happened, where and what substance or equipment was involved.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.exercise.q2",
+                    "stem": "Prepare a flow chart showing the response to a cut, burn and accidental chemical ingestion.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.exercise.q3",
+                    "stem": "Identify unsafe actions in a scenario involving a learner heating a test tube and rewrite them safely.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.exercise.q4",
+                    "stem": "Explain why first-aid procedures must be practised with a qualified teacher rather than improvised.",
+                    "answer": "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions.  Prevention is always better than treatment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.exercise.q5",
+                    "stem": "Create a classroom emergency checklist that includes reporting, evacuation and access to first-aid equipment.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q1",
+                    "stem": "List four behaviours that can lead to laboratory accidents.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q2",
+                    "stem": "Describe the immediate response to a minor burn or scald.",
+                    "answer": "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions. Prevention is always better than treatment. Learners must alert the teacher immediately when an accident occurs. For a minor thermal burn or scald, move away from the source and cool the affected area under cool running water for about 20 minutes; do not apply ice, oils or creams. For a cut, alert the teacher; a clean dressing and gentle pressure may help control bleeding. If a harmful substance is swallowed, do not induce vomiting or give a home remedy: alert the teacher and seek urgent professional or poison-centre advice. Follow the product safety instructions.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q3",
+                    "stem": "Explain why ice, oils or creams should not be applied to a fresh thermal burn as first aid.",
+                    "answer": "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions.  Prevention is always better than treatment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q4",
+                    "stem": "State the safe response when a learner swallows a harmful laboratory substance.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q5",
+                    "stem": "Describe how to respond to a small cut caused by broken glass.",
+                    "answer": "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions. Prevention is always better than treatment. Learners must alert the teacher immediately when an accident occurs. For a minor thermal burn or scald, move away from the source and cool the affected area under cool running water for about 20 minutes; do not apply ice, oils or creams. For a cut, alert the teacher; a clean dressing and gentle pressure may help control bleeding. If a harmful substance is swallowed, do not induce vomiting or give a home remedy: alert the teacher and seek urgent professional or poison-centre advice. Follow the product safety instructions.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q6",
+                    "stem": "Explain why the teacher must be informed immediately after an accident.",
+                    "answer": "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions.  Prevention is always better than treatment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q7",
+                    "stem": "Give three precautions for heating liquids in a test tube.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q8",
+                    "stem": "A chemical splashes into a learner's eyes. State the immediate safe response and who should supervise it.",
+                    "answer": "Stop the activity, alert the teacher immediately and follow the substance-specific safety instructions. If the substance is on skin, use the designated safety wash or running water as directed by the teacher and continue rinsing while help is arranged. Do not guess the chemical or apply neutralising substances. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q9",
+                    "stem": "Explain why learners should not attempt to neutralise an unknown chemical spill.",
+                    "answer": "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions.  Prevention is always better than treatment.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-safety.accidents-first-aid.assessment.q10",
+                    "stem": "Describe two ways a class can reduce the likelihood of laboratory accidents.",
+                    "answer": "Accidents may result from rushing, horseplay, incorrect heating, broken glass or ignoring instructions. Prevention is always better than treatment. Learners must alert the teacher immediately when an accident occurs. For a minor thermal burn or scald, move away from the source and cool the affected area under cool running water for about 20 minutes; do not apply ice, oils or creams. For a cut, alert the teacher; a clean dressing and gentle pressure may help control bleeding. If a harmful substance is swallowed, do not induce vomiting or give a home remedy: alert the teacher and seek urgent professional or poison-centre advice. Follow the product safety instructions.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          }
+        ]
+      },
+      {
+        "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments",
+        "title": "Laboratory Apparatus and Instruments",
+        "order": 3,
+        "suggested_lessons": 16,
+        "concepts": [
+          {
+            "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills",
+            "order": 1,
+            "title": "Basic science process skills",
+            "learning_outcomes": [
+              "Describe manipulative, observation, measurement, classification, prediction, communication and conclusion skills.",
+              "Use evidence to make a simple prediction and draw a conclusion from an investigation.",
+              "Record observations clearly using tables, diagrams and appropriate units."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Science process skills help learners investigate questions systematically. Observation uses senses or instruments to gather information; measurement assigns numbers and units; classification groups objects by shared properties; prediction states an expected outcome based on evidence.",
+                  "A fair investigation changes one factor at a time while keeping other relevant factors controlled. Results should be recorded honestly, communicated clearly and used to form a conclusion that answers the question."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.worked-example-1",
+                    "question": "A learner compares how quickly equal amounts of water evaporate in sunlight and in shade. Identify the independent variable, dependent variable and two controlled variables.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions).",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"process teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><rect x=\"35\" y=\"80\" width=\"130\" height=\"75\" rx=\"10\" fill=\"#dbeafe\"/><rect x=\"255\" y=\"80\" width=\"130\" height=\"75\" rx=\"10\" fill=\"#dcfce7\"/><rect x=\"475\" y=\"80\" width=\"130\" height=\"75\" rx=\"10\" fill=\"#fef3c7\"/><path d=\"M165 118H245M235 105L250 118L235 131M385 118H465M455 105L470 118L455 131\" stroke=\"#334155\" stroke-width=\"4\" fill=\"none\"/><text x=\"100\" y=\"125\" text-anchor=\"middle\" font-size=\"19\">Observe</text><text x=\"320\" y=\"125\" text-anchor=\"middle\" font-size=\"19\">Measure</text><text x=\"540\" y=\"125\" text-anchor=\"middle\" font-size=\"19\">Conclude</text></svg>",
+                        "description": "Original simplified teaching diagram for Basic science process skills. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"process teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><rect x=\"35\" y=\"80\" width=\"130\" height=\"75\" rx=\"10\" fill=\"#dbeafe\"/><rect x=\"255\" y=\"80\" width=\"130\" height=\"75\" rx=\"10\" fill=\"#dcfce7\"/><rect x=\"475\" y=\"80\" width=\"130\" height=\"75\" rx=\"10\" fill=\"#fef3c7\"/><path d=\"M165 118H245M235 105L250 118L235 131M385 118H465M455 105L470 118L455 131\" stroke=\"#334155\" stroke-width=\"4\" fill=\"none\"/><text x=\"100\" y=\"125\" text-anchor=\"middle\" font-size=\"19\">Observe</text><text x=\"320\" y=\"125\" text-anchor=\"middle\" font-size=\"19\">Measure</text><text x=\"540\" y=\"125\" text-anchor=\"middle\" font-size=\"19\">Conclude</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.practice.q1",
+                    "stem": "What is observation in science?",
+                    "answer": "Science process skills help learners investigate questions systematically.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.practice.q2",
+                    "stem": "Differentiate measurement from prediction.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.practice.q3",
+                    "stem": "Why should an investigation change only one independent variable at a time?",
+                    "answer": "Science process skills help learners investigate questions systematically.  Observation uses senses or instruments to gather information; measurement assigns numbers and units; classification groups objects by shared properties; prediction states an expected outcome based on evidence.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.practice.q4",
+                    "stem": "Give one example of classifying materials by a shared property.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.practice.q5",
+                    "stem": "What should a conclusion be based on?",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.exercise.q1",
+                    "stem": "Plan a fair test to compare how quickly ice melts in two locations, identifying variables and recording intervals.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.exercise.q2",
+                    "stem": "Classify a set of classroom objects by material and one physical property.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.exercise.q3",
+                    "stem": "Record five observations of a safe specimen using precise descriptive language.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.exercise.q4",
+                    "stem": "Create a results table with headings and units for a simple measurement activity.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.exercise.q5",
+                    "stem": "Write a conclusion from a small set of supplied results and identify one limitation.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q1",
+                    "stem": "Define observation and give an example that does not involve an inference.",
+                    "answer": "Science process skills help learners investigate questions systematically.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q2",
+                    "stem": "Explain the difference between an independent and a dependent variable.",
+                    "answer": "Science process skills help learners investigate questions systematically. Observation uses senses or instruments to gather information; measurement assigns numbers and units; classification groups objects by shared properties; prediction states an expected outcome based on evidence. A fair investigation changes one factor at a time while keeping other relevant factors controlled. Results should be recorded honestly, communicated clearly and used to form a conclusion that answers the question.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q3",
+                    "stem": "Identify two controlled variables in an investigation of plant growth under different light conditions.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q4",
+                    "stem": "Describe how classification helps scientists organise information.",
+                    "answer": "Science process skills help learners investigate questions systematically. Observation uses senses or instruments to gather information; measurement assigns numbers and units; classification groups objects by shared properties; prediction states an expected outcome based on evidence. A fair investigation changes one factor at a time while keeping other relevant factors controlled. Results should be recorded honestly, communicated clearly and used to form a conclusion that answers the question.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q5",
+                    "stem": "Why is it important to repeat measurements when practical?",
+                    "answer": "Science process skills help learners investigate questions systematically.  Observation uses senses or instruments to gather information; measurement assigns numbers and units; classification groups objects by shared properties; prediction states an expected outcome based on evidence.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q6",
+                    "stem": "A learner predicts that a longer ramp makes a toy car travel farther. State what evidence could support or reject the prediction.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q7",
+                    "stem": "Explain why data should be recorded immediately during an investigation.",
+                    "answer": "Science process skills help learners investigate questions systematically.  Observation uses senses or instruments to gather information; measurement assigns numbers and units; classification groups objects by shared properties; prediction states an expected outcome based on evidence.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q8",
+                    "stem": "Describe two ways to communicate scientific findings clearly.",
+                    "answer": "Science process skills help learners investigate questions systematically. Observation uses senses or instruments to gather information; measurement assigns numbers and units; classification groups objects by shared properties; prediction states an expected outcome based on evidence. A fair investigation changes one factor at a time while keeping other relevant factors controlled. Results should be recorded honestly, communicated clearly and used to form a conclusion that answers the question.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q9",
+                    "stem": "What makes a conclusion valid in relation to an investigation question?",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.science-process-skills.assessment.q10",
+                    "stem": "Design a simple fair test to compare the absorbency of two paper towels.",
+                    "answer": "Independent variable: location/light exposure. Dependent variable: amount of water evaporated or time taken. Controlled variables: starting volume of water and container size/type (also measurement interval and starting conditions). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          },
+          {
+            "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units",
+            "order": 2,
+            "title": "Laboratory apparatus, microscope and SI units",
+            "learning_outcomes": [
+              "Select and care for apparatus used to measure length, mass, time, temperature and volume and for heating.",
+              "Identify the main parts and safe use of a light microscope and Bunsen burner.",
+              "Use SI base and derived units for length, mass, time, temperature, current, amount of substance, luminous intensity, area, volume, speed and density."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Common apparatus include a metre rule (length), balance (mass), stopwatch (time), thermometer (temperature), measuring cylinder (liquid volume), beaker and flask (holding/mixing), tripod and gauze (supporting heating), and microscope (viewing small specimens). Read scales at eye level and record the correct unit.",
+                  "A light microscope includes an eyepiece, objective lenses, stage, clips, light source or mirror, coarse and fine adjustment knobs and arm/base. Carry it with two hands, begin with the lowest-power objective and use the fine adjustment carefully. A Bunsen burner has a base, barrel, air hole/collar and gas inlet; it is lit and adjusted only under teacher supervision.",
+                  "SI base units include metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol) and candela (cd). Common derived units include square metre (m²), cubic metre (m³), metre per second (m/s) and kilogram per cubic metre (kg/m³)."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.worked-example-1",
+                    "question": "A rectangular block is 5 cm long, 2 cm wide and 3 cm high. Calculate its volume in cm³ and convert it to m³.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³).",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"apparatus teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><path d=\"M100 55H180M120 55V155H160V55\" stroke=\"#2563eb\" stroke-width=\"5\" fill=\"none\"/><path d=\"M120 110H160\" stroke=\"#0ea5e9\" stroke-width=\"5\"/><text x=\"140\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Cylinder</text><circle cx=\"330\" cy=\"115\" r=\"55\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><path d=\"M330 60V170M275 115H385\" stroke=\"#2563eb\" stroke-width=\"4\"/><text x=\"330\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Microscope field</text><rect x=\"475\" y=\"75\" width=\"90\" height=\"80\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><text x=\"520\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Balance</text></svg>",
+                        "description": "Original simplified teaching diagram for Laboratory apparatus, microscope and SI units. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"apparatus teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><path d=\"M100 55H180M120 55V155H160V55\" stroke=\"#2563eb\" stroke-width=\"5\" fill=\"none\"/><path d=\"M120 110H160\" stroke=\"#0ea5e9\" stroke-width=\"5\"/><text x=\"140\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Cylinder</text><circle cx=\"330\" cy=\"115\" r=\"55\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"5\"/><path d=\"M330 60V170M275 115H385\" stroke=\"#2563eb\" stroke-width=\"4\"/><text x=\"330\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Microscope field</text><rect x=\"475\" y=\"75\" width=\"90\" height=\"80\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><text x=\"520\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Balance</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.practice.q1",
+                    "stem": "Which instrument is most suitable for measuring the mass of a small stone?",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.practice.q2",
+                    "stem": "Why should a measuring cylinder be read at eye level?",
+                    "answer": "Common apparatus include a metre rule (length), balance (mass), stopwatch (time), thermometer (temperature), measuring cylinder (liquid volume), beaker and flask (holding/mixing), tripod and gauze (supporting heating), and microscope (viewing small specimens).  Read scales at eye level and record the correct unit.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.practice.q3",
+                    "stem": "Name two parts of a light microscope and state their functions.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.practice.q4",
+                    "stem": "State the SI unit for time and temperature.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.practice.q5",
+                    "stem": "Calculate the area of a rectangle 4 m long and 3 m wide.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.exercise.q1",
+                    "stem": "Prepare a labelled diagram of a light microscope and describe how to carry it safely.",
+                    "answer": "Common apparatus include a metre rule (length), balance (mass), stopwatch (time), thermometer (temperature), measuring cylinder (liquid volume), beaker and flask (holding/mixing), tripod and gauze (supporting heating), and microscope (viewing small specimens). Read scales at eye level and record the correct unit. A light microscope includes an eyepiece, objective lenses, stage, clips, light source or mirror, coarse and fine adjustment knobs and arm/base. Carry it with two hands, begin with the lowest-power objective and use the fine adjustment carefully. A Bunsen burner has a base, barrel, air hole/collar and gas inlet; it is lit and adjusted only under teacher supervision. SI base units include metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol) and candela (cd). Common derived units include square metre (m²), cubic metre (m³), metre per second (m/s) and kilogram per cubic metre (kg/m³).",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.exercise.q2",
+                    "stem": "Measure the length, mass and volume of teacher-approved objects and record each result with its unit.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.exercise.q3",
+                    "stem": "Calculate the volume of a cuboid measuring 8 cm × 3 cm × 2 cm.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.exercise.q4",
+                    "stem": "Explain the safe lighting and shutdown sequence for a Bunsen burner under teacher supervision.",
+                    "answer": "Common apparatus include a metre rule (length), balance (mass), stopwatch (time), thermometer (temperature), measuring cylinder (liquid volume), beaker and flask (holding/mixing), tripod and gauze (supporting heating), and microscope (viewing small specimens). Read scales at eye level and record the correct unit. A light microscope includes an eyepiece, objective lenses, stage, clips, light source or mirror, coarse and fine adjustment knobs and arm/base. Carry it with two hands, begin with the lowest-power objective and use the fine adjustment carefully. A Bunsen burner has a base, barrel, air hole/collar and gas inlet; it is lit and adjusted only under teacher supervision. SI base units include metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol) and candela (cd). Common derived units include square metre (m²), cubic metre (m³), metre per second (m/s) and kilogram per cubic metre (kg/m³).",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.exercise.q5",
+                    "stem": "Make a reference table of seven SI base quantities and four derived quantities with their units.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q1",
+                    "stem": "Match a metre rule, balance, stopwatch, thermometer and measuring cylinder to the quantity each measures.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q2",
+                    "stem": "Explain why a measurement without a unit is incomplete.",
+                    "answer": "Common apparatus include a metre rule (length), balance (mass), stopwatch (time), thermometer (temperature), measuring cylinder (liquid volume), beaker and flask (holding/mixing), tripod and gauze (supporting heating), and microscope (viewing small specimens).  Read scales at eye level and record the correct unit.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q3",
+                    "stem": "Name four parts of a light microscope and state their functions.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q4",
+                    "stem": "Describe two rules for caring for a microscope.",
+                    "answer": "Common apparatus include a metre rule (length), balance (mass), stopwatch (time), thermometer (temperature), measuring cylinder (liquid volume), beaker and flask (holding/mixing), tripod and gauze (supporting heating), and microscope (viewing small specimens). Read scales at eye level and record the correct unit. A light microscope includes an eyepiece, objective lenses, stage, clips, light source or mirror, coarse and fine adjustment knobs and arm/base. Carry it with two hands, begin with the lowest-power objective and use the fine adjustment carefully. A Bunsen burner has a base, barrel, air hole/collar and gas inlet; it is lit and adjusted only under teacher supervision. SI base units include metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol) and candela (cd). Common derived units include square metre (m²), cubic metre (m³), metre per second (m/s) and kilogram per cubic metre (kg/m³).",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q5",
+                    "stem": "Identify the base SI units for length, mass, time, electric current and temperature.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q6",
+                    "stem": "A learner measures 250 mL of water. Express this volume in litres.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q7",
+                    "stem": "Calculate the area of a rectangular surface 2.5 m by 1.2 m.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q8",
+                    "stem": "A runner covers 100 m in 20 s. Calculate the average speed in m/s.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q9",
+                    "stem": "A sample has a mass of 60 g and volume of 20 cm³. Calculate its density in g/cm³.",
+                    "answer": "Volume = length × width × height = 5 × 2 × 3 = 30 cm³. Since 1 cm³ = 0.000001 m³, 30 cm³ = 0.00003 m³ (3.0 × 10⁻⁵ m³). A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.scientific-investigation.laboratory-apparatus-and-instruments.apparatus-si-units.assessment.q10",
+                    "stem": "Explain why consumers should check quantity and unit information on product labels.",
+                    "answer": "Common apparatus include a metre rule (length), balance (mass), stopwatch (time), thermometer (temperature), measuring cylinder (liquid volume), beaker and flask (holding/mixing), tripod and gauze (supporting heating), and microscope (viewing small specimens).  Read scales at eye level and record the correct unit.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          }
+        ]
+      }
+    ]
+  }
+}

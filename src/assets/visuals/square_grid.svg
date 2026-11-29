@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="100%" height="100%">
+  <rect width="300" height="220" fill="#f8fafc" rx="16" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="150" y="28" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="13" fill="#0f172a">8 × 8 Square Grid (Area = 64)</text>
+  <g transform="translate(70, 45)">
+    <rect width="160" height="160" fill="#fef3c7" stroke="#d97706" stroke-width="3" rx="4"/>
+    <path d="M 0 20 H 160 M 0 40 H 160 M 0 60 H 160 M 0 80 H 160 M 0 100 H 160 M 0 120 H 160 M 0 140 H 160" stroke="#fcd34d" stroke-width="1"/>
+    <path d="M 20 0 V 160 M 40 0 V 160 M 60 0 V 160 M 80 0 V 160 M 100 0 V 160 M 120 0 V 160 M 140 0 V 160" stroke="#fcd34d" stroke-width="1"/>
+  </g>
+</svg>

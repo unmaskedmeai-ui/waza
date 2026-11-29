@@ -1,0 +1,1545 @@
+{
+  "meta": {
+    "schema_version": "2.0.0",
+    "grade": 7,
+    "subject_id": "integrated-science",
+    "subject": "Integrated Science",
+    "curriculum_framework": "Kenyan CBE",
+    "source_key": "grade-7-integrated-science-force-and-energy",
+    "title": "Grade 7 Integrated Science — Force and Energy",
+    "status": "draft_super_admin_review",
+    "approval_status": "draft",
+    "target_score_threshold": 70,
+    "needs_review": true,
+    "suggested_lessons": 34,
+    "notes": [
+      "Aligned to the KICD Grade 7 Integrated Science Curriculum Design, revised 2024.",
+      "Includes Electrical Energy and Magnetism with worked examples, 5 guided practice items, 5 independent exercises and 10 assessment items per concept.",
+      "Original visual aids are simplified diagrams for learning and require teacher explanation.",
+      "All materials remain draft for subject-teacher and Super Admin review; no learner publication is authorised."
+    ]
+  },
+  "strand": {
+    "id": "force-and-energy",
+    "title": "Force and Energy",
+    "grade": 7,
+    "topics": [
+      {
+        "id": "grade-7-integrated-science.force-and-energy.electrical-energy",
+        "title": "Electrical Energy",
+        "order": 1,
+        "suggested_lessons": 18,
+        "concepts": [
+          {
+            "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity",
+            "order": 1,
+            "title": "Sources and uses of electricity",
+            "learning_outcomes": [
+              "Explain sources and uses of electricity using correct scientific vocabulary.",
+              "Apply the concept to familiar home, school or community situations.",
+              "Communicate observations and conclusions clearly."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart or visual aid",
+              "Teacher-approved apparatus and safe locally available materials",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Electricity can be generated from hydroelectric power, geothermal heat, solar energy, wind, nuclear energy, tidal waves, fossil fuels, biomass, natural gas and electrical cells. Solar, wind, flowing water and geothermal sources are renewable on human timescales; fossil fuels are non-renewable.",
+                  "Electricity powers lighting, communication, refrigeration, water pumping, medical equipment, cooking and manufacturing. When comparing sources, consider reliability, cost, availability and environmental effects."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.worked-example-1",
+                    "question": "A school has a sunny roof and high daytime electricity use. Explain how solar panels could help and state one limitation.",
+                    "answer": "Solar panels convert sunlight into electrical energy and can reduce grid electricity use during sunny hours. Their output falls at night and during cloudy weather, so storage or another supply may be needed.",
+                    "solution": [
+                      "Identify the relevant principle.",
+                      "Apply it to the situation described.",
+                      "State the conclusion and give a scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.visual-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified electric diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"75\" width=\"55\" height=\"90\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><path d=\"M125 120H220V80H390V160H220V120\" stroke=\"#2563eb\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"420\" cy=\"120\" r=\"30\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"4\"/><text x=\"97\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Cell</text><text x=\"420\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Bulb</text></svg>",
+                        "description": "Original simplified visual aid for Sources and uses of electricity."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.worked-example-2",
+                    "question": "Give a second everyday example of the concept and explain the science behind it.",
+                    "answer": "Solar panels convert sunlight into electrical energy and can reduce grid electricity use during sunny hours. Their output falls at night and during cloudy weather, so storage or another supply may be needed.",
+                    "solution": [
+                      "Name a relevant example.",
+                      "Describe what happens.",
+                      "Link the observation to the scientific idea."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.visual-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified electric diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"75\" width=\"55\" height=\"90\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><path d=\"M125 120H220V80H390V160H220V120\" stroke=\"#2563eb\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"420\" cy=\"120\" r=\"30\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"4\"/><text x=\"97\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Cell</text><text x=\"420\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Bulb</text></svg>",
+                        "description": "Visual recap for this concept."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt with a learning partner, then check your reasoning.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.practice.q1",
+                    "stem": "Name three renewable sources of electricity.",
+                    "answer": "Solar, wind and hydroelectric power (geothermal is also renewable).",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.practice.q2",
+                    "stem": "Give two non-renewable sources used to generate electricity.",
+                    "answer": "Coal and natural gas (also petroleum and nuclear fuel are non-renewable).",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.practice.q3",
+                    "stem": "State two uses of electricity in a health facility.",
+                    "answer": "Lighting, refrigeration, operating medical equipment or sterilising equipment.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.practice.q4",
+                    "stem": "Why is geothermal energy considered renewable?",
+                    "answer": "Earth's internal heat is naturally replenished on human timescales.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.practice.q5",
+                    "stem": "Name one appliance used to preserve food.",
+                    "answer": "A refrigerator or freezer.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete independently. Show labelled diagrams and observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.exercise.q1",
+                    "stem": "Classify hydro, solar, wind, geothermal, coal and natural gas as renewable or non-renewable.",
+                    "answer": "Renewable: hydro, solar, wind, geothermal; non-renewable: coal and natural gas.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.exercise.q2",
+                    "stem": "Compare solar and hydroelectric generation by source, advantage and limitation.",
+                    "answer": "Solar uses sunlight and can be installed locally but depends on weather; hydro uses moving water and can provide steady generation where water resources are available but depends on suitable rivers/reservoirs.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.exercise.q3",
+                    "stem": "List six household appliances and state what each does.",
+                    "answer": "Accept correct appliances and functions such as kettle-heating, fridge-cooling, lamp-lighting, fan-moving air, radio-sound, pump-moving water.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.exercise.q4",
+                    "stem": "Design a poster promoting responsible electricity use at school.",
+                    "answer": "Poster should show switching off unused equipment, safe use and avoiding waste.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.exercise.q5",
+                    "stem": "Explain how electricity supports a local business or public service.",
+                    "answer": "Electricity powers lighting, refrigeration, machines, communication or water pumping, helping the service operate.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q1",
+                    "stem": "List five sources of electricity in the environment.",
+                    "answer": "Hydro, geothermal, solar, wind, nuclear, tidal, fossil fuels, biomass, natural gas and cells (any five).",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q2",
+                    "stem": "Differentiate renewable and non-renewable energy sources with two examples of each.",
+                    "answer": "Renewable sources are replenished naturally on human timescales, e.g. solar and wind; non-renewable sources are finite, e.g. coal and natural gas.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q3",
+                    "stem": "Explain in simple terms how hydroelectric power generates electricity.",
+                    "answer": "Moving water turns turbines connected to generators, producing electricity.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q4",
+                    "stem": "State two advantages and one limitation of solar electricity.",
+                    "answer": "Advantages: renewable and low operating emissions; limitation: output depends on sunlight and may require storage.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q5",
+                    "stem": "Identify five common electrical appliances and state their uses.",
+                    "answer": "Any five suitable appliances with correct functions.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q6",
+                    "stem": "Explain why electricity is important in hospitals and schools.",
+                    "answer": "Hospitals need electricity for lighting, refrigeration, diagnostic equipment, communication and life-support equipment; schools need it for lighting, devices and learning resources.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q7",
+                    "stem": "Describe one environmental concern associated with fossil-fuel electricity generation.",
+                    "answer": "Burning fossil fuels releases greenhouse gases and air pollutants.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q8",
+                    "stem": "Suggest two ways a household can reduce unnecessary electricity use.",
+                    "answer": "Switch off unused lights/appliances and use efficient appliances; avoid leaving devices on standby.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q9",
+                    "stem": "Explain how an electrical cell can supply energy to a torch.",
+                    "answer": "Chemical energy in the cell is converted to electrical energy in the circuit.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.sources-and-uses-of-electricity.assessment.q10",
+                    "stem": "A remote clinic has no grid connection. Suggest a suitable electricity source and justify your choice.",
+                    "answer": "Solar with battery storage is suitable in sunny areas; it can supply lights and essential equipment, with backup planning for cloudy periods.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "needs_review": true,
+            "review_status": "authored",
+            "source_pages": []
+          },
+          {
+            "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits",
+            "order": 2,
+            "title": "Electric current and simple series and parallel circuits",
+            "learning_outcomes": [
+              "Explain electric current and simple series and parallel circuits using correct scientific vocabulary.",
+              "Apply the concept to familiar home, school or community situations.",
+              "Communicate observations and conclusions clearly."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart or visual aid",
+              "Teacher-approved apparatus and safe locally available materials",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "A simple circuit contains an electrical source such as a cell, conducting wires and a component such as a bulb. Electric current is the flow of electric charge through a complete conducting path. A closed switch completes the path; an open switch breaks it.",
+                  "In a series circuit, components are connected along one path. In a parallel circuit, components are connected on separate branches. If one bulb in a simple series path is removed, the path is broken; in a parallel arrangement another complete branch may continue working. Use only teacher-approved low-voltage cells; never connect classroom circuits to mains electricity."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.worked-example-1",
+                    "question": "Two bulbs are connected in series to one cell. One bulb is removed. Predict what happens to the other bulb and explain.",
+                    "answer": "The other bulb goes out because removing one bulb opens the single conducting path, so current cannot flow around the circuit.",
+                    "solution": [
+                      "Identify the relevant principle.",
+                      "Apply it to the situation described.",
+                      "State the conclusion and give a scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.visual-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified electric diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"75\" width=\"55\" height=\"90\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><path d=\"M125 120H220V80H390V160H220V120\" stroke=\"#2563eb\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"420\" cy=\"120\" r=\"30\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"4\"/><text x=\"97\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Cell</text><text x=\"420\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Bulb</text></svg>",
+                        "description": "Original simplified visual aid for Electric current and simple series and parallel circuits."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.worked-example-2",
+                    "question": "Give a second everyday example of the concept and explain the science behind it.",
+                    "answer": "The other bulb goes out because removing one bulb opens the single conducting path, so current cannot flow around the circuit.",
+                    "solution": [
+                      "Name a relevant example.",
+                      "Describe what happens.",
+                      "Link the observation to the scientific idea."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.visual-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified electric diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"75\" width=\"55\" height=\"90\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><path d=\"M125 120H220V80H390V160H220V120\" stroke=\"#2563eb\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"420\" cy=\"120\" r=\"30\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"4\"/><text x=\"97\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Cell</text><text x=\"420\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Bulb</text></svg>",
+                        "description": "Visual recap for this concept."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt with a learning partner, then check your reasoning.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.practice.q1",
+                    "stem": "What is electric current?",
+                    "answer": "The flow of electric charge through a conducting path.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.practice.q2",
+                    "stem": "Name three essential components of a simple circuit.",
+                    "answer": "A cell/source, connecting wires and a component such as a bulb; a switch is commonly included.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.practice.q3",
+                    "stem": "What is the difference between an open and closed circuit?",
+                    "answer": "An open circuit has a broken path and current does not flow; a closed circuit has a complete path.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.practice.q4",
+                    "stem": "Describe one feature of a series circuit.",
+                    "answer": "All components are connected along one path.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.practice.q5",
+                    "stem": "Why may another branch in a parallel circuit continue working if one branch is open?",
+                    "answer": "Each branch has its own path, so opening one branch does not necessarily break the others.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete independently. Show labelled diagrams and observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.exercise.q1",
+                    "stem": "Draw a labelled circuit with one cell, switch, wires and bulb.",
+                    "answer": "Diagram should show cell, wires, switch and bulb connected in a complete loop.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.exercise.q2",
+                    "stem": "Under teacher supervision, build a low-voltage series circuit and record what happens when the switch is opened and closed.",
+                    "answer": "Closed switch: bulb lights; open switch: bulb goes out.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.exercise.q3",
+                    "stem": "Draw a parallel circuit with two bulbs and label its branches.",
+                    "answer": "Two branches connected across the source, each with a bulb.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.exercise.q4",
+                    "stem": "Compare series and parallel circuits in a table.",
+                    "answer": "Series has one path; parallel has multiple branches; one open series component breaks the whole path, while other parallel branches can remain complete.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.exercise.q5",
+                    "stem": "Explain why the circuit should be disconnected before changing components.",
+                    "answer": "Disconnecting prevents accidental current flow and reduces short-circuit or shock risk.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q1",
+                    "stem": "Define electric current in simple terms.",
+                    "answer": "Electric current is the flow of electric charge through a conductor.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q2",
+                    "stem": "Name the components needed for a simple working circuit.",
+                    "answer": "A source/cell, connecting wires and a component such as a bulb; a switch may control the circuit.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q3",
+                    "stem": "Explain why a bulb lights only when the circuit path is complete.",
+                    "answer": "A complete closed path allows current to flow through the bulb.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q4",
+                    "stem": "Differentiate an open circuit from a closed circuit.",
+                    "answer": "Open: broken path/no current; closed: complete path/current can flow.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q5",
+                    "stem": "Describe how a switch controls current in a simple circuit.",
+                    "answer": "It opens or closes the conducting path.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q6",
+                    "stem": "Compare series and parallel circuits by the number of paths for current.",
+                    "answer": "Series has one path; parallel has separate branches.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q7",
+                    "stem": "Predict what happens to all bulbs in a simple series circuit if one bulb is removed.",
+                    "answer": "All bulbs go out because the only path is broken.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q8",
+                    "stem": "Explain why one branch in a parallel circuit may continue working when another branch is disconnected.",
+                    "answer": "Other branches may remain complete and allow current to flow.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q9",
+                    "stem": "Draw and label a simple circuit diagram using clear symbols or components.",
+                    "answer": "Diagram should show cell, wires, switch and bulb connected in a closed loop with labels.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.electric-current-and-circuits.assessment.q10",
+                    "stem": "State two safety rules for constructing and testing classroom circuits.",
+                    "answer": "Use low-voltage cells only; keep hands dry and disconnect before changing components; never use mains electricity.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "needs_review": true,
+            "review_status": "authored",
+            "source_pages": []
+          },
+          {
+            "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety",
+            "order": 3,
+            "title": "Electrical appliances and electrical safety",
+            "learning_outcomes": [
+              "Explain electrical appliances and electrical safety using correct scientific vocabulary.",
+              "Apply the concept to familiar home, school or community situations.",
+              "Communicate observations and conclusions clearly."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart or visual aid",
+              "Teacher-approved apparatus and safe locally available materials",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Electrical appliances transform electrical energy into other useful forms. A lamp produces light, a kettle produces heat, a fan produces movement, a speaker produces sound and a refrigerator transfers heat away from its interior.",
+                  "Electricity can cause serious injury or fire. Never touch exposed wires or sockets with wet hands; do not overload sockets; keep liquids away; unplug by holding the plug rather than pulling the cord; report damaged cords; and leave repairs to qualified adults. Never approach fallen power lines. Switch off unused appliances to conserve energy."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.worked-example-1",
+                    "question": "A learner notices a frayed cord on a classroom fan. What should the learner do and why?",
+                    "answer": "Do not touch or use the fan. Keep others away and inform the teacher or responsible adult so the supply can be isolated and the appliance repaired by a qualified person. A damaged cord may expose live conductors and cause electric shock or fire.",
+                    "solution": [
+                      "Identify the relevant principle.",
+                      "Apply it to the situation described.",
+                      "State the conclusion and give a scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.visual-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified electric diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"75\" width=\"55\" height=\"90\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><path d=\"M125 120H220V80H390V160H220V120\" stroke=\"#2563eb\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"420\" cy=\"120\" r=\"30\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"4\"/><text x=\"97\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Cell</text><text x=\"420\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Bulb</text></svg>",
+                        "description": "Original simplified visual aid for Electrical appliances and electrical safety."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.worked-example-2",
+                    "question": "Give a second everyday example of the concept and explain the science behind it.",
+                    "answer": "Do not touch or use the fan. Keep others away and inform the teacher or responsible adult so the supply can be isolated and the appliance repaired by a qualified person. A damaged cord may expose live conductors and cause electric shock or fire.",
+                    "solution": [
+                      "Name a relevant example.",
+                      "Describe what happens.",
+                      "Link the observation to the scientific idea."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.visual-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified electric diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"75\" width=\"55\" height=\"90\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><path d=\"M125 120H220V80H390V160H220V120\" stroke=\"#2563eb\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"420\" cy=\"120\" r=\"30\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"4\"/><text x=\"97\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Cell</text><text x=\"420\" y=\"195\" text-anchor=\"middle\" font-size=\"18\">Bulb</text></svg>",
+                        "description": "Visual recap for this concept."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt with a learning partner, then check your reasoning.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.practice.q1",
+                    "stem": "State the useful energy output of an electric kettle.",
+                    "answer": "Heat energy.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.practice.q2",
+                    "stem": "Why should appliances not be handled with wet hands?",
+                    "answer": "Water conducts electricity and wet skin reduces resistance, increasing shock risk.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.practice.q3",
+                    "stem": "What is one danger of overloading a socket?",
+                    "answer": "Overheating can cause fire or damage.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.practice.q4",
+                    "stem": "How should a learner respond to a damaged electrical cord?",
+                    "answer": "Do not touch or use it; keep others away and report it to a responsible adult.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.practice.q5",
+                    "stem": "Give two ways to conserve electricity at home.",
+                    "answer": "Switch off unused lights and appliances; use energy-efficient devices.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete independently. Show labelled diagrams and observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.exercise.q1",
+                    "stem": "Prepare a home electrical safety checklist with at least eight rules.",
+                    "answer": "Checklist should include dry hands, no overloaded sockets, no exposed wires, unplug safely, keep liquids away, report damage, adult repairs and keep away from fallen lines.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.exercise.q2",
+                    "stem": "Classify common appliances by useful output: light, heat, movement or sound.",
+                    "answer": "Lamp-light; kettle-heat; fan-movement; speaker-sound.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.exercise.q3",
+                    "stem": "Identify unsafe actions in a kitchen electricity scenario and suggest safer alternatives.",
+                    "answer": "Keep appliances away from water, dry hands, do not overload sockets, report damaged cords.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.exercise.q4",
+                    "stem": "Keep a one-day record of electricity use and suggest three ways to reduce waste.",
+                    "answer": "Accept realistic ways to reduce unnecessary use.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.exercise.q5",
+                    "stem": "Create a safety poster explaining what to do if a power line falls.",
+                    "answer": "Stay far away, warn others without approaching and contact the electricity provider/emergency services through an adult.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q1",
+                    "stem": "Give five examples of electrical appliances and state their functions.",
+                    "answer": "Any five suitable appliances and correct functions.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q2",
+                    "stem": "Explain how a fan, lamp and kettle transform electrical energy.",
+                    "answer": "Fan: movement; lamp: light; kettle: heat.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q3",
+                    "stem": "State four precautions for safe use of electrical appliances.",
+                    "answer": "Keep hands dry, avoid overloaded sockets, keep liquids away, report damaged wires, unplug by plug, keep away from power lines.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q4",
+                    "stem": "Explain why wet hands increase the risk of electric shock.",
+                    "answer": "Water and wet skin increase electrical conductivity and shock risk.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q5",
+                    "stem": "Describe the danger of overloaded sockets and extension leads.",
+                    "answer": "Overloading can cause excessive current, overheating and fire.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q6",
+                    "stem": "What should be done when an appliance has a frayed cord?",
+                    "answer": "Do not touch/use; keep others away and report it to a responsible adult.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q7",
+                    "stem": "Explain why electrical repairs should be carried out by qualified persons.",
+                    "answer": "They have training and equipment to isolate and repair electrical hazards safely.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q8",
+                    "stem": "State two actions to take if a power line falls in a public area.",
+                    "answer": "Keep far away and warn others; tell an adult/contact the utility or emergency service.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q9",
+                    "stem": "Suggest four ways a family can conserve electricity.",
+                    "answer": "Switch off unused devices, use efficient appliances, use daylight and avoid unnecessary standby use.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.force-and-energy.electrical-energy.appliances-and-electrical-safety.assessment.q10",
+                    "stem": "A learner wants to unplug a kettle by pulling its cord. Explain the danger and state the correct method.",
+                    "answer": "Pulling the cord can damage insulation and expose wires; hold the plug body and remove it carefully.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "needs_review": true,
+            "review_status": "authored",
+            "source_pages": []
+          }
+        ]
+      },
+      {
+        "id": "grade-7-integrated-science.force-and-energy.magnetism",
+        "title": "Magnetism",
+        "order": 2,
+        "suggested_lessons": 16,
+        "concepts": [
+          {
+            "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles",
+            "order": 1,
+            "title": "Properties, poles and forces of magnets",
+            "learning_outcomes": [
+              "Explain properties, poles and forces of magnets using correct scientific vocabulary.",
+              "Apply the concept to familiar home, school or community situations.",
+              "Communicate observations and conclusions clearly."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart or visual aid",
+              "Teacher-approved apparatus and safe locally available materials",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "A magnet produces a magnetic force without needing to touch a magnetic material. A bar magnet has two poles, north and south; the magnetic effect is strongest near the poles. When freely suspended, a magnet tends to align approximately north-south.",
+                  "Like poles repel (north-north or south-south); unlike poles attract (north-south). A compass works because its magnetised needle aligns approximately with Earth's magnetic field. Handle magnets carefully and keep strong magnets away from items or devices that can be affected."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.worked-example-1",
+                    "question": "A learner brings the north pole of one bar magnet near the north pole of another. Predict the result and explain the rule.",
+                    "answer": "The magnets repel because like poles repel. A north pole brought near a south pole attracts because unlike poles attract.",
+                    "solution": [
+                      "Identify the relevant principle.",
+                      "Apply it to the situation described.",
+                      "State the conclusion and give a scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.visual-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified magnet diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"150\" y=\"80\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#fecaca\"/><rect x=\"300\" y=\"80\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#bfdbfe\"/><text x=\"225\" y=\"120\" text-anchor=\"middle\" font-size=\"24\">N</text><text x=\"375\" y=\"120\" text-anchor=\"middle\" font-size=\"24\">S</text><text x=\"320\" y=\"190\" text-anchor=\"middle\" font-size=\"18\">Unlike poles attract • Like poles repel</text></svg>",
+                        "description": "Original simplified visual aid for Properties, poles and forces of magnets."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.worked-example-2",
+                    "question": "Give a second everyday example of the concept and explain the science behind it.",
+                    "answer": "The magnets repel because like poles repel. A north pole brought near a south pole attracts because unlike poles attract.",
+                    "solution": [
+                      "Name a relevant example.",
+                      "Describe what happens.",
+                      "Link the observation to the scientific idea."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.visual-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified magnet diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"150\" y=\"80\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#fecaca\"/><rect x=\"300\" y=\"80\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#bfdbfe\"/><text x=\"225\" y=\"120\" text-anchor=\"middle\" font-size=\"24\">N</text><text x=\"375\" y=\"120\" text-anchor=\"middle\" font-size=\"24\">S</text><text x=\"320\" y=\"190\" text-anchor=\"middle\" font-size=\"18\">Unlike poles attract • Like poles repel</text></svg>",
+                        "description": "Visual recap for this concept."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt with a learning partner, then check your reasoning.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.practice.q1",
+                    "stem": "Name the two poles of a bar magnet.",
+                    "answer": "North and south.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.practice.q2",
+                    "stem": "Where is magnetic force strongest on a bar magnet?",
+                    "answer": "At the poles/ends.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.practice.q3",
+                    "stem": "What happens when two north poles are brought close together?",
+                    "answer": "They repel.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.practice.q4",
+                    "stem": "What happens when a north pole is brought close to a south pole?",
+                    "answer": "They attract.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.practice.q5",
+                    "stem": "Why does a freely suspended magnet point approximately north-south?",
+                    "answer": "It aligns with Earth's magnetic field.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete independently. Show labelled diagrams and observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.exercise.q1",
+                    "stem": "Use two teacher-approved bar magnets to investigate attraction and repulsion and record each pole combination.",
+                    "answer": "Record N-N repels, S-S repels, N-S attracts and S-N attracts.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.exercise.q2",
+                    "stem": "Draw a bar magnet and label north and south poles.",
+                    "answer": "Correct bar magnet diagram with N and S labelled.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.exercise.q3",
+                    "stem": "Prepare a table predicting the force between N-N, S-S, N-S and S-N pole pairs.",
+                    "answer": "N-N repel; S-S repel; N-S attract; S-N attract.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.exercise.q4",
+                    "stem": "Explain how a compass uses a magnetised needle to show direction.",
+                    "answer": "The needle aligns with Earth's magnetic field and its marked end points approximately north.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.exercise.q5",
+                    "stem": "Write a short report describing evidence for the basic law of magnetism.",
+                    "answer": "Conclusion: like poles repel and unlike poles attract, supported by observed pole-pair tests.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q1",
+                    "stem": "State the two poles found on a bar magnet.",
+                    "answer": "North and south.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q2",
+                    "stem": "Describe where magnetic force is strongest on a bar magnet.",
+                    "answer": "At the poles.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q3",
+                    "stem": "State the basic law of magnetism.",
+                    "answer": "Like poles repel; unlike poles attract.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q4",
+                    "stem": "Predict the force between two south poles and explain your answer.",
+                    "answer": "They repel because like poles repel.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q5",
+                    "stem": "Predict the force between a north pole and a south pole and explain your answer.",
+                    "answer": "They attract because unlike poles attract.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q6",
+                    "stem": "Describe the directional property of a freely suspended magnet.",
+                    "answer": "It settles approximately along a north-south direction.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q7",
+                    "stem": "Explain how a compass works in relation to Earth's magnetic field.",
+                    "answer": "The magnetised needle aligns with Earth's magnetic field.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q8",
+                    "stem": "Describe a safe activity to demonstrate attraction and repulsion.",
+                    "answer": "Bring labelled poles of two bar magnets near each other without striking them; record attraction/repulsion.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q9",
+                    "stem": "A learner says all magnets attract each other. Explain why this is incorrect.",
+                    "answer": "Like poles repel while unlike poles attract, so magnets do not always attract.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnet-properties-and-poles.assessment.q10",
+                    "stem": "Give two practical uses of the directional property of magnets.",
+                    "answer": "Navigation with a compass and finding direction during outdoor travel.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "needs_review": true,
+            "review_status": "authored",
+            "source_pages": []
+          },
+          {
+            "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses",
+            "order": 2,
+            "title": "Magnetic and non-magnetic materials and uses of magnets",
+            "learning_outcomes": [
+              "Explain magnetic and non-magnetic materials and uses of magnets using correct scientific vocabulary.",
+              "Apply the concept to familiar home, school or community situations.",
+              "Communicate observations and conclusions clearly."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart or visual aid",
+              "Teacher-approved apparatus and safe locally available materials",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Magnetic materials are attracted by a magnet. Common examples include iron and many steels; nickel and cobalt are also magnetic. Wood, plastic, glass, paper, copper and aluminium are generally classified as non-magnetic in a simple Grade 7 test. Not all metals are magnetic.",
+                  "Magnets are used in refrigerator door seals, speakers, headphones, electric motors, compasses, toys and magnetic separation of iron or steel from waste. Test an unknown material rather than assuming it is magnetic because it looks metallic."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.worked-example-1",
+                    "question": "A learner tests an iron nail, copper coin, plastic ruler and steel paper clip with a magnet. Predict the likely results.",
+                    "answer": "The iron nail and steel paper clip are attracted because they contain iron-based magnetic material. The copper coin and plastic ruler are not attracted in the ordinary classroom test.",
+                    "solution": [
+                      "Identify the relevant principle.",
+                      "Apply it to the situation described.",
+                      "State the conclusion and give a scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.visual-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified magnet diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"150\" y=\"80\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#fecaca\"/><rect x=\"300\" y=\"80\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#bfdbfe\"/><text x=\"225\" y=\"120\" text-anchor=\"middle\" font-size=\"24\">N</text><text x=\"375\" y=\"120\" text-anchor=\"middle\" font-size=\"24\">S</text><text x=\"320\" y=\"190\" text-anchor=\"middle\" font-size=\"18\">Unlike poles attract • Like poles repel</text></svg>",
+                        "description": "Original simplified visual aid for Magnetic and non-magnetic materials and uses of magnets."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.worked-example-2",
+                    "question": "Give a second everyday example of the concept and explain the science behind it.",
+                    "answer": "The iron nail and steel paper clip are attracted because they contain iron-based magnetic material. The copper coin and plastic ruler are not attracted in the ordinary classroom test.",
+                    "solution": [
+                      "Name a relevant example.",
+                      "Describe what happens.",
+                      "Link the observation to the scientific idea."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.visual-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Simplified magnet diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/><rect x=\"150\" y=\"80\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#fecaca\"/><rect x=\"300\" y=\"80\" width=\"150\" height=\"60\" rx=\"8\" fill=\"#bfdbfe\"/><text x=\"225\" y=\"120\" text-anchor=\"middle\" font-size=\"24\">N</text><text x=\"375\" y=\"120\" text-anchor=\"middle\" font-size=\"24\">S</text><text x=\"320\" y=\"190\" text-anchor=\"middle\" font-size=\"18\">Unlike poles attract • Like poles repel</text></svg>",
+                        "description": "Visual recap for this concept."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt with a learning partner, then check your reasoning.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.practice.q1",
+                    "stem": "Name two materials commonly attracted by a magnet.",
+                    "answer": "Iron and steel.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.practice.q2",
+                    "stem": "Give two examples of non-magnetic materials.",
+                    "answer": "Wood and plastic (also glass, paper, copper or aluminium).",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.practice.q3",
+                    "stem": "Why should a learner test an unknown metal rather than assume it is magnetic?",
+                    "answer": "Not all metals are magnetic; testing provides evidence.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.practice.q4",
+                    "stem": "Name one use of magnets in a speaker or headphone.",
+                    "answer": "Magnets help produce movement of the speaker cone and sound.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.practice.q5",
+                    "stem": "How can a magnet help separate iron objects from waste?",
+                    "answer": "It attracts iron or steel pieces out of the mixture.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete independently. Show labelled diagrams and observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.exercise.q1",
+                    "stem": "Test teacher-approved materials with a permanent magnet and record each as attracted or not attracted.",
+                    "answer": "Table should record material and whether it is attracted; iron and steel likely attracted, copper/plastic/wood/glass not attracted.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.exercise.q2",
+                    "stem": "Design a results table with material, prediction, observation and classification columns.",
+                    "answer": "Use clear headings and separate prediction from observation.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.exercise.q3",
+                    "stem": "Explain how magnets can separate steel objects from a mixture of waste.",
+                    "answer": "Move a magnet over the mixture; iron/steel pieces are attracted and can be removed.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.exercise.q4",
+                    "stem": "Prepare a poster showing four everyday uses of magnets.",
+                    "answer": "Examples: compass, fridge door seal, speaker, headphone, motor, toy.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.exercise.q5",
+                    "stem": "Write a conclusion from a materials test and identify one limitation.",
+                    "answer": "Conclusion should reflect tested samples; limitation: only the selected objects and magnet were tested.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q1",
+                    "stem": "Define a magnetic material and give two examples.",
+                    "answer": "A material attracted by a magnet; iron and steel.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q2",
+                    "stem": "Classify iron, steel, wood, plastic, glass and copper as magnetic or non-magnetic in a simple classroom test.",
+                    "answer": "Magnetic: iron and steel; non-magnetic in this test: wood, plastic, glass and copper.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q3",
+                    "stem": "Explain why the statement 'all metals are magnetic' is incorrect.",
+                    "answer": "Many metals such as copper and aluminium are not attracted by ordinary magnets.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q4",
+                    "stem": "Describe how to test an unknown object for magnetic attraction safely.",
+                    "answer": "Bring a teacher-approved magnet near the object without touching sharp or hazardous items; record whether attraction occurs.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q5",
+                    "stem": "Give four everyday uses of magnets.",
+                    "answer": "Compass, refrigerator seal, speakers/headphones, electric motors, toys and magnetic separation.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q6",
+                    "stem": "Explain how magnets are used in a refrigerator door seal.",
+                    "answer": "A magnetic strip helps the refrigerator door stay closed.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q7",
+                    "stem": "Describe how magnets can help sort waste materials.",
+                    "answer": "A magnet attracts iron/steel objects so they can be separated from non-magnetic waste.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q8",
+                    "stem": "State the role of a magnet in a compass.",
+                    "answer": "The magnetised needle aligns with Earth's magnetic field to indicate direction.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q9",
+                    "stem": "A learner predicts an aluminium spoon will be attracted because it is metal. Explain the likely observation and correct the reasoning.",
+                    "answer": "Aluminium is generally non-magnetic in a simple classroom test; being a metal does not mean it is attracted.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.force-and-energy.magnetism.magnetic-materials-and-uses.assessment.q10",
+                    "stem": "Suggest a fair way to compare the magnetic attraction of two magnets.",
+                    "answer": "Use the same test objects, distance, orientation and method; compare the attraction using an agreed observation scale.",
+                    "solution": "Award credit for scientific accuracy, correct terminology and clear reasoning.",
+                    "needs_review": false,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "needs_review": true,
+            "review_status": "authored",
+            "source_pages": []
+          }
+        ]
+      }
+    ]
+  }
+}

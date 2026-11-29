@@ -1,0 +1,1228 @@
+{
+  "meta": {
+    "schema_version": "2.0.0",
+    "grade": 7,
+    "subject_id": "integrated-science",
+    "subject": "Integrated Science",
+    "curriculum_framework": "Kenyan CBE",
+    "source_key": "grade-7-integrated-science-living-things-and-the-environment",
+    "title": "Grade 7 Integrated Science — Living Things and the Environment",
+    "status": "draft_super_admin_review",
+    "approval_status": "draft",
+    "target_score_threshold": 70,
+    "needs_review": true,
+    "suggested_lessons": 34,
+    "notes": [
+      "Aligned to the KICD Grade 7 Integrated Science Curriculum Design, revised 2024.",
+      "Original WazaSchool teaching explanations, worked examples, guided practice, independent exercises and assessment questions are draft learning resources requiring subject-teacher and Super Admin review.",
+      "Visual aids are simplified original teaching diagrams. Teachers should supplement them with approved charts, models, apparatus and safe practical demonstrations.",
+      "No source in this bundle is approved or published.",
+      "Includes the full KICD human excretory system sub-strand; excludes nephron and detailed osmoregulation as specified."
+    ]
+  },
+  "strand": {
+    "id": "living-things-and-the-environment",
+    "title": "Living Things and the Environment",
+    "grade": 7,
+    "topics": [
+      {
+        "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system",
+        "title": "Human Reproductive System",
+        "order": 1,
+        "suggested_lessons": 16,
+        "concepts": [
+          {
+            "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions",
+            "order": 1,
+            "title": "Parts and functions of the human reproductive systems",
+            "learning_outcomes": [
+              "Identify the specified external and internal parts of the male and female reproductive systems on an age-appropriate chart.",
+              "Describe the functions of the penis, testes and urethra, and vagina, cervix, uterus, oviducts and ovaries.",
+              "Use respectful, accurate scientific language when discussing reproductive health."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "The male reproductive system includes the testes, which produce sperm; the penis, which transfers semen out of the body; and the urethra, a tube that carries urine or semen out at different times. Detailed internal structures of the testes are not required at this level.",
+                  "The female reproductive system includes ovaries (which release egg cells and produce hormones), oviducts/fallopian tubes (where an egg travels and fertilisation may occur), uterus (where a fertilised egg may implant and develop), cervix (the narrow opening between uterus and vagina) and vagina (a muscular canal leading to the outside). Treat diagrams respectfully and remember that individual bodies vary."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.worked-example-1",
+                    "question": "On a labelled reproductive-system chart, a learner points to the oviduct. State its function and explain why it is not the uterus.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop.",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"reproductive teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><ellipse cx=\"320\" cy=\"120\" rx=\"90\" ry=\"75\" fill=\"#fce7f3\" stroke=\"#be185d\" stroke-width=\"4\"/><path d=\"M270 85Q320 55 370 85M270 155Q320 185 370 155\" stroke=\"#be185d\" stroke-width=\"4\" fill=\"none\"/><text x=\"320\" y=\"125\" text-anchor=\"middle\" font-size=\"22\" fill=\"#831843\">Body systems</text><text x=\"320\" y=\"215\" text-anchor=\"middle\" font-size=\"16\" fill=\"#334155\">Use teacher-approved labelled charts</text></svg>",
+                        "description": "Original simplified teaching diagram for Parts and functions of the human reproductive systems. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"reproductive teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><ellipse cx=\"320\" cy=\"120\" rx=\"90\" ry=\"75\" fill=\"#fce7f3\" stroke=\"#be185d\" stroke-width=\"4\"/><path d=\"M270 85Q320 55 370 85M270 155Q320 185 370 155\" stroke=\"#be185d\" stroke-width=\"4\" fill=\"none\"/><text x=\"320\" y=\"125\" text-anchor=\"middle\" font-size=\"22\" fill=\"#831843\">Body systems</text><text x=\"320\" y=\"215\" text-anchor=\"middle\" font-size=\"16\" fill=\"#334155\">Use teacher-approved labelled charts</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.practice.q1",
+                    "stem": "State the function of the testes.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.practice.q2",
+                    "stem": "What is the role of the ovaries?",
+                    "answer": "The male reproductive system includes the testes, which produce sperm; the penis, which transfers semen out of the body; and the urethra, a tube that carries urine or semen out at different times.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.practice.q3",
+                    "stem": "Differentiate the oviduct from the uterus.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.practice.q4",
+                    "stem": "State the function of the cervix.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.practice.q5",
+                    "stem": "Why is respectful language important when learning about reproductive health?",
+                    "answer": "The male reproductive system includes the testes, which produce sperm; the penis, which transfers semen out of the body; and the urethra, a tube that carries urine or semen out at different times.  Detailed internal structures of the testes are not required at this level.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.exercise.q1",
+                    "stem": "Use a teacher-approved chart to label the specified male reproductive parts and write one function for each.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.exercise.q2",
+                    "stem": "Use a teacher-approved chart to label the specified female reproductive parts and write one function for each.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.exercise.q3",
+                    "stem": "Create a two-column comparison of the male and female reproductive systems without adding structures beyond the Grade 7 scope.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.exercise.q4",
+                    "stem": "Explain the pathway of an egg from an ovary towards the uterus.",
+                    "answer": "The male reproductive system includes the testes, which produce sperm; the penis, which transfers semen out of the body; and the urethra, a tube that carries urine or semen out at different times. Detailed internal structures of the testes are not required at this level. The female reproductive system includes ovaries (which release egg cells and produce hormones), oviducts/fallopian tubes (where an egg travels and fertilisation may occur), uterus (where a fertilised egg may implant and develop), cervix (the narrow opening between uterus and vagina) and vagina (a muscular canal leading to the outside). Treat diagrams respectfully and remember that individual bodies vary.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.exercise.q5",
+                    "stem": "Prepare three respectful questions that could be directed to a qualified health educator.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q1",
+                    "stem": "Name three specified parts of the male reproductive system and state their functions.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q2",
+                    "stem": "State the functions of the penis and urethra.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q3",
+                    "stem": "Name five specified parts of the female reproductive system.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q4",
+                    "stem": "Explain the roles of the ovaries and oviducts.",
+                    "answer": "The male reproductive system includes the testes, which produce sperm; the penis, which transfers semen out of the body; and the urethra, a tube that carries urine or semen out at different times. Detailed internal structures of the testes are not required at this level. The female reproductive system includes ovaries (which release egg cells and produce hormones), oviducts/fallopian tubes (where an egg travels and fertilisation may occur), uterus (where a fertilised egg may implant and develop), cervix (the narrow opening between uterus and vagina) and vagina (a muscular canal leading to the outside). Treat diagrams respectfully and remember that individual bodies vary.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q5",
+                    "stem": "Differentiate the uterus and vagina by location and function.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q6",
+                    "stem": "What is the function of the cervix?",
+                    "answer": "The male reproductive system includes the testes, which produce sperm; the penis, which transfers semen out of the body; and the urethra, a tube that carries urine or semen out at different times.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q7",
+                    "stem": "Describe the pathway an egg cell takes after release from an ovary.",
+                    "answer": "The male reproductive system includes the testes, which produce sperm; the penis, which transfers semen out of the body; and the urethra, a tube that carries urine or semen out at different times. Detailed internal structures of the testes are not required at this level. The female reproductive system includes ovaries (which release egg cells and produce hormones), oviducts/fallopian tubes (where an egg travels and fertilisation may occur), uterus (where a fertilised egg may implant and develop), cervix (the narrow opening between uterus and vagina) and vagina (a muscular canal leading to the outside). Treat diagrams respectfully and remember that individual bodies vary.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q8",
+                    "stem": "Explain why the uterus is important in human reproduction.",
+                    "answer": "The male reproductive system includes the testes, which produce sperm; the penis, which transfers semen out of the body; and the urethra, a tube that carries urine or semen out at different times.  Detailed internal structures of the testes are not required at this level.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q9",
+                    "stem": "A learner confuses the oviduct with the vagina. Correct the error clearly.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.reproductive-organs-and-functions.assessment.q10",
+                    "stem": "Give two rules for respectful and responsible discussion of reproductive health.",
+                    "answer": "The oviduct carries an egg from an ovary towards the uterus and is a usual site of fertilisation. The uterus is a separate muscular organ where an embryo may implant and develop. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          },
+          {
+            "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health",
+            "order": 2,
+            "title": "Adolescence, puberty and managing developmental challenges",
+            "learning_outcomes": [
+              "Describe physical changes that may occur in boys and girls during adolescence.",
+              "Recognise that the timing and pattern of puberty vary between individuals.",
+              "Develop a practical plan for managing physical, social and emotional challenges using trusted support."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Adolescence is a period of transition from childhood towards adulthood. Puberty is the stage when hormonal changes lead to sexual maturation. Changes may include growth spurts, body hair, skin changes, menstruation in girls, voice deepening in many boys and emotional changes. Not everyone experiences changes at the same time or in the same way.",
+                  "Healthy management includes personal hygiene, balanced nutrition, physical activity, adequate rest, emotional self-care, respectful relationships and seeking reliable information. Learners should speak to a trusted adult, school counsellor or qualified health professional if they have concerns. No learner should be mocked or pressured because of developmental differences."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.worked-example-1",
+                    "question": "A learner is worried because puberty changes have started later than for classmates. Give supportive advice based on science.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional.",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"reproductive teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><ellipse cx=\"320\" cy=\"120\" rx=\"90\" ry=\"75\" fill=\"#fce7f3\" stroke=\"#be185d\" stroke-width=\"4\"/><path d=\"M270 85Q320 55 370 85M270 155Q320 185 370 155\" stroke=\"#be185d\" stroke-width=\"4\" fill=\"none\"/><text x=\"320\" y=\"125\" text-anchor=\"middle\" font-size=\"22\" fill=\"#831843\">Body systems</text><text x=\"320\" y=\"215\" text-anchor=\"middle\" font-size=\"16\" fill=\"#334155\">Use teacher-approved labelled charts</text></svg>",
+                        "description": "Original simplified teaching diagram for Adolescence, puberty and managing developmental challenges. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"reproductive teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><ellipse cx=\"320\" cy=\"120\" rx=\"90\" ry=\"75\" fill=\"#fce7f3\" stroke=\"#be185d\" stroke-width=\"4\"/><path d=\"M270 85Q320 55 370 85M270 155Q320 185 370 155\" stroke=\"#be185d\" stroke-width=\"4\" fill=\"none\"/><text x=\"320\" y=\"125\" text-anchor=\"middle\" font-size=\"22\" fill=\"#831843\">Body systems</text><text x=\"320\" y=\"215\" text-anchor=\"middle\" font-size=\"16\" fill=\"#334155\">Use teacher-approved labelled charts</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.practice.q1",
+                    "stem": "Define adolescence and puberty.",
+                    "answer": "Adolescence is a period of transition from childhood towards adulthood.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.practice.q2",
+                    "stem": "Name two physical changes that may occur in both boys and girls during puberty.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.practice.q3",
+                    "stem": "State two changes commonly associated with puberty in boys.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.practice.q4",
+                    "stem": "State two changes commonly associated with puberty in girls.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.practice.q5",
+                    "stem": "Name two trusted sources of support for an adolescent.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.exercise.q1",
+                    "stem": "Create a weekly self-care plan that includes hygiene, sleep, nutrition, physical activity and time for relaxation.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.exercise.q2",
+                    "stem": "Prepare a respectful information poster explaining that puberty timing varies.",
+                    "answer": "Adolescence is a period of transition from childhood towards adulthood. Puberty is the stage when hormonal changes lead to sexual maturation. Changes may include growth spurts, body hair, skin changes, menstruation in girls, voice deepening in many boys and emotional changes. Not everyone experiences changes at the same time or in the same way. Healthy management includes personal hygiene, balanced nutrition, physical activity, adequate rest, emotional self-care, respectful relationships and seeking reliable information. Learners should speak to a trusted adult, school counsellor or qualified health professional if they have concerns. No learner should be mocked or pressured because of developmental differences.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.exercise.q3",
+                    "stem": "List three possible developmental challenges and a safe coping strategy for each.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.exercise.q4",
+                    "stem": "Write a short dialogue showing how a learner can seek help from a trusted adult.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.exercise.q5",
+                    "stem": "Explain why teasing or sharing another learner's private information is harmful.",
+                    "answer": "Adolescence is a period of transition from childhood towards adulthood.  Puberty is the stage when hormonal changes lead to sexual maturation.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q1",
+                    "stem": "Differentiate adolescence and puberty.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q2",
+                    "stem": "Describe three physical changes that may occur during puberty in boys.",
+                    "answer": "Adolescence is a period of transition from childhood towards adulthood. Puberty is the stage when hormonal changes lead to sexual maturation. Changes may include growth spurts, body hair, skin changes, menstruation in girls, voice deepening in many boys and emotional changes. Not everyone experiences changes at the same time or in the same way. Healthy management includes personal hygiene, balanced nutrition, physical activity, adequate rest, emotional self-care, respectful relationships and seeking reliable information. Learners should speak to a trusted adult, school counsellor or qualified health professional if they have concerns. No learner should be mocked or pressured because of developmental differences.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q3",
+                    "stem": "Describe three physical changes that may occur during puberty in girls.",
+                    "answer": "Adolescence is a period of transition from childhood towards adulthood. Puberty is the stage when hormonal changes lead to sexual maturation. Changes may include growth spurts, body hair, skin changes, menstruation in girls, voice deepening in many boys and emotional changes. Not everyone experiences changes at the same time or in the same way. Healthy management includes personal hygiene, balanced nutrition, physical activity, adequate rest, emotional self-care, respectful relationships and seeking reliable information. Learners should speak to a trusted adult, school counsellor or qualified health professional if they have concerns. No learner should be mocked or pressured because of developmental differences.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q4",
+                    "stem": "Identify two physical changes that may occur in all adolescents, regardless of sex.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q5",
+                    "stem": "Explain why puberty does not begin at exactly the same age for everyone.",
+                    "answer": "Adolescence is a period of transition from childhood towards adulthood.  Puberty is the stage when hormonal changes lead to sexual maturation.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q6",
+                    "stem": "State four habits that support personal hygiene during adolescence.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q7",
+                    "stem": "Describe two healthy ways of managing emotional or social challenges.",
+                    "answer": "Adolescence is a period of transition from childhood towards adulthood. Puberty is the stage when hormonal changes lead to sexual maturation. Changes may include growth spurts, body hair, skin changes, menstruation in girls, voice deepening in many boys and emotional changes. Not everyone experiences changes at the same time or in the same way. Healthy management includes personal hygiene, balanced nutrition, physical activity, adequate rest, emotional self-care, respectful relationships and seeking reliable information. Learners should speak to a trusted adult, school counsellor or qualified health professional if they have concerns. No learner should be mocked or pressured because of developmental differences.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q8",
+                    "stem": "Identify three trusted sources of accurate reproductive-health information.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q9",
+                    "stem": "A learner is being teased about a body change. Suggest two supportive actions classmates can take.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-reproductive-system.adolescence-and-health.assessment.q10",
+                    "stem": "Develop a simple plan for seeking help when an adolescent has a health concern.",
+                    "answer": "Puberty begins at different ages and progresses at different rates. Variation is common. The learner should avoid comparing their body with others and can discuss concerns privately with a trusted caregiver, school nurse or qualified health professional. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          }
+        ]
+      },
+      {
+        "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system",
+        "title": "Human Excretory System",
+        "order": 2,
+        "suggested_lessons": 18,
+        "concepts": [
+          {
+            "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin",
+            "order": 1,
+            "title": "Excretion and the role of the skin",
+            "learning_outcomes": [
+              "Explain excretion and distinguish it from egestion.",
+              "Identify epidermis, dermis, sweat gland, sweat duct, sweat pore and hair on a skin model.",
+              "State that sweat removes excess water and salts from the body."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or visual aid",
+              "Teacher-approved apparatus and safe locally available materials",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Excretion is the removal of metabolic waste from the body. The lungs remove carbon dioxide, the kidneys remove excess water and salts in urine, and the skin removes water and some salts in sweat. Egestion is the removal of undigested food from the digestive tract; it is not the same as excretion.",
+                  "The skin has an outer epidermis and an inner dermis. The dermis contains sweat glands, ducts and hair structures. Sweat is produced by sweat glands, travels along a duct and leaves through a sweat pore. At Grade 7, identify the named structures and the excretory role of sweat; do not study detailed homeostatic mechanisms."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.worked-example-1",
+                    "question": "A learner notices sweat after running. Explain where it comes from and name two substances it removes.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts.",
+                    "solution": [
+                      "Identify the sweat gland in the skin model.",
+                      "Trace the duct towards the skin surface.",
+                      "Locate the pore through which sweat leaves.",
+                      "State that sweat contains water and dissolved salts."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Excretion and the role of the skin diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/>undefined</svg>",
+                        "description": "Original simplified diagram for Excretion and the role of the skin. Use with the lesson explanation and a teacher-approved chart or model."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.worked-example-2",
+                    "question": "A learner says that passing undigested food is excretion. Correct the statement.",
+                    "answer": "Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": [
+                      "Identify the relevant scientific principle.",
+                      "Select evidence from the situation.",
+                      "Explain the result using accurate scientific vocabulary."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Excretion and the role of the skin diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/>undefined</svg>",
+                        "description": "Visual summary supporting the worked example."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.practice.q1",
+                    "stem": "Define excretion.",
+                    "answer": "Excretion is the removal of metabolic waste from the body.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.practice.q2",
+                    "stem": "Differentiate excretion from egestion.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.practice.q3",
+                    "stem": "Name two substances removed in sweat.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.practice.q4",
+                    "stem": "Which skin layer contains sweat glands?",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.practice.q5",
+                    "stem": "What is the function of a sweat pore?",
+                    "answer": "Excretion is the removal of metabolic waste from the body.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.exercise.q1",
+                    "stem": "Draw a simplified skin cross-section and label epidermis, dermis, sweat gland, duct, pore and hair.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.exercise.q2",
+                    "stem": "Prepare a table showing the waste removed by lungs, kidneys and skin.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.exercise.q3",
+                    "stem": "Explain why bathing and changing sweaty clothing support skin health.",
+                    "answer": "Excretion is the removal of metabolic waste from the body.  The lungs remove carbon dioxide, the kidneys remove excess water and salts in urine, and the skin removes water and some salts in sweat.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.exercise.q4",
+                    "stem": "Describe how a learner can observe the external appearance of skin safely using a hand lens.",
+                    "answer": "Excretion is the removal of metabolic waste from the body. The lungs remove carbon dioxide, the kidneys remove excess water and salts in urine, and the skin removes water and some salts in sweat. Egestion is the removal of undigested food from the digestive tract; it is not the same as excretion. The skin has an outer epidermis and an inner dermis. The dermis contains sweat glands, ducts and hair structures. Sweat is produced by sweat glands, travels along a duct and leaves through a sweat pore. At Grade 7, identify the named structures and the excretory role of sweat; do not study detailed homeostatic mechanisms.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.exercise.q5",
+                    "stem": "Explain why excretion is necessary for the body.",
+                    "answer": "Excretion is the removal of metabolic waste from the body.  The lungs remove carbon dioxide, the kidneys remove excess water and salts in urine, and the skin removes water and some salts in sweat.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q1",
+                    "stem": "Define excretion and give two examples of excretory products.",
+                    "answer": "Excretion is the removal of metabolic waste from the body.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q2",
+                    "stem": "Explain the difference between excretion and egestion.",
+                    "answer": "Excretion is the removal of metabolic waste from the body. The lungs remove carbon dioxide, the kidneys remove excess water and salts in urine, and the skin removes water and some salts in sweat. Egestion is the removal of undigested food from the digestive tract; it is not the same as excretion. The skin has an outer epidermis and an inner dermis. The dermis contains sweat glands, ducts and hair structures. Sweat is produced by sweat glands, travels along a duct and leaves through a sweat pore. At Grade 7, identify the named structures and the excretory role of sweat; do not study detailed homeostatic mechanisms.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q3",
+                    "stem": "Name the two main layers of the skin.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q4",
+                    "stem": "State the function of the epidermis.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q5",
+                    "stem": "State the function of the dermis in relation to sweat glands.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q6",
+                    "stem": "Describe the pathway of sweat from a gland to the skin surface.",
+                    "answer": "Excretion is the removal of metabolic waste from the body. The lungs remove carbon dioxide, the kidneys remove excess water and salts in urine, and the skin removes water and some salts in sweat. Egestion is the removal of undigested food from the digestive tract; it is not the same as excretion. The skin has an outer epidermis and an inner dermis. The dermis contains sweat glands, ducts and hair structures. Sweat is produced by sweat glands, travels along a duct and leaves through a sweat pore. At Grade 7, identify the named structures and the excretory role of sweat; do not study detailed homeostatic mechanisms.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q7",
+                    "stem": "Name two waste products removed in sweat.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q8",
+                    "stem": "Which organs remove carbon dioxide and urine from the body?",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q9",
+                    "stem": "Explain why skin hygiene is important.",
+                    "answer": "Excretion is the removal of metabolic waste from the body.  The lungs remove carbon dioxide, the kidneys remove excess water and salts in urine, and the skin removes water and some salts in sweat.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.excretion-and-skin.assessment.q10",
+                    "stem": "A learner claims that sweat is only water. Correct the claim scientifically.",
+                    "answer": "Sweat is produced by sweat glands in the dermis, passes through sweat ducts and leaves through pores. It contains water and dissolved salts, so it removes excess water and some salts. Passing undigested food is egestion. Excretion removes metabolic wastes such as carbon dioxide, excess water and salts.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "needs_review": true,
+            "review_status": "authored",
+            "source_pages": []
+          },
+          {
+            "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health",
+            "order": 2,
+            "title": "Urinary system, kidney disorders and kidney health",
+            "learning_outcomes": [
+              "Identify kidneys, renal blood vessels, ureters, urinary bladder and urethra on a diagram.",
+              "Trace the pathway of urine from the kidneys to the outside of the body.",
+              "Describe common factors associated with kidney disorders and habits that support kidney health."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or visual aid",
+              "Teacher-approved apparatus and safe locally available materials",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "The urinary system includes two kidneys, two ureters, a urinary bladder and a urethra. The kidneys filter blood and form urine containing excess water, salts and other wastes. Urine travels from the kidneys through the ureters to the bladder, where it is stored, and leaves through the urethra. The renal artery carries blood to a kidney and the renal vein carries blood away.",
+                  "Kidney problems may be associated with infections, untreated high blood pressure, diabetes, severe dehydration or misuse of some medicines. Healthy habits include drinking safe water, eating a balanced diet, maintaining hygiene, being physically active and using medicines only as advised by a qualified health professional. Grade 7 study focuses on external kidney structures and the urinary pathway, not nephrons or detailed osmoregulation."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.worked-example-1",
+                    "question": "Trace the route of urine from where it is formed until it leaves the body.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra.",
+                    "solution": [
+                      "Locate the kidneys on the diagram.",
+                      "Follow each ureter from a kidney to the bladder.",
+                      "Identify the bladder as the storage organ.",
+                      "Follow the urethra from the bladder to the outside."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Urinary system, kidney disorders and kidney health diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/>undefined</svg>",
+                        "description": "Original simplified diagram for Urinary system, kidney disorders and kidney health. Use with the lesson explanation and a teacher-approved chart or model."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.worked-example-2",
+                    "question": "A learner often takes medicine without adult or professional advice. Explain one possible risk to kidney health.",
+                    "answer": "Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": [
+                      "Identify the relevant scientific principle.",
+                      "Select evidence from the situation.",
+                      "Explain the result using accurate scientific vocabulary."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Urinary system, kidney disorders and kidney health diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/>undefined</svg>",
+                        "description": "Visual summary supporting the worked example."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.practice.q1",
+                    "stem": "Name the four main parts of the urinary system.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.practice.q2",
+                    "stem": "What is the function of the kidneys?",
+                    "answer": "The urinary system includes two kidneys, two ureters, a urinary bladder and a urethra.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.practice.q3",
+                    "stem": "Differentiate a ureter from the urethra.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.practice.q4",
+                    "stem": "What is the function of the urinary bladder?",
+                    "answer": "The urinary system includes two kidneys, two ureters, a urinary bladder and a urethra.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.practice.q5",
+                    "stem": "State two habits that support kidney health.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.exercise.q1",
+                    "stem": "Draw and label the urinary system showing kidneys, renal blood vessels, ureters, bladder and urethra.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.exercise.q2",
+                    "stem": "Use arrows to show the path urine takes from the kidney to the outside of the body.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.exercise.q3",
+                    "stem": "Create a seven-day log for habits that support kidney health.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.exercise.q4",
+                    "stem": "Research two factors that can contribute to kidney disorders using a teacher-approved health source.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.exercise.q5",
+                    "stem": "Explain why a person with persistent pain or changes in urination should seek medical advice rather than self-diagnose.",
+                    "answer": "The urinary system includes two kidneys, two ureters, a urinary bladder and a urethra.  The kidneys filter blood and form urine containing excess water, salts and other wastes.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q1",
+                    "stem": "Name the four main parts of the urinary system.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q2",
+                    "stem": "State the main function of the kidneys.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q3",
+                    "stem": "What is the role of the renal artery?",
+                    "answer": "The urinary system includes two kidneys, two ureters, a urinary bladder and a urethra.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q4",
+                    "stem": "What is the role of the renal vein?",
+                    "answer": "The urinary system includes two kidneys, two ureters, a urinary bladder and a urethra.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q5",
+                    "stem": "Differentiate the ureter and urethra.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q6",
+                    "stem": "Describe the pathway of urine from the kidneys to the outside of the body.",
+                    "answer": "The urinary system includes two kidneys, two ureters, a urinary bladder and a urethra. The kidneys filter blood and form urine containing excess water, salts and other wastes. Urine travels from the kidneys through the ureters to the bladder, where it is stored, and leaves through the urethra. The renal artery carries blood to a kidney and the renal vein carries blood away. Kidney problems may be associated with infections, untreated high blood pressure, diabetes, severe dehydration or misuse of some medicines. Healthy habits include drinking safe water, eating a balanced diet, maintaining hygiene, being physically active and using medicines only as advised by a qualified health professional. Grade 7 study focuses on external kidney structures and the urinary pathway, not nephrons or detailed osmoregulation.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q7",
+                    "stem": "State three factors that may contribute to kidney disorders.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q8",
+                    "stem": "Explain how drinking safe water supports kidney health.",
+                    "answer": "The urinary system includes two kidneys, two ureters, a urinary bladder and a urethra. The kidneys filter blood and form urine containing excess water, salts and other wastes. Urine travels from the kidneys through the ureters to the bladder, where it is stored, and leaves through the urethra. The renal artery carries blood to a kidney and the renal vein carries blood away. Kidney problems may be associated with infections, untreated high blood pressure, diabetes, severe dehydration or misuse of some medicines. Healthy habits include drinking safe water, eating a balanced diet, maintaining hygiene, being physically active and using medicines only as advised by a qualified health professional. Grade 7 study focuses on external kidney structures and the urinary pathway, not nephrons or detailed osmoregulation.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q9",
+                    "stem": "Give four daily habits that promote kidney and skin health.",
+                    "answer": "Urine is formed in a kidney, passes down a ureter into the urinary bladder, is stored there and leaves the body through the urethra. Some medicines can harm the kidneys when misused or taken in unsuitable amounts. The learner should tell a trusted adult and use medicines only according to qualified health advice.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.living-things-and-the-environment.human-excretory-system.urinary-system-and-kidney-health.assessment.q10",
+                    "stem": "Explain why medicines should be taken only as directed by a qualified health professional.",
+                    "answer": "The urinary system includes two kidneys, two ureters, a urinary bladder and a urethra.  The kidneys filter blood and form urine containing excess water, salts and other wastes.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "needs_review": true,
+            "review_status": "authored",
+            "source_pages": []
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+BEGIN;
+ALTER FUNCTION public.is_admin() SET search_path = pg_catalog;
+ALTER FUNCTION public.trigger_set_timestamp() SET search_path = pg_catalog;
+REVOKE ALL ON FUNCTION public.is_admin() FROM PUBLIC;
+REVOKE ALL ON FUNCTION public.is_admin() FROM anon;
+GRANT EXECUTE ON FUNCTION public.is_admin() TO authenticated;
+GRANT EXECUTE ON FUNCTION public.is_admin() TO service_role;
+REVOKE ALL ON FUNCTION public.rls_auto_enable() FROM PUBLIC;
+REVOKE ALL ON FUNCTION public.rls_auto_enable() FROM anon;
+REVOKE ALL ON FUNCTION public.rls_auto_enable() FROM authenticated;
+GRANT EXECUTE ON FUNCTION public.rls_auto_enable() TO postgres;
+COMMIT;

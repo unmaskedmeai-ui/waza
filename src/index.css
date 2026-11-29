@@ -1,0 +1,568 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --waza-primary: #0B192C;
+    --waza-primary-hover: #173655;
+    --waza-bg: #F8FAFC;
+    --waza-card-border: rgba(217, 183, 107, 0.25);
+  }
+
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  body {
+    background-color: #F8FAFC;
+    color: #0B192C;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
+
+/* Public marketing pages must use document scrolling; authenticated workspaces retain their fixed app shell. */
+html.public-marketing-scroll,
+body.public-marketing-scroll {
+  height: auto;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: auto;
+}
+
+/* Dark Mode Global Overrides */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #071321;
+  color: #F1F5F9;
+}
+
+/* WazaSchool Premium Grid Pattern from theme reference */
+.waza-hero-grid {
+  background-color: #F8FAFC;
+  background-image: 
+    linear-gradient(to right, rgba(210, 230, 252, 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(210, 230, 252, 0.45) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.dark .waza-hero-grid {
+  background-color: #11182e;
+  background-image: 
+    linear-gradient(to right, rgba(99, 102, 241, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.15) 1px, transparent 1px);
+}
+
+/* Waza School glassy cards */
+
+.waza-card {
+  background-color: rgba(255, 255, 255, 0.98);
+  border: 1px solid rgba(219, 234, 254, 0.9);
+  box-shadow: 0 2px 12px -2px rgba(37, 99, 235, 0.06), 0 1px 3px rgba(0, 0, 0, 0.02);
+  border-radius: 14px;
+}
+
+.dark .waza-card {
+  background-color: #0b192c;
+  border-color: rgba(217, 183, 107, 0.25);
+  box-shadow: 0 4px 20px -2px rgba(10, 15, 35, 0.45);
+  color: #F8FAFC;
+}
+
+.waza-card-interactive {
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.waza-card-interactive:hover {
+  border-color: rgba(147, 197, 253, 0.9);
+  box-shadow: 0 8px 24px -4px rgba(30, 64, 175, 0.08);
+  transform: translateY(-1px);
+}
+
+/* Digital Whiteboard chalkboard style */
+.whiteboard-surface {
+  background: radial-gradient(circle at 50% 50%, #1e293b 0%, #0f172a 100%);
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.5);
+  font-family: 'STIX Two Text', 'JetBrains Mono', serif;
+}
+
+/* Orbital Rotating Keyframes with Upright Counter-Rotation and Bounciness */
+@keyframes orbitSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes orbitSpinReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes cardCounterSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+
+@keyframes cardCounterSpinReverse {
+  from { transform: rotate(-360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes cardBouncyBobbing {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  30% {
+    transform: translateY(-9px) scale(1.025);
+  }
+  60% {
+    transform: translateY(3px) scale(0.985);
+  }
+}
+
+.animate-orbit-slow {
+  animation: orbitSpin 48s linear infinite;
+}
+
+.animate-orbit-reverse {
+  animation: orbitSpinReverse 56s linear infinite;
+}
+
+.animate-counter-spin {
+  animation: cardCounterSpin 48s linear infinite;
+}
+
+.animate-counter-spin-reverse {
+  animation: cardCounterSpinReverse 56s linear infinite;
+}
+
+.animate-bouncy-bob {
+  animation: cardBouncyBobbing 4.2s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+}
+
+.animate-bouncy-bob-delayed {
+  animation: cardBouncyBobbing 4.8s cubic-bezier(0.34, 1.56, 0.64, 1) infinite 1.4s;
+}
+
+.animate-bouncy-bob-alt {
+  animation: cardBouncyBobbing 3.8s cubic-bezier(0.34, 1.56, 0.64, 1) infinite 0.8s;
+}
+
+.orbit-track:hover,
+.orbit-track:hover * {
+  animation-play-state: paused !important;
+}
+
+/* 3D Galaxy Tilt & Orbit Animation for Full-Page Immersion */
+.galaxy-3d-scene {
+  perspective: 1200px;
+  perspective-origin: 50% 50%;
+}
+
+.galaxy-plane {
+  transform-style: preserve-3d;
+  transform: rotateX(58deg) rotateZ(-22deg);
+}
+
+@keyframes galaxySpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes galaxySpinReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+/* Counter-tilting keeps cards facing the viewer upright in 3D space */
+@keyframes galaxyBillboarding {
+  from {
+    transform: rotate(0deg) rotateZ(22deg) rotateX(-58deg);
+  }
+  to {
+    transform: rotate(-360deg) rotateZ(22deg) rotateX(-58deg);
+  }
+}
+
+@keyframes galaxyBillboardingReverse {
+  from {
+    transform: rotate(0deg) rotateZ(22deg) rotateX(-58deg);
+  }
+  to {
+    transform: rotate(360deg) rotateZ(22deg) rotateX(-58deg);
+  }
+}
+
+.animate-galaxy-spin {
+  animation: galaxySpin 55s linear infinite;
+}
+
+.animate-galaxy-spin-reverse {
+  animation: galaxySpinReverse 68s linear infinite;
+}
+
+.animate-galaxy-billboard {
+  animation: galaxyBillboarding 55s linear infinite;
+}
+
+.animate-galaxy-billboard-reverse {
+  animation: galaxyBillboardingReverse 68s linear infinite;
+}
+
+/* Handwriting progressive reveal */
+
+
+@keyframes writingDraw {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+.handwritten-text {
+  font-family: 'STIX Two Text', cursive, serif;
+}
+
+/* Print styling for KNEC exams */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
+
+
+
+/* Production Super Admin executive dashboard — global rules matching the executive layout and theme */
+
+body:has(.super-admin-theme) { background: #f0f4fc !important; }
+.super-admin-theme { background: #f0f4fc !important; color: #0f172a !important; min-height: 100vh; }
+.super-admin-theme > header { position: fixed !important; top: 18px !important; left: 286px !important; right: 18px !important; width: auto !important; height: 58px !important; min-height: 58px !important; border: 1px solid rgba(255,255,255,.95) !important; border-radius: 20px !important; background: #071321 !important; background-color: #071321 !important; background-image: none !important; padding: 0 18px !important; box-shadow: 0 4px 20px rgba(7,19,33,.24) !important; z-index: 50 !important; color: #ffffff !important; border: 1px solid rgba(217,183,107,.45) !important; }
+.super-admin-theme > .flex-1 { gap: 0 !important; padding: 0 !important; align-items: stretch !important; }
+.super-admin-theme aside:not([aria-hidden="true"]) { position: fixed !important; left: 18px !important; top: 18px !important; bottom: 18px !important; width: 276px !important; min-width: 276px !important; max-width: 276px !important; height: auto !important; margin: 0 !important; border-radius: 26px !important; background: linear-gradient(180deg, #1b254b 0%, #171f40 100%) !important; border: 1px solid rgba(147, 197, 253, 0.18) !important; color: #f3f5ff !important; box-shadow: 0 12px 36px rgba(15,23,42,.22) !important; z-index: 55 !important; }
+.super-admin-theme aside .text-slate-900, .super-admin-theme aside .text-slate-800 { color: #f2f5ff !important; }
+.super-admin-theme aside .text-slate-500, .super-admin-theme aside .text-slate-400 { color: #94a3b8 !important; }
+.super-admin-theme aside .border-b { border-color: rgba(255,255,255,.08) !important; }
+.super-admin-theme .super-admin-main { margin-left: 0 !important; width: 100% !important; padding: 84px 18px 18px !important; max-width: none !important; }
+.super-admin-theme [data-super-admin-dashboard] { width: 100% !important; }
+.super-admin-theme .super-admin-overview-content { display: flex !important; flex-direction: column !important; gap: 20px !important; }
+.super-admin-theme .super-admin-overview-hero {
+  background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 38%, #4f46e5 72%, #7c3aed 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  box-shadow: 0 4px 16px -2px rgba(37, 99, 235, 0.25) !important;
+  border-radius: 18px !important;
+  padding: 12px 18px !important;
+}
+.super-admin-theme .super-admin-overview-hero h1,
+.super-admin-theme .super-admin-overview-hero h2 {
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  line-height: 1.25 !important;
+}
+.super-admin-theme .waza-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1px solid rgba(219, 234, 254, 0.85);
+  box-shadow: 0 2px 14px -2px rgba(37, 99, 235, 0.06);
+}
+.super-admin-theme .super-admin-kpi {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.super-admin-theme .super-admin-kpi:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -4px rgba(37, 99, 235, 0.1);
+}
+.super-admin-theme table thead th {
+  background-color: #f8fafc;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 11px;
+}
+@media (max-width: 1023px) {
+  .super-admin-theme > header {
+    left: 14px !important;
+    right: 14px !important;
+    top: 14px !important;
+  }
+  .super-admin-theme nav[aria-label="Main"]:not(.translate-x-0),
+  .super-admin-theme aside:not(.translate-x-0) {
+    transform: translateX(-110%) !important;
+  }
+  .super-admin-theme nav[aria-label="Main"].translate-x-0,
+  .super-admin-theme aside.translate-x-0 {
+    transform: translateX(0) !important;
+  }
+  .super-admin-theme .super-admin-main {
+    margin-left: 0 !important;
+    width: 100% !important;
+    padding-top: 84px !important;
+    padding-bottom: 96px !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .super-admin-theme > header {
+    left: 286px !important;
+    right: 18px !important;
+    top: 18px !important;
+  }
+  .super-admin-theme nav[aria-label="Main"],
+  .super-admin-theme aside {
+    left: 0 !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    width: 268px !important;
+    max-width: 268px !important;
+    transform: translateX(0) !important;
+    position: fixed !important;
+  }
+  .super-admin-theme .super-admin-main {
+    margin-left: 268px !important;
+    width: calc(100% - 268px) !important;
+    padding-top: 92px !important;
+    padding-bottom: 32px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Responsive font-size adjustments to ensure headings and body text scale appropriately without overflowing */
+  html {
+    font-size: 15px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  h1, .h1 {
+    font-size: clamp(1.35rem, 5.5vw, 1.75rem);
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  h2, .h2 {
+    font-size: clamp(1.15rem, 4.5vw, 1.4rem);
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  h3, .h3 {
+    font-size: clamp(1.05rem, 3.8vw, 1.25rem);
+    line-height: 1.35;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  h4, .h4 {
+    font-size: clamp(0.95rem, 3.2vw, 1.1rem);
+    line-height: 1.4;
+    overflow-wrap: break-word;
+  }
+
+  h5, h6 {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    overflow-wrap: break-word;
+  }
+
+  p, li, dd {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+  }
+
+  h1, h2, h3, h4, h5, h6, p, blockquote, figcaption {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+  }
+
+  .super-admin-theme > header {
+    left: 10px !important;
+    right: 10px !important;
+    top: 10px !important;
+    height: 52px !important;
+    min-height: 52px !important;
+    padding: 0 12px !important;
+    border-radius: 18px !important;
+  }
+  .super-admin-theme aside:not([aria-hidden="true"]) {
+    left: 0 !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: 100dvh !important;
+    width: 290px !important;
+    max-width: 85vw !important;
+    border-radius: 0 24px 24px 0 !important;
+    margin: 0 !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45) !important;
+  }
+  .super-admin-theme .super-admin-main {
+    padding: 72px 12px 92px !important;
+  }
+  .super-admin-theme .super-admin-overview-hero {
+    padding: 10px 14px !important;
+    border-radius: 16px !important;
+  }
+  .super-admin-theme .waza-card {
+    border-radius: 20px !important;
+  }
+}
+
+/* Utilities for clean mobile scrolling without chunky scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+
+/* Keep the in-page curriculum navigator inside the Learn content column.
+   The legacy .super-admin-theme sidebar rules target all <aside> elements,
+   so explicitly exempt this nested navigator from fixed global navigation styles. */
+.super-admin-theme aside.curriculum-navigator:not([aria-hidden="true"]) {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  z-index: auto !important;
+}
+
+
+/* Keep topic and subtopic labels readable inside the Learn curriculum navigator. */
+.super-admin-theme aside.curriculum-navigator .text-slate-900,
+.super-admin-theme aside.curriculum-navigator .text-slate-800,
+.super-admin-theme aside.curriculum-navigator .text-slate-700,
+.super-admin-theme aside.curriculum-navigator .text-slate-600,
+.super-admin-theme aside.curriculum-navigator .text-black {
+  color: #000000 !important;
+}
+
+
+/* Global WazaSchool navy-and-gold dark theme surfaces */
+.dark .waza-card,
+.dark [class*="rounded-2xl"][class*="bg-white"] {
+  background-color: #0b192c;
+  border-color: rgba(217, 183, 107, 0.22);
+  color: #f8fafc;
+}
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-gray-900,
+.dark .text-gray-800 {
+  color: #f1f5f9;
+}
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-blue-100 {
+  border-color: rgba(217, 183, 107, 0.2);
+}
+.dark .bg-slate-50,
+.dark .bg-blue-50 {
+  background-color: #102039;
+}
+
+
+/* WazaSchool theme completion: make utility-based workspace surfaces respond to the global theme. */
+.dark body {
+  background-color: #071321 !important;
+  color: #e2e8f0;
+}
+.dark #root,
+.dark #root > div {
+  background-color: #071321;
+  color: #e2e8f0;
+}
+.dark .bg-white,
+.dark .bg-white\/95,
+.dark .bg-white\/90 {
+  background-color: #102039 !important;
+}
+.dark .bg-slate-50,
+.dark .bg-slate-50\/50,
+.dark .bg-slate-50\/60,
+.dark .bg-slate-100 {
+  background-color: #0b192c !important;
+}
+.dark .bg-blue-50,
+.dark .bg-blue-50\/50,
+.dark .bg-blue-50\/60,
+.dark .bg-indigo-50,
+.dark .bg-amber-50 {
+  background-color: #142b45 !important;
+}
+.dark .text-slate-950,
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-gray-900 {
+  color: #f1f5f9 !important;
+}
+.dark .text-slate-700,
+.dark .text-slate-600,
+.dark .text-slate-500,
+.dark .text-gray-600 {
+  color: #cbd5e1 !important;
+}
+.dark .border-slate-100,
+.dark .border-slate-200,
+.dark .border-blue-100,
+.dark .border-blue-200,
+.dark .border-gray-200 {
+  border-color: rgba(148, 163, 184, .24) !important;
+}
+.dark input:not([type="checkbox"]):not([type="radio"]),
+.dark textarea,
+.dark select {
+  background-color: #0b192c;
+  color: #f1f5f9;
+  border-color: rgba(148, 163, 184, .35);
+}
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #94a3b8;
+}
+.dark .super-admin-theme,
+.dark body:has(.super-admin-theme),
+.dark .super-admin-theme .waza-card {
+  background-color: #071321 !important;
+  color: #e2e8f0 !important;
+}
+.dark .super-admin-theme .waza-card {
+  border-color: rgba(217, 183, 107, .25) !important;
+}
+.dark .super-admin-theme table thead th {
+  background-color: #102039 !important;
+  color: #e2e8f0 !important;
+}
+.dark .super-admin-theme .super-admin-main {
+  color: #e2e8f0 !important;
+}

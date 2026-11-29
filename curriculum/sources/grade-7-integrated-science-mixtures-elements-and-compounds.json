@@ -1,0 +1,1228 @@
+{
+  "meta": {
+    "schema_version": "2.0.0",
+    "grade": 7,
+    "subject_id": "integrated-science",
+    "subject": "Integrated Science",
+    "curriculum_framework": "Kenyan CBE",
+    "source_key": "grade-7-integrated-science-mixtures-elements-and-compounds",
+    "title": "Grade 7 Integrated Science — Mixtures, Elements and Compounds",
+    "status": "draft_super_admin_review",
+    "approval_status": "draft",
+    "target_score_threshold": 70,
+    "needs_review": true,
+    "suggested_lessons": 40,
+    "notes": [
+      "Aligned to the KICD Grade 7 Integrated Science Curriculum Design, revised 2024.",
+      "Original WazaSchool teaching explanations, worked examples, guided practice, independent exercises and assessment questions are draft learning resources requiring subject-teacher and Super Admin review.",
+      "Visual aids are simplified original teaching diagrams. Teachers should supplement them with approved charts, models, apparatus and safe practical demonstrations.",
+      "No source in this bundle is approved or published.",
+      "Includes the full KICD acids, bases and indicators sub-strand with litmus and plant-indicator activities."
+    ]
+  },
+  "strand": {
+    "id": "mixtures-elements-and-compounds",
+    "title": "Mixtures, Elements and Compounds",
+    "grade": 7,
+    "topics": [
+      {
+        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures",
+        "title": "Mixtures",
+        "order": 1,
+        "suggested_lessons": 18,
+        "concepts": [
+          {
+            "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types",
+            "order": 1,
+            "title": "Solutions, solutes, solvents and types of mixtures",
+            "learning_outcomes": [
+              "Distinguish homogeneous and heterogeneous mixtures using visible composition.",
+              "Identify solute, solvent and solution in familiar solid-liquid and liquid-liquid mixtures.",
+              "Classify examples of solid-solid, solid-liquid, liquid-liquid and gas-gas mixtures."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "A mixture contains two or more substances physically combined. In a homogeneous mixture, composition is uniform throughout; in a heterogeneous mixture, different parts can be distinguished. A solution is a homogeneous mixture.",
+                  "The solute is the substance dissolved; the solvent is the substance that dissolves it. In salt solution, salt is the solute and water is the solvent. Air is a homogeneous mixture of gases; soil is heterogeneous. Brass is a solid-solid alloy; vinegar is a liquid-liquid solution."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.worked-example-1",
+                    "question": "A learner dissolves one spoon of sugar in a glass of water. Identify the solute, solvent and type of mixture.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly.",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"mixture teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><rect x=\"75\" y=\"50\" width=\"180\" height=\"130\" rx=\"15\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"4\"/><circle cx=\"115\" cy=\"90\" r=\"8\" fill=\"#2563eb\"/><circle cx=\"165\" cy=\"120\" r=\"8\" fill=\"#2563eb\"/><circle cx=\"210\" cy=\"80\" r=\"8\" fill=\"#2563eb\"/><text x=\"165\" y=\"210\" text-anchor=\"middle\" font-size=\"18\">Uniform solution</text><rect x=\"380\" y=\"50\" width=\"180\" height=\"130\" rx=\"15\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><circle cx=\"415\" cy=\"90\" r=\"10\" fill=\"#b45309\"/><rect x=\"455\" y=\"115\" width=\"18\" height=\"18\" fill=\"#2563eb\"/><circle cx=\"520\" cy=\"80\" r=\"10\" fill=\"#b45309\"/><text x=\"470\" y=\"210\" text-anchor=\"middle\" font-size=\"18\">Non-uniform mixture</text></svg>",
+                        "description": "Original simplified teaching diagram for Solutions, solutes, solvents and types of mixtures. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"mixture teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><rect x=\"75\" y=\"50\" width=\"180\" height=\"130\" rx=\"15\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"4\"/><circle cx=\"115\" cy=\"90\" r=\"8\" fill=\"#2563eb\"/><circle cx=\"165\" cy=\"120\" r=\"8\" fill=\"#2563eb\"/><circle cx=\"210\" cy=\"80\" r=\"8\" fill=\"#2563eb\"/><text x=\"165\" y=\"210\" text-anchor=\"middle\" font-size=\"18\">Uniform solution</text><rect x=\"380\" y=\"50\" width=\"180\" height=\"130\" rx=\"15\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"4\"/><circle cx=\"415\" cy=\"90\" r=\"10\" fill=\"#b45309\"/><rect x=\"455\" y=\"115\" width=\"18\" height=\"18\" fill=\"#2563eb\"/><circle cx=\"520\" cy=\"80\" r=\"10\" fill=\"#b45309\"/><text x=\"470\" y=\"210\" text-anchor=\"middle\" font-size=\"18\">Non-uniform mixture</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.practice.q1",
+                    "stem": "Define a mixture.",
+                    "answer": "A mixture contains two or more substances physically combined.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.practice.q2",
+                    "stem": "Differentiate homogeneous and heterogeneous mixtures.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.practice.q3",
+                    "stem": "Identify the solute and solvent in salt water.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.practice.q4",
+                    "stem": "Give one example of a gas-gas mixture.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.practice.q5",
+                    "stem": "Why is soil classified as a heterogeneous mixture?",
+                    "answer": "A mixture contains two or more substances physically combined.  In a homogeneous mixture, composition is uniform throughout; in a heterogeneous mixture, different parts can be distinguished.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.exercise.q1",
+                    "stem": "Classify air, clean salt solution, soil, brass and muddy water, giving a reason for each.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.exercise.q2",
+                    "stem": "Prepare a labelled drawing showing solute particles distributed uniformly in a solvent.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.exercise.q3",
+                    "stem": "Investigate how stirring affects the time taken for a safe solute such as sugar to dissolve; keep water volume and temperature controlled.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.exercise.q4",
+                    "stem": "Prepare a table of four mixtures used in the home and identify their components.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.exercise.q5",
+                    "stem": "Explain why a solution may look like a pure substance even though it contains more than one substance.",
+                    "answer": "A mixture contains two or more substances physically combined.  In a homogeneous mixture, composition is uniform throughout; in a heterogeneous mixture, different parts can be distinguished.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q1",
+                    "stem": "Explain the meaning of a mixture and state two properties of mixtures.",
+                    "answer": "A mixture contains two or more substances physically combined.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q2",
+                    "stem": "Define solute, solvent and solution using a named example.",
+                    "answer": "A mixture contains two or more substances physically combined.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q3",
+                    "stem": "Classify air as homogeneous or heterogeneous and justify your answer.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q4",
+                    "stem": "Explain why muddy water is heterogeneous.",
+                    "answer": "A mixture contains two or more substances physically combined.  In a homogeneous mixture, composition is uniform throughout; in a heterogeneous mixture, different parts can be distinguished.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q5",
+                    "stem": "Give one example each of solid-solid, solid-liquid, liquid-liquid and gas-gas mixtures.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q6",
+                    "stem": "A learner dissolves salt in water. State two ways to recover or investigate the components.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q7",
+                    "stem": "Compare a solution and a suspension using appearance and uniformity.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q8",
+                    "stem": "Explain why brass is described as a mixture rather than a single element.",
+                    "answer": "A mixture contains two or more substances physically combined.  In a homogeneous mixture, composition is uniform throughout; in a heterogeneous mixture, different parts can be distinguished.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q9",
+                    "stem": "Identify the components of a named household mixture and classify it.",
+                    "answer": "Sugar is the solute, water is the solvent and the resulting sugar solution is a homogeneous solid-liquid mixture because the dissolved sugar is distributed uniformly. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.solutions-and-mixture-types.assessment.q10",
+                    "stem": "Describe how you would prepare a fair comparison of the dissolving of sugar in water at two temperatures.",
+                    "answer": "A mixture contains two or more substances physically combined. In a homogeneous mixture, composition is uniform throughout; in a heterogeneous mixture, different parts can be distinguished. A solution is a homogeneous mixture. The solute is the substance dissolved; the solvent is the substance that dissolves it. In salt solution, salt is the solute and water is the solvent. Air is a homogeneous mixture of gases; soil is heterogeneous. Brass is a solid-solid alloy; vinegar is a liquid-liquid solution.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          },
+          {
+            "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods",
+            "order": 2,
+            "title": "Separating homogeneous mixtures and their applications",
+            "learning_outcomes": [
+              "Select a suitable method for separating a homogeneous mixture based on differences in physical properties.",
+              "Describe evaporation, crystallisation, simple and fractional distillation, sublimation, solvent extraction and chromatography.",
+              "Relate separation methods to water treatment, salt production, petroleum processing and food or medicine testing."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or original WazaSchool visual aid",
+              "Teacher-approved apparatus and safe locally available materials for the activity",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Mixtures can be separated because their components have different physical properties. Evaporation removes a volatile solvent; crystallisation forms purified solid crystals; simple distillation collects a solvent after evaporation and condensation; fractional distillation separates miscible liquids with different boiling points.",
+                  "Sublimation separates a solid that changes directly to gas from one that does not. Solvent extraction uses a suitable solvent to dissolve one component. Chromatography separates dissolved substances because they move at different rates through a stationary material. Select the method according to the substances and their properties."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.worked-example-1",
+                    "question": "A learner wants to obtain clean water from a salt solution. Which method is suitable if both water and salt are to be recovered?",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised.",
+                    "solution": [
+                      "Identify the scientific concept being tested.",
+                      "Apply the concept to the details in the question.",
+                      "State the conclusion and give the scientific reason."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"separation teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><path d=\"M90 50H230L180 120V185H140V120Z\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M145 120H175\" stroke=\"#b45309\" stroke-width=\"5\"/><path d=\"M320 65H410V145H320Z\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"4\"/><path d=\"M410 90H500V145H410\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"4\"/><text x=\"160\" y=\"215\" text-anchor=\"middle\" font-size=\"18\">Filter</text><text x=\"410\" y=\"185\" text-anchor=\"middle\" font-size=\"18\">Distillation</text></svg>",
+                        "description": "Original simplified teaching diagram for Separating homogeneous mixtures and their applications. Labels and diagram are for concept introduction and should be supplemented with teacher explanation."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.worked-example-2",
+                    "question": "A learner is asked to explain the same concept to a classmate using a local example. What should a strong explanation include?",
+                    "answer": "A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": [
+                      "Define the key term accurately.",
+                      "Choose a familiar example from home, school or the Kenyan community.",
+                      "Explain the link between the example and the concept."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"separation teaching diagram\"><rect width=\"640\" height=\"240\" rx=\"18\" fill=\"#f8fafc\"/><path d=\"M90 50H230L180 120V185H140V120Z\" fill=\"#dbeafe\" stroke=\"#2563eb\" stroke-width=\"4\"/><path d=\"M145 120H175\" stroke=\"#b45309\" stroke-width=\"5\"/><path d=\"M320 65H410V145H320Z\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"4\"/><path d=\"M410 90H500V145H410\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"4\"/><text x=\"160\" y=\"215\" text-anchor=\"middle\" font-size=\"18\">Filter</text><text x=\"410\" y=\"185\" text-anchor=\"middle\" font-size=\"18\">Distillation</text></svg>",
+                        "description": "Visual summary to support discussion and recall."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Attempt these with your teacher or learning partner. Explain your reasoning and check your answers against the feedback.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.practice.q1",
+                    "stem": "Which method is used to obtain salt crystals from seawater?",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.practice.q2",
+                    "stem": "How does simple distillation differ from evaporation?",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.practice.q3",
+                    "stem": "What property is used in fractional distillation?",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.practice.q4",
+                    "stem": "What is the purpose of the stationary phase in chromatography?",
+                    "answer": "Mixtures can be separated because their components have different physical properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.practice.q5",
+                    "stem": "Give one everyday or industrial application of solvent extraction.",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Complete the tasks independently. Show working, labelled diagrams or observations where relevant.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.exercise.q1",
+                    "stem": "Draw and label a simple distillation setup, including flask, heat source, condenser and receiver.",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.exercise.q2",
+                    "stem": "Choose suitable separation methods for salt water, coloured ink, a mixture of iodine and sand, and two miscible liquids with different boiling points.",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.exercise.q3",
+                    "stem": "Describe how chromatography could be used to compare food colourings on paper.",
+                    "answer": "Mixtures can be separated because their components have different physical properties. Evaporation removes a volatile solvent; crystallisation forms purified solid crystals; simple distillation collects a solvent after evaporation and condensation; fractional distillation separates miscible liquids with different boiling points. Sublimation separates a solid that changes directly to gas from one that does not. Solvent extraction uses a suitable solvent to dissolve one component. Chromatography separates dissolved substances because they move at different rates through a stationary material. Select the method according to the substances and their properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.exercise.q4",
+                    "stem": "Explain how crystallisation can produce purer crystals than simply drying a solution quickly.",
+                    "answer": "Mixtures can be separated because their components have different physical properties. Evaporation removes a volatile solvent; crystallisation forms purified solid crystals; simple distillation collects a solvent after evaporation and condensation; fractional distillation separates miscible liquids with different boiling points. Sublimation separates a solid that changes directly to gas from one that does not. Solvent extraction uses a suitable solvent to dissolve one component. Chromatography separates dissolved substances because they move at different rates through a stationary material. Select the method according to the substances and their properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.exercise.q5",
+                    "stem": "Prepare a table linking each separation method to the physical property on which it depends.",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer all questions. Use scientific vocabulary and give reasons where requested. Suggested mastery threshold: 70%.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q1",
+                    "stem": "Explain why physical separation methods can be used to separate mixtures without making new substances.",
+                    "answer": "Mixtures can be separated because their components have different physical properties.  Evaporation removes a volatile solvent; crystallisation forms purified solid crystals; simple distillation collects a solvent after evaporation and condensation; fractional distillation separates miscible liquids with different boiling points.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q2",
+                    "stem": "Describe how evaporation can be used to obtain salt from salty water.",
+                    "answer": "Mixtures can be separated because their components have different physical properties. Evaporation removes a volatile solvent; crystallisation forms purified solid crystals; simple distillation collects a solvent after evaporation and condensation; fractional distillation separates miscible liquids with different boiling points. Sublimation separates a solid that changes directly to gas from one that does not. Solvent extraction uses a suitable solvent to dissolve one component. Chromatography separates dissolved substances because they move at different rates through a stationary material. Select the method according to the substances and their properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q3",
+                    "stem": "Outline the steps of simple distillation and state what is collected.",
+                    "answer": "Mixtures can be separated because their components have different physical properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q4",
+                    "stem": "Why is fractional distillation used for separating miscible liquids with close boiling points?",
+                    "answer": "Mixtures can be separated because their components have different physical properties.  Evaporation removes a volatile solvent; crystallisation forms purified solid crystals; simple distillation collects a solvent after evaporation and condensation; fractional distillation separates miscible liquids with different boiling points.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q5",
+                    "stem": "Explain the principle of sublimation and give a suitable example.",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q6",
+                    "stem": "Describe how paper chromatography separates dyes in ink.",
+                    "answer": "Mixtures can be separated because their components have different physical properties. Evaporation removes a volatile solvent; crystallisation forms purified solid crystals; simple distillation collects a solvent after evaporation and condensation; fractional distillation separates miscible liquids with different boiling points. Sublimation separates a solid that changes directly to gas from one that does not. Solvent extraction uses a suitable solvent to dissolve one component. Chromatography separates dissolved substances because they move at different rates through a stationary material. Select the method according to the substances and their properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q7",
+                    "stem": "What is solvent extraction and what property makes it useful?",
+                    "answer": "Mixtures can be separated because their components have different physical properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q8",
+                    "stem": "State two real-life applications of separating mixtures.",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q9",
+                    "stem": "A sample contains water and dissolved salt. Explain how to recover the water and the salt.",
+                    "answer": "Mixtures can be separated because their components have different physical properties. Evaporation removes a volatile solvent; crystallisation forms purified solid crystals; simple distillation collects a solvent after evaporation and condensation; fractional distillation separates miscible liquids with different boiling points. Sublimation separates a solid that changes directly to gas from one that does not. Solvent extraction uses a suitable solvent to dissolve one component. Chromatography separates dissolved substances because they move at different rates through a stationary material. Select the method according to the substances and their properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.mixtures.separation-methods.assessment.q10",
+                    "stem": "Select and justify a separation method for a mixture of coloured dyes in a drink.",
+                    "answer": "Simple distillation is suitable. Heat the solution so water evaporates, pass the vapour through a condenser and collect the condensed water. Salt remains in the flask and can be recovered after the remaining solution is evaporated and crystallised. A correct scientific definition, a relevant local example and a reason that links the example to the scientific idea.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "source_pages": [],
+            "needs_review": true,
+            "review_status": "authored"
+          }
+        ]
+      },
+      {
+        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators",
+        "title": "Acids, Bases and Indicators",
+        "order": 2,
+        "suggested_lessons": 22,
+        "concepts": [
+          {
+            "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus",
+            "order": 1,
+            "title": "Acids, bases, physical properties and litmus testing",
+            "learning_outcomes": [
+              "Describe familiar physical properties of acids and bases without tasting or directly touching them.",
+              "Use red and blue litmus paper to identify acidic and basic solutions safely.",
+              "Classify selected familiar substances using teacher-approved indicator tests."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or visual aid",
+              "Teacher-approved apparatus and safe locally available materials",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Acids and bases are groups of substances with different chemical properties. Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals. Acids may react with some metals and can be corrosive when concentrated. Bases often feel slippery, but learners must never touch unknown substances to identify them. Some bases are caustic.",
+                  "Indicators are substances that change colour in acidic or basic conditions. Blue litmus turns red in an acidic solution; red litmus turns blue in a basic solution. A neutral solution does not change red or blue litmus. Use only small, teacher-approved samples, wear protection and never mix household cleaners."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.worked-example-1",
+                    "question": "Blue litmus paper turns red when dipped into a clear sample. What can be concluded?",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration.",
+                    "solution": [
+                      "Observe the original colour of the litmus paper.",
+                      "Dip only the tip into the teacher-approved sample.",
+                      "Compare the colour after testing with the original colour.",
+                      "Record the result and conclude that the sample is acidic."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Acids, bases, physical properties and litmus testing diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/>undefined</svg>",
+                        "description": "Original simplified diagram for Acids, bases, physical properties and litmus testing. Use with the lesson explanation and a teacher-approved chart or model."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.worked-example-2",
+                    "question": "A learner tests a neutral salt solution using red and blue litmus. Predict the observations.",
+                    "answer": "Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": [
+                      "Identify the relevant scientific principle.",
+                      "Select evidence from the situation.",
+                      "Explain the result using accurate scientific vocabulary."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Acids, bases, physical properties and litmus testing diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/>undefined</svg>",
+                        "description": "Visual summary supporting the worked example."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.practice.q1",
+                    "stem": "What is an acid? Give one familiar example.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.practice.q2",
+                    "stem": "What colour change occurs when blue litmus is placed in an acidic solution?",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration. Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.practice.q3",
+                    "stem": "What colour change occurs when red litmus is placed in a basic solution?",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration. Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.practice.q4",
+                    "stem": "Why must learners never taste an unknown solution?",
+                    "answer": "Acids and bases are groups of substances with different chemical properties.  Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.practice.q5",
+                    "stem": "What can litmus testing tell you, and what can it not tell you?",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration. Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.exercise.q1",
+                    "stem": "Prepare a results table for testing vinegar, lemon juice, clean water and a teacher-approved dilute soap solution with red and blue litmus.",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration. Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.exercise.q2",
+                    "stem": "Explain why the appearance of a liquid is not enough to classify it as an acid or base.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties.  Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.exercise.q3",
+                    "stem": "Describe a safe procedure for testing three labelled samples with litmus paper.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties. Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals. Acids may react with some metals and can be corrosive when concentrated. Bases often feel slippery, but learners must never touch unknown substances to identify them. Some bases are caustic. Indicators are substances that change colour in acidic or basic conditions. Blue litmus turns red in an acidic solution; red litmus turns blue in a basic solution. A neutral solution does not change red or blue litmus. Use only small, teacher-approved samples, wear protection and never mix household cleaners.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.exercise.q4",
+                    "stem": "Compare the expected litmus results for an acidic, basic and neutral solution.",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration. Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.exercise.q5",
+                    "stem": "Write two safety rules for handling household cleaning products during a science activity.",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration. Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q1",
+                    "stem": "Define an acid and a base in terms suitable for Grade 7.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q2",
+                    "stem": "State the effect of an acid on blue litmus paper.",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration. Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q3",
+                    "stem": "State the effect of a base on red litmus paper.",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration. Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q4",
+                    "stem": "Describe the result of testing a neutral solution with both red and blue litmus.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties. Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals. Acids may react with some metals and can be corrosive when concentrated. Bases often feel slippery, but learners must never touch unknown substances to identify them. Some bases are caustic. Indicators are substances that change colour in acidic or basic conditions. Blue litmus turns red in an acidic solution; red litmus turns blue in a basic solution. A neutral solution does not change red or blue litmus. Use only small, teacher-approved samples, wear protection and never mix household cleaners.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q5",
+                    "stem": "A sample turns blue litmus red. Classify it and justify your answer.",
+                    "answer": "The sample is acidic because acids turn blue litmus red. The test does not identify the exact acid or its concentration. Neither red nor blue litmus changes colour because the solution is neutral in this simple test.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q6",
+                    "stem": "Explain why tasting or touching unknown laboratory substances is unsafe.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties.  Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q7",
+                    "stem": "Give two physical properties commonly associated with acids and two associated with bases, noting why direct tasting or touching is not an acceptable test.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties.  Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q8",
+                    "stem": "Explain one limitation of litmus paper as an indicator.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties. Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals. Acids may react with some metals and can be corrosive when concentrated. Bases often feel slippery, but learners must never touch unknown substances to identify them. Some bases are caustic. Indicators are substances that change colour in acidic or basic conditions. Blue litmus turns red in an acidic solution; red litmus turns blue in a basic solution. A neutral solution does not change red or blue litmus. Use only small, teacher-approved samples, wear protection and never mix household cleaners.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q9",
+                    "stem": "Describe a safe procedure for classifying household solutions using litmus.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties. Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals. Acids may react with some metals and can be corrosive when concentrated. Bases often feel slippery, but learners must never touch unknown substances to identify them. Some bases are caustic. Indicators are substances that change colour in acidic or basic conditions. Blue litmus turns red in an acidic solution; red litmus turns blue in a basic solution. A neutral solution does not change red or blue litmus. Use only small, teacher-approved samples, wear protection and never mix household cleaners.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.acids-bases-and-litmus.assessment.q10",
+                    "stem": "A learner mixes two household cleaning products to see whether they react. Explain why this is dangerous and state the safer approach.",
+                    "answer": "Acids and bases are groups of substances with different chemical properties.  Many dilute acidic solutions have a sour taste, but learners must never taste laboratory or household chemicals.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "needs_review": true,
+            "review_status": "authored",
+            "source_pages": []
+          },
+          {
+            "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications",
+            "order": 2,
+            "title": "Plant indicators, pH awareness and everyday applications",
+            "learning_outcomes": [
+              "Prepare a simple acid-base indicator from a suitable plant extract under teacher supervision.",
+              "Use the plant indicator to compare selected safe samples and record colour changes.",
+              "Outline useful applications of acids, bases and indicators in homes, agriculture and industry."
+            ],
+            "material_checklist": [
+              "Learner notebook and pen",
+              "Teacher-approved Grade 7 Integrated Science textbook or notes",
+              "Relevant labelled chart, model or visual aid",
+              "Teacher-approved apparatus and safe locally available materials",
+              "Worksheet or observation table; protective equipment where required"
+            ],
+            "blocks": [
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.explanation-1",
+                "type": "explanation",
+                "paragraphs": [
+                  "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions. Red cabbage and some deeply coloured flower petals can be used to make a simple indicator. Chop or crush the plant material, extract the colour with a small amount of warm water, allow it to cool and filter it. The teacher should supervise preparation and disposal.",
+                  "Plant indicators can help compare samples but their colour ranges are less precise than a calibrated pH meter or universal indicator. Acids are used in foods and some industrial processes; bases are used in soaps, detergents and some antacids. Farmers may test soil acidity and apply lime when recommended. Never use plant indicators to decide whether an unknown substance is safe to drink."
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.examples-1",
+                "type": "examples",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.worked-example-1",
+                    "question": "A purple cabbage extract turns pink in one sample and greenish-blue in another. What might the colour changes suggest?",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety.",
+                    "solution": [
+                      "Prepare a cooled, filtered plant extract under teacher supervision.",
+                      "Place equal small amounts of the indicator into separate labelled wells.",
+                      "Add a small amount of each approved sample using separate droppers.",
+                      "Record colour changes and compare them with known acidic and basic controls."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.figure-1",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Plant indicators, pH awareness and everyday applications diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/>undefined</svg>",
+                        "description": "Original simplified diagram for Plant indicators, pH awareness and everyday applications. Use with the lesson explanation and a teacher-approved chart or model."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.worked-example-2",
+                    "question": "A farmer discovers that a field soil is too acidic for a selected crop. Explain how acid-base knowledge may help.",
+                    "answer": "A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": [
+                      "Identify the relevant scientific principle.",
+                      "Select evidence from the situation.",
+                      "Explain the result using accurate scientific vocabulary."
+                    ],
+                    "figures": [
+                      {
+                        "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.figure-2",
+                        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Plant indicators, pH awareness and everyday applications diagram\"><rect width=\"640\" height=\"240\" rx=\"16\" fill=\"#f8fafc\"/>undefined</svg>",
+                        "description": "Visual summary supporting the worked example."
+                      }
+                    ],
+                    "needs_review": false,
+                    "review_status": "authored"
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.practice-1",
+                "type": "practice",
+                "label": "Guided practice",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.practice.q1",
+                    "stem": "Name one plant that can provide a coloured acid-base indicator.",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.practice.q2",
+                    "stem": "Why should a plant extract be filtered before testing samples?",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions.  Red cabbage and some deeply coloured flower petals can be used to make a simple indicator.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.practice.q3",
+                    "stem": "What colour might red cabbage indicator show in an acidic sample?",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.practice.q4",
+                    "stem": "State one limitation of a plant indicator.",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.practice.q5",
+                    "stem": "Give one agricultural use of acid-base knowledge.",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.exercise-1",
+                "type": "exercise",
+                "label": "Independent exercise",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.exercise.q1",
+                    "stem": "Write a step-by-step method for preparing a red cabbage indicator safely.",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.exercise.q2",
+                    "stem": "Design a table for comparing the colour of a plant indicator in acidic, neutral and basic control samples.",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.exercise.q3",
+                    "stem": "Explain why equal amounts of indicator and sample should be used when comparing colours.",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions.  Red cabbage and some deeply coloured flower petals can be used to make a simple indicator.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.exercise.q4",
+                    "stem": "Describe two everyday uses of acids or bases.",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions. Red cabbage and some deeply coloured flower petals can be used to make a simple indicator. Chop or crush the plant material, extract the colour with a small amount of warm water, allow it to cool and filter it. The teacher should supervise preparation and disposal. Plant indicators can help compare samples but their colour ranges are less precise than a calibrated pH meter or universal indicator. Acids are used in foods and some industrial processes; bases are used in soaps, detergents and some antacids. Farmers may test soil acidity and apply lime when recommended. Never use plant indicators to decide whether an unknown substance is safe to drink.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.exercise.q5",
+                    "stem": "Explain how testing soil acidity can help a farmer make an informed decision.",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions. Red cabbage and some deeply coloured flower petals can be used to make a simple indicator. Chop or crush the plant material, extract the colour with a small amount of warm water, allow it to cool and filter it. The teacher should supervise preparation and disposal. Plant indicators can help compare samples but their colour ranges are less precise than a calibrated pH meter or universal indicator. Acids are used in foods and some industrial processes; bases are used in soaps, detergents and some antacids. Farmers may test soil acidity and apply lime when recommended. Never use plant indicators to decide whether an unknown substance is safe to drink.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. ",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  }
+                ]
+              },
+              {
+                "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment-1",
+                "type": "assessment",
+                "label": "Assessment",
+                "instructions": "Answer using correct scientific terms. Show your reasoning, observations or labelled diagrams where appropriate.",
+                "items": [
+                  {
+                    "n": 1,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q1",
+                    "stem": "Explain how a plant extract can act as an acid-base indicator.",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions. Red cabbage and some deeply coloured flower petals can be used to make a simple indicator. Chop or crush the plant material, extract the colour with a small amount of warm water, allow it to cool and filter it. The teacher should supervise preparation and disposal. Plant indicators can help compare samples but their colour ranges are less precise than a calibrated pH meter or universal indicator. Acids are used in foods and some industrial processes; bases are used in soaps, detergents and some antacids. Farmers may test soil acidity and apply lime when recommended. Never use plant indicators to decide whether an unknown substance is safe to drink.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 2,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q2",
+                    "stem": "Describe how to prepare a simple plant indicator safely.",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions. Red cabbage and some deeply coloured flower petals can be used to make a simple indicator. Chop or crush the plant material, extract the colour with a small amount of warm water, allow it to cool and filter it. The teacher should supervise preparation and disposal. Plant indicators can help compare samples but their colour ranges are less precise than a calibrated pH meter or universal indicator. Acids are used in foods and some industrial processes; bases are used in soaps, detergents and some antacids. Farmers may test soil acidity and apply lime when recommended. Never use plant indicators to decide whether an unknown substance is safe to drink.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 3,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q3",
+                    "stem": "Why should the plant extract be cooled and filtered before use?",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions.  Red cabbage and some deeply coloured flower petals can be used to make a simple indicator.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 1
+                  },
+                  {
+                    "n": 4,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q4",
+                    "stem": "State the likely colour response of red cabbage indicator in an acidic sample.",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 5,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q5",
+                    "stem": "Explain why a plant indicator cannot provide an exact pH value without calibration.",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions.  Red cabbage and some deeply coloured flower petals can be used to make a simple indicator.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 6,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q6",
+                    "stem": "Give two uses of acids in daily life or industry.",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 7,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q7",
+                    "stem": "Give two uses of bases in daily life or agriculture.",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 2
+                  },
+                  {
+                    "n": 8,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q8",
+                    "stem": "Explain how acid-base indicators can help farmers manage soil.",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions. Red cabbage and some deeply coloured flower petals can be used to make a simple indicator. Chop or crush the plant material, extract the colour with a small amount of warm water, allow it to cool and filter it. The teacher should supervise preparation and disposal. Plant indicators can help compare samples but their colour ranges are less precise than a calibrated pH meter or universal indicator. Acids are used in foods and some industrial processes; bases are used in soaps, detergents and some antacids. Farmers may test soil acidity and apply lime when recommended. Never use plant indicators to decide whether an unknown substance is safe to drink.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 9,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q9",
+                    "stem": "Describe how to conduct a fair comparison of three solutions using a plant indicator.",
+                    "answer": "Some coloured plant extracts contain pigments that change colour in acidic or basic conditions. Red cabbage and some deeply coloured flower petals can be used to make a simple indicator. Chop or crush the plant material, extract the colour with a small amount of warm water, allow it to cool and filter it. The teacher should supervise preparation and disposal. Plant indicators can help compare samples but their colour ranges are less precise than a calibrated pH meter or universal indicator. Acids are used in foods and some industrial processes; bases are used in soaps, detergents and some antacids. Farmers may test soil acidity and apply lime when recommended. Never use plant indicators to decide whether an unknown substance is safe to drink.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  },
+                  {
+                    "n": 10,
+                    "id": "grade-7-integrated-science.mixtures-elements-and-compounds.acids-bases-and-indicators.plant-indicators-and-applications.assessment.q10",
+                    "stem": "State two safety and environmental precautions when preparing and disposing of plant indicators.",
+                    "answer": "The pink sample is likely acidic, while the greenish-blue sample is likely basic. These are approximate indications; compare with a known reference and do not infer exact pH or safety. A soil test can indicate acidity. Agricultural advice may recommend applying a measured amount of agricultural lime to raise soil pH. The farmer should follow test results and extension advice rather than adding lime without measurement.",
+                    "solution": "Suggested marking: award credit for the key scientific facts in the answer, correct use of terminology, and a relevant reason or example. Accept equivalent scientifically accurate wording. Teacher review required before this item is used for formal assessment.",
+                    "needs_review": true,
+                    "review_status": "authored",
+                    "difficulty": 3
+                  }
+                ]
+              }
+            ],
+            "needs_review": true,
+            "review_status": "authored",
+            "source_pages": []
+          }
+        ]
+      }
+    ]
+  }
+}
