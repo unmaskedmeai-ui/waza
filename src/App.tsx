@@ -1,5 +1,6 @@
-import { MASTERY_THRESHOLDS, hasMastery } from './config/mastery';
 'use client';
+
+import { MASTERY_THRESHOLDS, hasMastery } from './config/mastery';
 
 import React, { useState, useEffect, useMemo } from 'react';
 

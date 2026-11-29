@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useCallback, useEffect, useState } from 'react';
 import { getSupabase } from '../services/supabaseService';
 import { SourceFigure } from '../components/learner/CurriculumSourceVisuals';
