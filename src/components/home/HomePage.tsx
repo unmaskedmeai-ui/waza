@@ -627,35 +627,35 @@ export const HomePage: React.FC<HomePageProps> = ({
 
       {/* SUBPAGE 4: JEAF 500 FESTIVAL */}
       {currentPage === 'jeaf' && (
-        <div className="flex-1 max-w-6xl mx-auto w-full px-6 sm:px-12 py-10 space-y-10">
-          <div className="text-center space-y-2 max-w-2xl mx-auto">
-            <span className="text-xs font-bold uppercase tracking-wider text-purple-700">
+        <div className="waza-jeaf-page flex-1 max-w-6xl mx-auto w-full px-6 sm:px-12 py-10 space-y-10">
+          <div className="waza-jeaf-heading text-center space-y-3 max-w-3xl mx-auto">
+            <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#1769D2]">
               Annual Academic Festival
             </span>
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-[#0B192C]">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#102A56]">
               Junior Elite Academic Festival (JEAF – 500)
             </h1>
-            <p className="text-xs sm:text-sm text-slate-500">
+            <p className="text-sm sm:text-base leading-relaxed text-slate-600">
               Waza Innovation Network’s flagship annual festival — inspiring young learners through STEM, creativity, leadership, hands-on experiences and career mentorship.
             </p>
           </div>
 
           {/* Interactive Days Calculator */}
-          <div className="waza-card p-8 bg-gradient-to-r from-purple-900 to-indigo-900 text-white rounded-3xl space-y-6">
-            <div className="max-w-xl space-y-2">
-              <div className="text-xs font-bold text-amber-300 uppercase tracking-wider">
+          <div className="waza-jeaf-commitment waza-card p-8 bg-gradient-to-br from-[#102A56] via-[#164B83] to-[#1769D2] text-white rounded-3xl space-y-6 shadow-xl shadow-blue-950/15">
+            <div className="max-w-2xl space-y-3">
+              <div className="text-xs font-bold text-[#F6D58A] uppercase tracking-[0.14em]">
                 The Four-Month Commitment
               </div>
-              <h2 className="text-2xl font-bold">JEAF – 500 Sponsorship Readiness</h2>
-              <p className="text-xs text-purple-100">
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">JEAF – 500 Sponsorship Readiness</h2>
+              <p className="text-sm leading-relaxed text-blue-100">
                 To be considered for sponsored attendance, be an active WazaSchool learner, attend at least 6 Mathematics sessions each week, and maintain that commitment for a minimum of 4 months.
               </p>
             </div>
 
-            <div className="p-4 bg-white/10 rounded-2xl border border-white/20 space-y-3">
-              <div className="flex justify-between items-center text-xs">
-                <span>Illustrative Commitment Completed:</span>
-                <span className="font-mono font-bold text-lg text-amber-300">{calcWeeksCompleted} / 16 Weeks</span>
+            <div className="waza-jeaf-progress p-5 bg-white/10 rounded-2xl border border-white/20 space-y-4 backdrop-blur-sm">
+              <div className="flex flex-wrap justify-between items-center gap-2 text-sm">
+                <span className="text-blue-50">Illustrative Commitment Completed:</span>
+                <span className="font-mono font-bold text-lg text-[#F6D58A]">{calcWeeksCompleted} / 16 Weeks</span>
               </div>
               <input
                 type="range"
@@ -663,11 +663,12 @@ export const HomePage: React.FC<HomePageProps> = ({
                 max="16"
                 value={calcWeeksCompleted}
                 onChange={(e) => setCalcWeeksCompleted(Number(e.target.value))}
-                className="w-full accent-amber-400 cursor-pointer"
+                className="w-full accent-[#F6D58A] cursor-pointer"
+                aria-label="Illustrative weeks of commitment completed"
               />
-              <div className="text-xs text-purple-200">
+              <div className="text-sm leading-relaxed text-blue-100">
                 {calcWeeksCompleted >= 16 ? (
-                  <span className="text-emerald-300 font-bold">
+                  <span className="text-emerald-200 font-semibold">
                     🎉 You have completed the illustrative four-month timeline. Sponsorship eligibility still requires verification of active learner status and at least six Mathematics sessions every week.
                   </span>
                 ) : (
