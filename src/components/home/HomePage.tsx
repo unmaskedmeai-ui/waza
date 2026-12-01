@@ -226,7 +226,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   return (
     <div className="min-h-screen waza-hero-grid text-[#0B192C] font-sans antialiased selection:bg-blue-200 selection:text-blue-900 flex flex-col justify-between">
       {/* Top Header Navigation */}
-      <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-blue-100/80 px-4 sm:px-12 py-3.5 flex items-center justify-between shadow-xs">
+      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-blue-100/80 px-4 sm:px-8 lg:px-12 py-3 flex flex-wrap items-center justify-between gap-y-3 shadow-sm">
         {/* Brand identity */}
         <div
           onClick={() => setCurrentPage('overview')}
@@ -269,6 +269,23 @@ export const HomePage: React.FC<HomePageProps> = ({
           ))}
         </nav>
 
+        {/* Compact navigation for phones and tablets. All public pages remain reachable. */}
+        <nav aria-label="Public pages" className="flex lg:hidden order-3 basis-full items-center gap-1 overflow-x-auto border-t border-slate-100 pt-2 text-xs font-semibold">
+          {[
+            { id: 'overview', label: 'Home' },
+            { id: 'whiteboard', label: 'AI Whiteboard' },
+            { id: 'curriculum', label: 'CBE Curriculum' },
+            { id: 'jeaf', label: 'JEAF 500' },
+            { id: 'pricing', label: 'Pricing' },
+            { id: 'about', label: 'About Waza' },
+          ].map((tab) => (
+            <button key={tab.id} type="button" onClick={() => setCurrentPage(tab.id as HomeSubPage)}
+              className={"shrink-0 rounded-full px-3 py-2 transition-colors " + (currentPage === tab.id ? "bg-blue-50 text-[#175CD3]" : "text-slate-600 hover:bg-slate-50")}>
+              {tab.label}
+            </button>
+          ))}
+        </nav>
+
         {/* Right CTA Actions */}
         <div className="flex items-center gap-2.5">
           <button
@@ -295,305 +312,123 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* SUBPAGE 1: OVERVIEW / HERO (Matches exact user screenshot) */}
       {currentPage === 'overview' && (
         <>
-          {/* Main Hero Section */}
-          <main className="flex-1 max-w-7xl mx-auto w-full px-6 sm:px-12 pt-8 sm:pt-14 pb-16">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-6 items-center">
-              {/* Left Column: Headline, Subtitle, and CTAs */}
-              <div className="lg:col-span-7 space-y-6 max-w-2xl">
-                {/* Pill Badge */}
-                <div>
-                  <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EBF4FE] text-[#0066CC] font-bold text-xs tracking-wider border border-[#D5E8FD]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#0088FF]" />
-                    KENYA · CBE · GRADES 7–9
-                  </span>
-                </div>
-
-                {/* Giant Title */}
-                <h1 className="text-5xl sm:text-7xl font-extrabold text-[#0B192C] tracking-tight leading-[1.05]">
-                  Learning that <br />
-                  moves with <br />
-                  you.
-                </h1>
-
-                {/* Subtitle */}
-                <p className="text-base sm:text-lg text-slate-500 leading-relaxed max-w-xl">
-                  WazaSchool supports Kenya’s CBE learners in Grades 7–9 with curriculum-led Mathematics,
-                  Integrated Science and Pre-Technical Studies lessons, guided practice, clear feedback,
-                  and progress learners can understand.
-                </p>
-
-                <div className="rounded-2xl border border-amber-200 bg-[#fdf8ed] p-4 sm:p-5">
-                  <div className="flex items-start gap-3">
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0b192c] text-[#f2d28a]"><Award className="h-5 w-5" /></div>
-                    <div>
-                      <h2 className="text-sm font-extrabold text-[#102746] sm:text-base">Dream bigger with JEAF – 500</h2>
-                      <p className="mt-1 text-xs leading-relaxed text-amber-950 sm:text-sm">The Junior Elite Academic Festival is Waza Innovation Network’s flagship annual event for hands-on STEM, creativity, leadership and career inspiration. 500 dedicated WazaSchool learners can be sponsored to attend by staying active, attending at least six Mathematics sessions every week, and maintaining that commitment for four months.</p>
-                      <button onClick={() => setCurrentPage('jeaf')} className="mt-2 inline-flex items-center gap-1 text-xs font-bold text-[#102746] hover:text-amber-800">Explore JEAF – 500 <ArrowRight className="h-3.5 w-3.5" /></button>
-                    </div>
-                  </div>
-                </div>
-
-                {/* CTA Buttons */}
-                <div className="flex flex-wrap items-center gap-3.5 pt-2">
-                  <button
-                    onClick={() => setShowSelfRegisterModal(true)}
-                    className="px-7 py-3.5 bg-[#175CD3] hover:bg-[#1553C0] text-white text-sm sm:text-base font-semibold rounded-2xl shadow-lg shadow-blue-600/25 flex items-center gap-2 transition-all active:scale-95 cursor-pointer"
-                  >
-                    <span>Start learning free (1-Day Trial)</span>
-                    <span className="text-blue-200">→</span>
-                  </button>
-
-                  <button
-                    onClick={() => setCurrentPage('whiteboard')}
-                    className="px-6 py-3.5 bg-white hover:bg-slate-50 border border-slate-200/90 text-slate-800 text-sm sm:text-base font-semibold rounded-2xl shadow-xs transition-colors cursor-pointer"
-                  >
-                    See how Waza works
-                  </button>
-                </div>
-
-                {/* Feature Checkmarks Footer */}
-                <div className="pt-4 flex flex-wrap items-center gap-6 text-xs sm:text-sm text-slate-500 font-medium">
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-slate-600 font-bold">✓</span>
-                    <span>Curriculum-driven</span>
-                  </div>
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-slate-600 font-bold">✓</span>
-                    <span>Evidence-based progress</span>
-                  </div>
-                  <div className="flex items-center gap-1.5">
-                    <span className="text-slate-600 font-bold">✓</span>
-                    <span>Waza AI support</span>
-                  </div>
-                </div>
+          <main className="mx-auto grid w-full max-w-7xl items-center gap-12 px-5 pb-16 pt-10 sm:px-8 sm:pt-14 lg:grid-cols-12 lg:gap-8 lg:px-12 lg:pt-16">
+            <div className="space-y-7 lg:col-span-7">
+              <span className="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-3 py-1 text-xs font-bold tracking-[0.16em] text-[#175CD3]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#0088FF]" />
+                KENYA · CBE · GRADES 7–9
+              </span>
+              <h1 className="max-w-3xl text-5xl font-extrabold leading-[0.98] tracking-tight text-[#0B192C] sm:text-7xl lg:text-[5.4rem]">
+                Learning that<br />moves with<br /><span className="italic text-[#175CD3]">you.</span>
+              </h1>
+              <p className="max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
+                WazaSchool supports Kenya’s CBE learners in Grades 7–9 with curriculum-led Mathematics, Integrated Science and Pre-Technical Studies lessons, guided practice, clear feedback, and progress learners can understand.
+              </p>
+              <div className="flex flex-wrap gap-3 pt-1">
+                <button type="button" onClick={() => setShowSelfRegisterModal(true)}
+                  className="inline-flex items-center gap-2 rounded-full bg-[#175CD3] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-900/15 transition hover:bg-[#124DB8] active:scale-[0.98] sm:px-7 sm:text-base">
+                  Start learning free (1-Day Trial) <ArrowRight className="h-4 w-4" />
+                </button>
+                <button type="button" onClick={() => setCurrentPage('whiteboard')}
+                  className="rounded-full border border-slate-200 bg-white px-6 py-3.5 text-sm font-bold text-slate-800 transition hover:border-blue-200 hover:bg-blue-50 sm:text-base">
+                  See how Waza works
+                </button>
               </div>
-
-              {/* Right Column: Orbital Rotating & Bouncy Floating Cards (Never Colliding) */}
-              <div className="lg:col-span-5 relative flex items-center justify-center min-h-[480px] sm:min-h-[540px]">
-                {/* Orbit Control Indicator */}
-                <div className="absolute top-0 right-0 z-30">
-                  <button
-                    onClick={() => setIsOrbitPaused(!isOrbitPaused)}
-                    className="px-2.5 py-1 rounded-full bg-white/90 border border-slate-200 text-[10px] font-semibold text-slate-500 hover:text-blue-700 shadow-xs flex items-center gap-1 cursor-pointer"
-                    title="Toggle orbital rotation"
-                  >
-                    {isOrbitPaused ? <Play className="w-2.5 h-2.5" /> : <Pause className="w-2.5 h-2.5" />}
-                    <span>{isOrbitPaused ? 'Resume Orbit' : 'Orbit Active'}</span>
-                  </button>
-                </div>
-
-                {/* Concentric Circles Background & Orbit Tracks */}
-                <div className="relative w-[380px] sm:w-[480px] h-[380px] sm:h-[480px] flex items-center justify-center">
-                  {/* Atmospheric Center Sky Glow */}
-                  <div className="absolute w-44 sm:w-60 h-44 sm:h-60 rounded-full bg-gradient-to-tr from-blue-200/50 via-sky-100/35 to-transparent blur-2xl pointer-events-none" />
-
-                  {/* ============================================================== */}
-                  {/* OUTER ORBIT (Radius: ~205px): 3 Elements separated by 120°      */}
-                  {/* They rotate together on the rigid circle, so NEVER COLLIDE!   */}
-                  {/* ============================================================== */}
-                  <div
-                    className={`absolute w-[360px] sm:w-[430px] h-[360px] sm:h-[430px] rounded-full border border-blue-200/55 orbit-track ${
-                      isOrbitPaused ? '' : 'animate-orbit-slow'
-                    }`}
-                  >
-                    {/* Item 1 at 0° (Top): Waza AI Card */}
-                    <div
-                      className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20"
-                      style={{ transformOrigin: 'center center' }}
-                    >
-                      <div className={isOrbitPaused ? '' : 'animate-counter-spin'}>
-                        <div className="animate-bouncy-bob bg-white/95 backdrop-blur-md px-4 py-2.5 rounded-2xl shadow-xl shadow-blue-900/10 border border-white flex items-center gap-3 hover:scale-105 transition-transform cursor-pointer">
-                          <div className="w-8 h-8 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-                            <Sparkles className="w-4 h-4 text-blue-600" />
-                          </div>
-                          <div>
-                            <div className="text-xs sm:text-sm font-bold text-[#0B192C]">Waza AI</div>
-                            <div className="text-[10px] sm:text-[11px] text-slate-400 font-medium">Explaining concepts your way</div>
-                          </div>
-                          <div className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-xs font-bold ml-1.5 shrink-0">
-                            <Check className="w-3 h-3 stroke-[3]" />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Item 2 at 120° (Bottom Right): AI Whiteboard Mini-Solver */}
-                    <div
-                      className="absolute bottom-[10%] right-[2%] z-20"
-                      style={{ transformOrigin: 'center center' }}
-                    >
-                      <div className={isOrbitPaused ? '' : 'animate-counter-spin'}>
-                        <div className="animate-bouncy-bob-delayed bg-[#0F172A] text-white px-3.5 py-2.5 rounded-2xl shadow-xl shadow-slate-900/20 border border-slate-700/80 flex items-center gap-2.5 hover:scale-105 transition-transform cursor-pointer">
-                          <div className="w-7 h-7 rounded-lg bg-blue-600/30 text-blue-300 flex items-center justify-center shrink-0 border border-blue-500/30">
-                            <Calculator className="w-3.5 h-3.5 text-blue-300" />
-                          </div>
-                          <div>
-                            <div className="flex items-center gap-1.5">
-                              <span className="text-[11px] font-bold text-blue-300">AI Whiteboard</span>
-                              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                            </div>
-                            <div className="text-[10px] font-mono text-slate-300">2x + 15 = 45 → x = 15 ✓</div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Item 3 at 240° (Bottom Left): 7 Day Streak */}
-                    <div
-                      className="absolute bottom-[10%] left-[2%] z-20"
-                      style={{ transformOrigin: 'center center' }}
-                    >
-                      <div className={isOrbitPaused ? '' : 'animate-counter-spin'}>
-                        <div className="animate-bouncy-bob-alt bg-white/95 backdrop-blur-md px-4 py-2.5 rounded-2xl shadow-xl shadow-blue-900/10 border border-white flex items-center gap-2.5 hover:scale-105 transition-transform cursor-pointer">
-                          <div className="w-7 h-7 flex items-center justify-center shrink-0">
-                            <Flame className="w-5 h-5 text-orange-500 fill-orange-500" />
-                          </div>
-                          <div>
-                            <div className="text-xs sm:text-sm font-bold text-[#0B192C]">7 day streak</div>
-                            <div className="text-[10px] sm:text-[11px] text-slate-400 font-medium">Keep learning today</div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* ============================================================== */}
-                  {/* INNER ORBIT (Radius: ~130px): 2 Elements separated by 180°     */}
-                  {/* They rotate smoothly on the smaller circle, NEVER COLLIDING!  */}
-                  {/* ============================================================== */}
-                  <div
-                    className={`absolute w-[240px] sm:w-[280px] h-[240px] sm:h-[280px] rounded-full border border-blue-200/65 orbit-track ${
-                      isOrbitPaused ? '' : 'animate-orbit-reverse'
-                    }`}
-                  >
-                    {/* Item 4 at 0° (Top of inner circle): Mastery Progress 78% */}
-                    <div
-                      className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20"
-                      style={{ transformOrigin: 'center center' }}
-                    >
-                      <div className={isOrbitPaused ? '' : 'animate-counter-spin-reverse'}>
-                        <div className="animate-bouncy-bob bg-white/95 backdrop-blur-md px-4 py-3 rounded-2xl shadow-lg shadow-blue-900/10 border border-white space-y-1 hover:scale-105 transition-transform cursor-pointer min-w-[140px]">
-                          <div className="text-[10px] text-slate-400 font-medium">Mastery progress</div>
-                          <div className="text-2xl font-extrabold text-[#0B192C] font-mono leading-none">
-                            78%
-                          </div>
-                          <div className="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden mt-1">
-                            <div className="bg-[#0088FF] h-full rounded-full" style={{ width: '78%' }} />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Item 5 at 180° (Bottom of inner circle): Smart Mission */}
-                    <div
-                      className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 z-20"
-                      style={{ transformOrigin: 'center center' }}
-                    >
-                      <div className={isOrbitPaused ? '' : 'animate-counter-spin-reverse'}>
-                        <div className="animate-bouncy-bob-delayed bg-white/95 backdrop-blur-md px-3.5 py-2.5 rounded-2xl shadow-lg shadow-blue-900/10 border border-white flex items-center gap-2 hover:scale-105 transition-transform cursor-pointer">
-                          <div className="w-5 h-5 text-[#0F3577] flex items-center justify-center font-bold text-xs shrink-0">
-                            ◆
-                          </div>
-                          <div>
-                            <div className="text-xs font-bold text-[#0B192C]">Smart Mission</div>
-                            <div className="text-[10px] text-slate-400 font-medium">Strengthen weak concept</div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+              <div className="flex flex-wrap gap-x-6 gap-y-3 pt-2 text-xs font-semibold text-slate-500 sm:text-sm">
+                {['Curriculum-driven', 'Evidence-based progress', 'Waza AI support'].map((item) => (
+                  <span key={item} className="inline-flex items-center gap-2"><Check className="h-4 w-4 text-emerald-600" />{item}</span>
+                ))}
               </div>
             </div>
+
+            <aside className="relative lg:col-span-5">
+              <div className="relative overflow-hidden rounded-[2rem] bg-[#101D32] p-5 text-white shadow-2xl shadow-slate-900/20 sm:p-7">
+                <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full border border-white/10" />
+                <div className="pointer-events-none absolute -right-8 -top-8 h-40 w-40 rounded-full border border-white/10" />
+                <div className="relative space-y-3">
+                  <div className="flex items-center gap-3 rounded-2xl bg-white/[0.07] p-4">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 text-blue-200"><Sparkles className="h-5 w-5" /></div>
+                    <div><div className="font-bold">Waza AI</div><div className="text-sm text-slate-300">Explaining concepts your way</div></div>
+                  </div>
+                  <div className="flex items-center gap-3 rounded-2xl bg-white/[0.07] p-4">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 text-blue-200"><Calculator className="h-5 w-5" /></div>
+                    <div><div className="font-bold">AI Whiteboard</div><div className="font-mono text-sm text-slate-300">2x + 15 = 45 → x = 15 ✓</div></div>
+                  </div>
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="flex items-center gap-2 rounded-2xl bg-white/[0.07] p-4">
+                      <Flame className="h-5 w-5 shrink-0 text-orange-400" />
+                      <div><div className="font-bold">7 day streak</div><div className="text-xs text-slate-300">Keep learning</div></div>
+                    </div>
+                    <div className="rounded-2xl bg-white/[0.07] p-4">
+                      <div className="text-xs text-slate-300">Mastery progress</div>
+                      <div className="mt-1 text-3xl font-extrabold text-sky-300">78%</div>
+                      <div className="mt-2 h-1.5 rounded-full bg-white/15"><div className="h-full w-[78%] rounded-full bg-sky-300" /></div>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-3 rounded-2xl bg-white/[0.07] p-4">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 text-amber-300">◆</div>
+                    <div><div className="font-bold">Smart Mission</div><div className="text-sm text-slate-300">Strengthen weak concepts</div></div>
+                  </div>
+                </div>
+              </div>
+              <div className="relative -mt-5 ml-5 rounded-2xl border border-amber-200 bg-[#fffaf0] p-4 shadow-xl sm:ml-8 sm:p-5">
+                <div className="flex items-start gap-3">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#102746] text-amber-200"><Award className="h-5 w-5" /></div>
+                  <div>
+                    <h2 className="text-sm font-extrabold text-[#102746] sm:text-base">Dream bigger with JEAF – 500</h2>
+                    <p className="mt-1 text-xs leading-relaxed text-amber-950 sm:text-sm">The Junior Elite Academic Festival is Waza Innovation Network’s flagship annual event for hands-on STEM, creativity, leadership and career inspiration. 500 dedicated WazaSchool learners can be sponsored to attend by staying active, attending at least six Mathematics sessions every week, and maintaining that commitment for four months.</p>
+                    <button type="button" onClick={() => setCurrentPage('jeaf')} className="mt-2 inline-flex items-center gap-1 text-xs font-bold text-[#102746] hover:text-amber-800">Explore JEAF – 500 <ArrowRight className="h-3.5 w-3.5" /></button>
+                  </div>
+                </div>
+              </div>
+            </aside>
           </main>
 
-          {/* Interactive CBE Practice Simulator on Home Page */}
-          <section className="py-14 px-6 sm:px-12 bg-white/80 border-y border-blue-100">
-            <div className="max-w-4xl mx-auto space-y-6">
-              <div className="text-center space-y-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#0066CC]">
-                  Try It Yourself Right Now
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0B192C]">
-                  Grade 7 CBE Mathematics Interactive Sample
-                </h2>
-                <p className="text-xs sm:text-sm text-slate-500">
-                  Experience how WazaSchool provides immediate step-by-step reasoning rather than generic multiple choice.
-                </p>
+          {/* Existing interactive CBE practice activity and feedback are retained. */}
+          <section className="border-y border-blue-100 bg-white/85 px-5 py-14 sm:px-8 lg:px-12">
+            <div className="mx-auto grid max-w-7xl items-start gap-8 lg:grid-cols-2 lg:gap-14">
+              <div>
+                <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#175CD3]">Try It Yourself Right Now</span>
+                <h2 className="mt-3 text-3xl font-extrabold leading-tight text-[#0B192C] sm:text-4xl">Grade 7 CBE Mathematics Interactive Sample</h2>
+                <p className="mt-4 max-w-md text-sm leading-relaxed text-slate-600 sm:text-base">Experience how WazaSchool provides immediate step-by-step reasoning rather than generic multiple choice.</p>
               </div>
-
-              <div className="waza-card p-6 bg-white border border-blue-200/80 rounded-3xl shadow-md space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-100 text-xs text-slate-500">
-                  <span className="font-semibold text-blue-900">Topic: Operations on Integers</span>
-                  <span className="font-mono">Time: 1 min · CBE Level: Proficient</span>
+              <div className="rounded-3xl border border-blue-100 bg-white p-5 shadow-sm sm:p-6">
+                <div className="flex flex-wrap justify-between gap-2 border-b border-slate-100 pb-3 text-xs font-semibold text-slate-500">
+                  <span>Topic: Operations on Integers</span><span>Time: 1 min · CBE Level: Proficient</span>
                 </div>
-
-                <div className="space-y-2">
-                  <p className="text-sm sm:text-base font-semibold text-slate-900">
-                    A diver descends 18 metres below sea level (-18m) and then ascends 7 metres (+7m). What is the diver's final position relative to sea level?
-                  </p>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2">
+                <p className="mt-4 text-sm font-semibold leading-relaxed text-slate-900 sm:text-base">A diver descends 18 metres below sea level (-18m) and then ascends 7 metres (+7m). What is the diver's final position relative to sea level?</p>
+                <div className="mt-5 grid gap-2 sm:grid-cols-2">
                   {[
                     { text: 'A) -25 metres', correct: false },
                     { text: 'B) -11 metres', correct: true },
                     { text: 'C) +11 metres', correct: false },
                     { text: 'D) -18 metres', correct: false },
-                  ].map((opt, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => {
-                        setSelectedPracticeOption(idx);
-                        setShowPracticeFeedback(true);
-                      }}
-                      className={`p-3 rounded-xl border text-xs font-semibold text-left transition-all cursor-pointer ${
-                        selectedPracticeOption === idx
-                          ? opt.correct
-                            ? 'bg-emerald-50 border-emerald-300 text-emerald-900 ring-2 ring-emerald-400'
-                            : 'bg-rose-50 border-rose-300 text-rose-900 ring-2 ring-rose-400'
-                          : 'bg-slate-50/80 hover:bg-blue-50 border-slate-200 text-slate-800'
-                      }`}
-                    >
-                      {opt.text}
+                  ].map((option, index) => (
+                    <button key={option.text} type="button"
+                      onClick={() => { setSelectedPracticeOption(index); setShowPracticeFeedback(true); }}
+                      className={"rounded-xl border px-4 py-3 text-left text-sm font-semibold transition-colors " + (
+                        selectedPracticeOption === index
+                          ? (option.correct ? "border-emerald-300 bg-emerald-50 text-emerald-900" : "border-rose-300 bg-rose-50 text-rose-900")
+                          : "border-slate-200 bg-slate-50 hover:border-blue-300 hover:bg-blue-50"
+                      )}>
+                      {option.text}
                     </button>
                   ))}
                 </div>
-
                 {showPracticeFeedback && (
-                  <div
-                    className={`p-4 rounded-2xl text-xs space-y-1.5 animate-in fade-in ${
-                      selectedPracticeOption === 1
-                        ? 'bg-emerald-50 border border-emerald-200 text-emerald-950'
-                        : 'bg-amber-50 border border-amber-200 text-amber-950'
-                    }`}
-                  >
-                    <div className="font-bold flex items-center gap-1.5">
-                      {selectedPracticeOption === 1 ? (
-                        <>
-                          <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                          <span>Correct! (-18) + (+7) = -11 metres</span>
-                        </>
-                      ) : (
-                        <>
-                          <HelpCircle className="w-4 h-4 text-amber-600" />
-                          <span>Think of directed movement on a vertical number line.</span>
-                        </>
-                      )}
+                  <div className={"mt-4 rounded-xl p-4 text-sm " + (selectedPracticeOption === 1 ? "bg-emerald-50" : "bg-amber-50")}>
+                    <div className="flex items-center gap-2 font-bold">
+                      {selectedPracticeOption === 1 ? <><CheckCircle2 className="h-4 w-4 text-emerald-600" /><span>Correct! (-18) + (+7) = -11 metres</span></> : <><HelpCircle className="h-4 w-4 text-amber-600" /><span>Think of directed movement on a vertical number line.</span></>}
                     </div>
-                    <p className="text-[11px] text-slate-600 leading-relaxed">
-                      Ascending represents positive addition: -18 + 7 = -(18 - 7) = -11 metres below sea level. In WazaSchool, the digital whiteboard illustrates this visually step-by-step.
-                    </p>
+                    <p className="mt-2 text-xs leading-relaxed text-slate-600">Ascending represents positive addition: -18 + 7 = -(18 - 7) = -11 metres below sea level. In WazaSchool, the digital whiteboard illustrates this visually step-by-step.</p>
                   </div>
                 )}
               </div>
             </div>
           </section>
-
         </>
       )}
-
-      {/* SUBPAGE 2: AI WHITEBOARD DEEP DIVE */}
+      
       {currentPage === 'whiteboard' && (
         <div className="flex-1 max-w-6xl mx-auto w-full px-6 sm:px-12 py-10 space-y-8">
           <div className="text-center space-y-2 max-w-2xl mx-auto">
