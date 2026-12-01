@@ -661,3 +661,37 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
 @media(max-width:760px){.waza-auth-page{padding:14px!important}.waza-auth-header{gap:10px}.waza-auth-header>div{gap:7px}.waza-auth-header>div>button{font-size:10px;padding:9px 10px}.waza-auth-header>div>div{padding:7px 10px}.waza-auth-header>div>div>div:last-child{display:none}.waza-auth-layout{display:flex;flex-direction:column;gap:12px;padding:12px 0;margin-top:4px!important}.waza-auth-aside{display:none}.waza-auth-form-wrap{max-width:500px!important;padding:10px 0!important}.waza-auth-card{padding:25px 21px!important;border-radius:23px!important}.waza-auth-footer{padding-top:8px!important}}
 @media(max-width:420px){.waza-auth-header>div>button span{max-width:100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.waza-auth-card{padding:22px 17px!important}.waza-auth-card h1{font-size:1.45rem}}
 @media(prefers-reduced-motion:reduce){.waza-auth-page *{transition-duration:.01ms!important}}
+
+/* Public homepage refinement: stronger hierarchy, quieter surfaces and consistent action styling. */
+.waza-public-site .waza-public-header{min-height:82px;gap:14px;padding-top:14px;padding-bottom:14px}
+.waza-public-site .waza-public-header>div:first-child>div:first-child{width:44px;height:44px;border-radius:14px;background:linear-gradient(145deg,#143b75,#1764d8);box-shadow:0 8px 18px rgba(23,100,216,.2)}
+.waza-public-site .waza-public-header>div:first-child>div:last-child>div:first-child{font-size:16px;font-weight:850;color:#102746}
+.waza-public-site .waza-public-header>div:first-child>div:last-child>div:last-child{color:#75859a;letter-spacing:.035em}
+.waza-public-site .waza-public-header nav[aria-label="Public pages"]{scrollbar-width:none}
+.waza-public-site .waza-public-header nav[aria-label="Public pages"]::-webkit-scrollbar{display:none}
+.waza-public-site .waza-public-header nav[aria-label="Public pages"] button{padding:9px 14px;border:1px solid transparent}
+.waza-public-site .waza-public-header nav[aria-label="Public pages"] button[aria-current="page"]{background:#eaf2ff;border-color:#d8e7fb;color:#1457b5}
+.waza-public-site .waza-public-header>nav:not([aria-label]){background:#f1f5fa;border:1px solid #e7edf5;border-radius:15px;padding:5px}
+.waza-public-site .waza-public-header>nav:not([aria-label]) button{padding:9px 12px;border-radius:11px}
+.waza-public-site .waza-public-header>div:last-child{gap:8px}
+.waza-public-site .waza-public-header>div:last-child button,.waza-public-site .waza-public-header>div:last-child a{min-height:40px;border-radius:12px;padding:10px 15px;font-size:12px}
+.waza-public-site .waza-public-header>div:last-child button:last-of-type{background:#1764d8;box-shadow:0 7px 16px rgba(23,100,216,.17)}
+.waza-public-site main.mx-auto.grid{padding-top:clamp(48px,6vw,88px);padding-bottom:clamp(58px,7vw,100px)}
+.waza-public-site main h1{max-width:850px;font-size:clamp(2.8rem,5.2vw,5rem);line-height:1.035;letter-spacing:-.06em}
+.waza-public-site main h1 span{color:#1764d8}
+.waza-public-site main .space-y-7>p{max-width:650px;font-size:clamp(15px,1.4vw,18px);line-height:1.8;color:#586b83}
+.waza-public-site main .space-y-7>span:first-child{padding:9px 14px;border-color:#d9e7f8;background:#edf4ff;color:#1457b5;letter-spacing:.14em}
+.waza-public-site main .space-y-7>div.flex.flex-wrap.gap-3 button:first-child{border-radius:13px;background:#1764d8;box-shadow:0 12px 24px rgba(23,100,216,.2)}
+.waza-public-site main .space-y-7>div.flex.flex-wrap.gap-3 button:first-child:hover{background:#124fae;transform:translateY(-1px)}
+.waza-public-site main .space-y-7>div.flex.flex-wrap.gap-3 button:last-child{border-color:#d8e2ef;border-radius:13px;background:#fff}
+.waza-public-site main aside>div:first-child{border:1px solid rgba(255,255,255,.12);border-radius:28px;background:linear-gradient(145deg,#0d2345 0%,#12396d 65%,#175aa5 100%);box-shadow:0 28px 65px rgba(12,35,70,.2)}
+.waza-public-site main aside>div:first-child>div.relative.space-y-3>div{border:1px solid rgba(255,255,255,.055);background:rgba(255,255,255,.075)}
+.waza-public-site main aside>div.relative.-mt-5{border-color:#e9d9ac;border-radius:18px;background:#fffaf0;box-shadow:0 14px 34px rgba(67,51,15,.1)}
+.waza-public-site main aside>div.relative.-mt-5 h2{font-size:15px;line-height:1.35}
+.waza-public-site main aside>div.relative.-mt-5 p{line-height:1.75}
+.waza-public-site section.border-y.border-blue-100{border-color:#e2eaf4;background:linear-gradient(180deg,#fff 0%,#f7faff 100%)}
+.waza-public-site section.border-y.border-blue-100 h2{max-width:560px;font-size:clamp(1.9rem,3.3vw,2.8rem);line-height:1.12;letter-spacing:-.045em}
+.waza-public-site section.border-y.border-blue-100 .rounded-3xl.border{border-color:#e1e9f3;border-radius:22px;box-shadow:0 15px 38px rgba(16,42,86,.065)}
+.waza-public-site footer{border-color:#e1e9f3;background:#fff}
+@media(max-width:1023px){.waza-public-site .waza-public-header>nav:not([aria-label]){display:none}.waza-public-site .waza-public-header{padding-left:18px;padding-right:18px}}
+@media(max-width:700px){.waza-public-site .waza-public-header{min-height:0;padding:12px 14px}.waza-public-site .waza-public-header>div:first-child>div:first-child{width:38px;height:38px}.waza-public-site .waza-public-header>div:last-child{width:100%;display:grid;grid-template-columns:1fr 1fr 1fr}.waza-public-site .waza-public-header>div:last-child button,.waza-public-site .waza-public-header>div:last-child a{justify-content:center;padding:9px 7px;font-size:10px;white-space:nowrap}.waza-public-site main.mx-auto.grid{gap:34px;padding-top:42px}.waza-public-site main h1{font-size:clamp(2.45rem,11vw,3.6rem);line-height:1.04}.waza-public-site main aside>div.relative.-mt-5{margin-left:10px;margin-right:10px}.waza-public-site footer>div:last-child{flex-wrap:wrap;justify-content:center}}
