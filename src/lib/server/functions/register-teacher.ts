@@ -31,7 +31,8 @@ function resolveRedirectTo(req: Request): string {
 
   const hostname = origin.hostname.toLowerCase();
   const trustedHost =
-    hostname === "waza-zf9v.vercel.app" ||\n    hostname === "wazaschool.app" ||
+    hostname === "waza-zf9v.vercel.app" ||
+    hostname === "wazaschool.app" ||
     hostname === "www.wazaschool.app" ||
     hostname === "elimu-test-waza.vercel.app" ||
     hostname === "elimu-test-waza-waza5.vercel.app" ||
