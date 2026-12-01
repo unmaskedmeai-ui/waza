@@ -312,13 +312,13 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* SUBPAGE 1: OVERVIEW / HERO (Matches exact user screenshot) */}
       {currentPage === 'overview' && (
         <>
-          <main className="mx-auto grid w-full max-w-7xl items-center gap-12 px-5 pb-16 pt-10 sm:px-8 sm:pt-14 lg:grid-cols-12 lg:gap-8 lg:px-12 lg:pt-16">
-            <div className="space-y-7 lg:col-span-7">
+          <main className="waza-home-hero mx-auto grid w-full max-w-7xl items-center gap-10 px-5 pb-16 pt-10 sm:px-8 sm:pt-14 lg:grid-cols-12 lg:gap-12 lg:px-12 lg:pt-16">
+            <div className="waza-home-copy space-y-6 lg:col-span-6">
               <span className="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-3 py-1 text-xs font-bold tracking-[0.16em] text-[#175CD3]">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#0088FF]" />
                 KENYA · CBE · GRADES 7–9
               </span>
-              <h1 className="max-w-3xl text-5xl font-extrabold leading-[0.98] tracking-tight text-[#0B192C] sm:text-7xl lg:text-[5.4rem]">
+              <h1 className="waza-home-title max-w-3xl text-5xl font-extrabold leading-[1.04] tracking-tight text-[#0B192C] sm:text-6xl lg:text-[4rem]">
                 Structured CBE learning.<br /><span className="text-[#175CD3]">Personalised support.</span><br />Measurable progress.
               </h1>
               <p className="max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
@@ -341,8 +341,8 @@ export const HomePage: React.FC<HomePageProps> = ({
               </div>
             </div>
 
-            <aside className="relative lg:col-span-5">
-              <div className="relative overflow-hidden rounded-[2rem] bg-[#102A56] p-5 text-white shadow-2xl shadow-slate-900/20 sm:p-7">
+            <aside className="waza-home-preview relative lg:col-span-6">
+              <div className="waza-preview-panel relative overflow-hidden rounded-[2rem] bg-[#102A56] p-5 text-white shadow-2xl shadow-slate-900/20 sm:p-7">
                 <div className="mb-4 flex items-center justify-between border-b border-white/10 pb-3"><span className="text-xs font-bold uppercase tracking-[0.18em] text-blue-200">Inside WazaSchool</span><span className="rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[10px] font-semibold text-slate-200">Platform preview</span></div>
                 <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full border border-white/10" />
                 <div className="pointer-events-none absolute -right-8 -top-8 h-40 w-40 rounded-full border border-white/10" />
