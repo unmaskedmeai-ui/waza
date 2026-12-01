@@ -214,7 +214,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   }, []);
 
   const handleFinishTeacherSetup = async () => {
-    const returnRole = currentUserAccount?.role === 'admin' || currentUserAccount?.role === 'super_admin' ? 'admin' : 'teacher';
+    const returnRole = currentUserAccount?.role === 'admin' || currentUserAccount?.role === 'super_admin' ? 'admin' : currentUserAccount?.role === 'learner' ? 'learner' : 'teacher';
     await signOut();
     if (typeof window !== 'undefined') window.history.replaceState({}, document.title, window.location.pathname);
     setTeacherSetupMode(false);
