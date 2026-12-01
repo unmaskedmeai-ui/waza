@@ -976,3 +976,147 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
 @media(prefers-reduced-motion:reduce){
   .waza-public-site :is(button,a,.waza-feature-card,.waza-subject-list>div,.waza-journey-step){transition:none!important}
 }
+
+
+/* Full homepage overhaul: compact editorial hero, balanced preview and consistent responsive rhythm. */
+.waza-public-site .waza-home-hero{
+  width:min(100%,1440px);
+  min-height:0;
+  grid-template-columns:minmax(0,1.02fr) minmax(420px,.98fr);
+  align-items:center;
+  gap:clamp(38px,5vw,76px);
+  padding-top:clamp(54px,6vw,82px);
+  padding-bottom:clamp(58px,6vw,88px);
+}
+.waza-public-site .waza-home-copy{max-width:690px;gap:0}
+.waza-public-site .waza-home-copy>span:first-child{
+  width:max-content;
+  margin-bottom:25px;
+  padding:8px 13px;
+  font-size:10px;
+  letter-spacing:.13em;
+}
+.waza-public-site .waza-home-title{
+  max-width:690px;
+  margin:0;
+  font-size:clamp(2.65rem,4.05vw,4.15rem)!important;
+  line-height:1.075!important;
+  letter-spacing:-.052em!important;
+  font-weight:790!important;
+}
+.waza-public-site .waza-home-title span{color:#2166c9}
+.waza-public-site .waza-home-copy>p{
+  max-width:590px;
+  margin-top:23px;
+  font-size:clamp(15px,1.18vw,17px)!important;
+  line-height:1.78!important;
+}
+.waza-public-site .waza-home-copy>div.flex.flex-wrap.gap-3{
+  margin-top:25px;
+  gap:11px;
+}
+.waza-public-site .waza-home-copy>div.flex.flex-wrap.gap-3 button{
+  min-height:49px;
+  padding:12px 19px;
+  font-size:13px;
+  border-radius:12px;
+}
+.waza-public-site .waza-home-copy>div.flex.flex-wrap.gap-x-6{
+  margin-top:19px;
+  gap:10px 18px;
+  font-size:12px;
+}
+.waza-public-site .waza-home-preview{width:100%;max-width:590px;justify-self:end}
+.waza-public-site .waza-preview-panel{
+  min-height:0;
+  padding:25px!important;
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:25px!important;
+  background:linear-gradient(145deg,#102b52 0%,#153f70 66%,#17568b 100%)!important;
+  box-shadow:0 24px 60px rgba(16,42,86,.19)!important;
+}
+.waza-public-site .waza-preview-panel>div.pointer-events-none{
+  pointer-events:none;
+  position:absolute!important;
+  z-index:0!important;
+}
+.waza-public-site .waza-preview-panel>div.relative.space-y-3{
+  position:relative;
+  z-index:1;
+  display:grid;
+  gap:11px;
+  margin-top:20px;
+}
+.waza-public-site .waza-preview-panel>div.relative.space-y-3>div{
+  min-height:68px;
+  padding:14px 16px;
+  border:1px solid rgba(255,255,255,.07);
+  border-radius:15px;
+  background:rgba(255,255,255,.075);
+}
+.waza-public-site .waza-preview-panel>div.relative.space-y-3>div.grid{
+  min-height:88px;
+}
+.waza-public-site .waza-preview-panel>div.relative.space-y-3>div>div>div:first-child{font-size:13px}
+.waza-public-site .waza-preview-panel>div.relative.space-y-3>div>div>div:nth-child(2){font-size:11px;line-height:1.5}
+.waza-public-site .waza-preview-panel>div.relative.space-y-3>div.grid>div:nth-child(2)>div:nth-child(2){font-size:25px}
+.waza-public-site .waza-home-preview>div.relative.-mt-5{
+  margin-top:-17px;
+  margin-left:28px;
+  margin-right:18px;
+  padding:17px 19px;
+  border-radius:16px;
+}
+.waza-public-site .waza-home-preview>div.relative.-mt-5 p{font-size:12px;line-height:1.65}
+.waza-public-site .waza-home-preview>div.relative.-mt-5 h2{font-size:14px}
+.waza-public-site .waza-public-header{
+  min-height:76px;
+  padding:12px clamp(18px,3.2vw,48px);
+  gap:16px;
+}
+.waza-public-site .waza-public-header>nav:not([aria-label]) button{font-size:11px}
+.waza-public-site .waza-public-header>div:last-child button,
+.waza-public-site .waza-public-header>div:last-child a{font-size:11px}
+.waza-public-site section.border-y.border-blue-100{
+  padding:clamp(52px,6vw,76px) clamp(18px,3vw,40px);
+}
+.waza-public-site section.border-y.border-blue-100>div{gap:clamp(24px,4vw,52px)}
+.waza-public-site section.border-y.border-blue-100 h2{
+  font-size:clamp(1.8rem,2.7vw,2.45rem);
+  line-height:1.16;
+  letter-spacing:-.04em;
+}
+.waza-public-site section.border-y.border-blue-100 p{line-height:1.75}
+.waza-public-site section.border-y.border-blue-100 .rounded-3xl.border{
+  border-radius:19px;
+  box-shadow:0 12px 32px rgba(16,42,86,.055);
+}
+.waza-public-site .waza-public-header button,
+.waza-public-site .waza-public-header a,
+.waza-public-site main button,
+.waza-public-site section button{cursor:pointer}
+@media(max-width:1100px){
+ .waza-public-site .waza-home-hero{grid-template-columns:minmax(0,1fr) minmax(360px,.9fr);gap:32px}
+ .waza-public-site .waza-home-title{font-size:clamp(2.55rem,4.5vw,3.5rem)!important}
+}
+@media(max-width:850px){
+ .waza-public-site .waza-home-hero{grid-template-columns:1fr;gap:36px;padding-top:46px}
+ .waza-public-site .waza-home-copy{max-width:720px}
+ .waza-public-site .waza-home-title{max-width:720px;font-size:clamp(2.8rem,7vw,4rem)!important}
+ .waza-public-site .waza-home-preview{max-width:650px;justify-self:center}
+}
+@media(max-width:640px){
+ .waza-public-site .waza-home-hero{gap:28px;padding:34px 18px 48px}
+ .waza-public-site .waza-home-copy>span:first-child{margin-bottom:19px;font-size:9px}
+ .waza-public-site .waza-home-title{font-size:clamp(2.35rem,10.2vw,3.35rem)!important;line-height:1.08!important}
+ .waza-public-site .waza-home-copy>p{margin-top:17px;font-size:14px!important;line-height:1.7!important}
+ .waza-public-site .waza-home-copy>div.flex.flex-wrap.gap-3{display:grid;grid-template-columns:1fr;margin-top:20px}
+ .waza-public-site .waza-home-copy>div.flex.flex-wrap.gap-3 button{width:100%;min-height:47px}
+ .waza-public-site .waza-home-copy>div.flex.flex-wrap.gap-x-6{font-size:11px;gap:9px 13px}
+ .waza-public-site .waza-preview-panel{padding:18px!important;border-radius:20px!important}
+ .waza-public-site .waza-preview-panel>div.relative.space-y-3{margin-top:15px;gap:9px}
+ .waza-public-site .waza-preview-panel>div.relative.space-y-3>div{min-height:61px;padding:12px}
+ .waza-public-site .waza-home-preview>div.relative.-mt-5{margin: -12px 9px 0;padding:14px}
+ .waza-public-site .waza-home-preview>div.relative.-mt-5 p{font-size:11px}
+ .waza-public-site section.border-y.border-blue-100{padding:42px 18px}
+}
