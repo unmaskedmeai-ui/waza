@@ -603,7 +603,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
 
             <div className="waza-card p-6 bg-white space-y-4">
-              <div className="w-10 h-10 rounded-xl bg-purple-50 text-purple-700 flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center font-bold">
                 9
               </div>
               <h3 className="text-lg font-bold text-slate-900">Grade 9 Curriculum</h3>
@@ -767,7 +767,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           </div>
 
           {/* Guiding Compass Card */}
-          <div className="waza-card p-8 bg-gradient-to-r from-blue-900 via-indigo-900 to-[#0F3577] text-white rounded-3xl shadow-xl space-y-4">
+          <div className="waza-card p-8 bg-gradient-to-r from-[#102A56] via-[#164B83] to-[#1769D2] text-white rounded-3xl shadow-xl space-y-4">
             <div className="text-xs font-bold text-amber-300 uppercase tracking-widest">
               Our Guiding Compass
             </div>
@@ -806,8 +806,8 @@ export const HomePage: React.FC<HomePageProps> = ({
 
               {/* Pillar 2: AI Whiteboard & Voice */}
               <div className="waza-card p-6 bg-white rounded-3xl border border-blue-100/90 shadow-sm space-y-3">
-                <div className="w-10 h-10 rounded-2xl bg-purple-50 text-purple-700 flex items-center justify-center">
-                  <Sparkles className="w-5 h-5 text-purple-600" />
+                <div className="w-10 h-10 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center">
+                  <Sparkles className="w-5 h-5 text-[#1764D8]" />
                 </div>
                 <h3 className="text-base font-bold text-[#0B192C]">
                   2. Interactive Digital Whiteboard & Voice
