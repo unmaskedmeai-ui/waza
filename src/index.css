@@ -566,3 +566,55 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
 .dark .super-admin-theme .super-admin-main {
   color: #e2e8f0 !important;
 }
+
+/* WazaSchool public marketing system. Scoped so authenticated workspaces remain unchanged. */
+.waza-public-site{--waza-ink:#102746;--waza-blue:#1764d8;--waza-muted:#5c6b80;background:#f7f9fc;color:var(--waza-ink)}
+.waza-public-site.waza-hero-grid{background:#f7f9fc;background-image:radial-gradient(circle at 80% 4%,rgba(23,100,216,.09),transparent 27%),linear-gradient(135deg,rgba(255,255,255,.8),rgba(247,249,252,.96));background-size:auto}
+.waza-public-site .waza-public-header{min-height:76px;padding-left:max(24px,calc((100vw - 1320px)/2));padding-right:max(24px,calc((100vw - 1320px)/2));border-bottom:1px solid rgba(217,228,241,.9);box-shadow:0 8px 30px rgba(16,42,86,.045)}
+.waza-public-site .waza-public-header nav button,.waza-public-site .waza-public-header a,.waza-public-site .waza-public-header>div:last-child button{transition:color .18s ease,background .18s ease,border-color .18s ease,transform .18s ease}
+.waza-public-site main h1{font-size:clamp(2.7rem,5vw,4.85rem);line-height:1.04;letter-spacing:-.055em;max-width:900px}
+.waza-public-site main>div:first-child>p,.waza-public-site .waza-section-heading p{color:var(--waza-muted);line-height:1.8}
+.waza-public-site .waza-content-stack{display:flex;flex-direction:column;gap:0}
+.waza-public-site .waza-section-shell{width:100%;max-width:1320px;margin:0 auto;padding:88px 32px}
+.waza-public-site .waza-section-heading{max-width:760px;margin:0 auto 36px;text-align:center}
+.waza-public-site .waza-eyebrow{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;color:#1764d8;font-size:11px;font-weight:800;letter-spacing:.16em;line-height:1.4;text-transform:uppercase}
+.waza-public-site .waza-section-heading h2,.waza-public-site .waza-subject-band h2,.waza-public-site .waza-audience-band h2{color:#102746;font-size:clamp(1.8rem,3.2vw,2.75rem);font-weight:850;line-height:1.13;letter-spacing:-.04em}
+.waza-public-site .waza-section-heading p{max-width:680px;margin:14px auto 0;font-size:15px}
+.waza-public-site .waza-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.waza-public-site .waza-feature-grid-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.waza-public-site .waza-feature-card{min-height:220px;padding:26px;border:1px solid #e1e9f3;border-radius:22px;background:#fff;box-shadow:0 10px 30px rgba(16,42,86,.045);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.waza-public-site .waza-feature-card:hover{transform:translateY(-4px);border-color:#bfd4f4;box-shadow:0 18px 38px rgba(16,42,86,.09)}
+.waza-public-site .waza-feature-icon{display:flex;width:48px;height:48px;align-items:center;justify-content:center;margin-bottom:22px;border:1px solid #dce9fc;border-radius:15px;background:#eff5ff;color:#1764d8}
+.waza-public-site .waza-feature-icon svg{width:22px;height:22px}
+.waza-public-site .waza-feature-card h3,.waza-public-site .waza-journey-step h3{margin:0 0 10px;color:#142d4d;font-size:17px;font-weight:800;letter-spacing:-.02em}
+.waza-public-site .waza-feature-card p,.waza-public-site .waza-journey-step p{margin:0;color:#617187;font-size:13px;line-height:1.75}
+.waza-public-site .waza-subject-band,.waza-public-site .waza-audience-band{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:60px;padding:76px max(32px,calc((100vw - 1256px)/2));background:#102a56;color:#fff}
+.waza-public-site .waza-subject-band h2,.waza-public-site .waza-audience-band h2{color:#fff}
+.waza-public-site .waza-subject-band p,.waza-public-site .waza-audience-band p{color:#c5d3e8;font-size:14px;line-height:1.8}
+.waza-public-site .waza-subject-list{display:grid;gap:12px}
+.waza-public-site .waza-subject-list>div{display:flex;align-items:center;gap:16px;padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:17px;background:rgba(255,255,255,.07)}
+.waza-public-site .waza-subject-list svg{width:24px;height:24px;color:#9ec5ff;flex-shrink:0}
+.waza-public-site .waza-subject-list strong,.waza-public-site .waza-subject-list small{display:block}
+.waza-public-site .waza-subject-list strong{font-size:14px}
+.waza-public-site .waza-subject-list small{margin-top:4px;color:#c5d3e8;font-size:11px}
+.waza-public-site .waza-journey-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.waza-public-site .waza-journey-step{padding:24px;border:1px solid #e1e9f3;border-radius:18px;background:#fff}
+.waza-public-site .waza-journey-step>span{display:block;margin-bottom:28px;color:#1764d8;font-size:12px;font-weight:900;letter-spacing:.12em}
+.waza-public-site .waza-audience-actions{display:grid;gap:10px}
+.waza-public-site .waza-audience-actions button,.waza-public-site .waza-audience-actions a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:rgba(255,255,255,.08);color:#fff;font-size:13px;font-weight:700;text-align:left}
+.waza-public-site .waza-audience-actions button:hover,.waza-public-site .waza-audience-actions a:hover{background:rgba(255,255,255,.15)}
+.waza-public-site .waza-audience-actions svg{width:16px;height:16px}
+.waza-public-site .waza-page-extension{padding-top:64px;padding-bottom:88px}
+.waza-public-site .waza-note-panel{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:28px;padding:20px 22px;border:1px solid #dce7f5;border-radius:16px;background:#f0f5fc;color:#53657d;font-size:13px;line-height:1.7}
+.waza-public-site .waza-note-panel strong{color:#18365c}
+.waza-public-site .waza-pricing-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.waza-public-site .waza-pricing-summary>div{display:flex;flex-direction:column;gap:7px;padding:22px;border:1px solid #e1e9f3;border-radius:18px;background:#fff}
+.waza-public-site .waza-pricing-summary span{color:#53657d;font-size:13px;font-weight:700}
+.waza-public-site .waza-pricing-summary strong{color:#102a56;font-size:24px}
+.waza-public-site .waza-pricing-summary small{color:#7b8ba0;font-size:11px;text-transform:capitalize}
+.waza-public-site footer{margin-top:0;padding-top:34px;padding-bottom:34px}
+.waza-public-site .waza-card{border-radius:22px;border-color:#e1e9f3;box-shadow:0 12px 34px rgba(16,42,86,.055)}
+.waza-public-site button:focus-visible,.waza-public-site a:focus-visible{outline:3px solid rgba(23,100,216,.35);outline-offset:3px}
+@media(max-width:1024px){.waza-public-site .waza-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.waza-public-site .waza-subject-band,.waza-public-site .waza-audience-band{gap:32px}}
+@media(max-width:700px){.waza-public-site .waza-public-header{padding:12px 16px}.waza-public-site .waza-public-header>div:last-child{width:100%;justify-content:space-between}.waza-public-site .waza-public-header>div:last-child button,.waza-public-site .waza-public-header>div:last-child a{padding:9px 11px;font-size:11px}.waza-public-site main h1{font-size:clamp(2.35rem,10vw,3.5rem)}.waza-public-site .waza-section-shell{padding:58px 20px}.waza-public-site .waza-feature-grid,.waza-public-site .waza-feature-grid-three,.waza-public-site .waza-journey-grid,.waza-public-site .waza-pricing-summary{grid-template-columns:1fr}.waza-public-site .waza-feature-card{min-height:0;padding:22px}.waza-public-site .waza-subject-band,.waza-public-site .waza-audience-band{grid-template-columns:1fr;padding:54px 20px}.waza-public-site .waza-journey-step>span{margin-bottom:14px}.waza-public-site .waza-page-extension{padding-top:46px}}
+@media(prefers-reduced-motion:reduce){.waza-public-site *,.waza-public-site *::before,.waza-public-site *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
