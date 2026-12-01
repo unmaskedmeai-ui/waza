@@ -56,8 +56,8 @@ export const LearnerSelfRegisterModal: React.FC<LearnerSelfRegisterModalProps> =
       return;
     }
 
-    if (password.length < 8) {
-      setErrorMsg('Choose a password with at least 8 characters.');
+    if (password.length < 4) {
+      setErrorMsg('Choose a password with at least 4 characters.');
       return;
     }
 
@@ -223,11 +223,11 @@ export const LearnerSelfRegisterModal: React.FC<LearnerSelfRegisterModalProps> =
               <input
                 type="password"
                 required
-                minLength={8}
+                minLength={4}
                 autoComplete="new-password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="At least 8 characters"
+                placeholder="At least 4 characters"
                 className="w-full p-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-600 bg-white font-mono"
               />
             </div>
