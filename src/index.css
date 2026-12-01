@@ -1480,3 +1480,116 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
 .waza-public-site .waza-guiding-compass h2{color:#fff !important}
 .waza-public-site .waza-guiding-compass p{color:#e6efff !important}
 .waza-public-site .waza-guiding-compass>div:first-child{color:#f6d58a !important}
+
+
+/* Super Admin workspace uses the public WazaSchool brand system. */
+.super-admin-theme {
+  --waza-navy: #102a56;
+  --waza-blue: #175cd3;
+  --waza-blue-dark: #124db8;
+  --waza-sky: #eaf2ff;
+  --waza-teal: #159b91;
+  --waza-gold: #e5ad43;
+  background: #f4f8fc !important;
+  color: #0b192c;
+}
+.super-admin-theme > header {
+  background: rgba(255,255,255,.97) !important;
+  color: #102a56 !important;
+  border-bottom: 1px solid #dce7f5 !important;
+  box-shadow: 0 4px 18px rgba(16,42,86,.07) !important;
+}
+.super-admin-theme > header button,
+.super-admin-theme > header button svg { color: #24466f !important; }
+.super-admin-theme > header button:hover { background: #edf4ff !important; }
+.super-admin-theme > header .text-white { color: #102a56 !important; }
+.super-admin-theme > header .text-slate-300,
+.super-admin-theme > header .text-\[\#f2d28a\] { color: #60758f !important; }
+.super-admin-theme > header svg path { stroke: #175cd3; }
+.super-admin-theme > header .border-\[\#f2d28a\] { border-color: #c9daf0 !important; }
+.super-admin-theme > header .bg-\[\#102746\] { background: #102a56 !important; }
+.super-admin-theme > header .text-\[\#102746\] { color: #102a56 !important; }
+.super-admin-theme nav[aria-label="Main"] {
+  background: #fff !important;
+  color: #102a56 !important;
+  border-right: 1px solid #dce7f5;
+  box-shadow: 8px 0 28px rgba(16,42,86,.06) !important;
+}
+.super-admin-theme nav[aria-label="Main"] > div > div:first-child {
+  background: #fff !important;
+  border-bottom: 1px solid #e5edf7 !important;
+}
+.super-admin-theme nav[aria-label="Main"] .text-white { color: #102a56 !important; }
+.super-admin-theme nav[aria-label="Main"] .text-\[\#f2d28a\],
+.super-admin-theme nav[aria-label="Main"] .text-\[\#d9b76b\] { color: #60758f !important; }
+.super-admin-theme nav[aria-label="Main"] a {
+  color: #526780 !important;
+  border-color: transparent !important;
+}
+.super-admin-theme nav[aria-label="Main"] a:hover {
+  background: #f0f5fc !important;
+  color: #175cd3 !important;
+}
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"] {
+  background: #eaf2ff !important;
+  color: #175cd3 !important;
+  border: 1px solid #cfe0f7 !important;
+  box-shadow: none !important;
+}
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"] * { color: #175cd3 !important; }
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"] > div > div:first-child {
+  background: #dceaff !important;
+}
+.super-admin-theme .super-admin-main {
+  background: #f4f8fc !important;
+  color: #0b192c;
+}
+.super-admin-theme [data-super-admin-dashboard] {
+  color: #263b56;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-overview-hero {
+  background: linear-gradient(115deg,#102a56 0%,#164b83 58%,#175cd3 100%) !important;
+  border: 1px solid rgba(255,255,255,.12) !important;
+  box-shadow: 0 14px 32px rgba(16,42,86,.13) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .waza-card,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel {
+  background: #fff !important;
+  border: 1px solid #dce7f5 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 8px 24px rgba(16,42,86,.045) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:hover,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel:hover {
+  border-color: #c5d9f3 !important;
+  box-shadow: 0 12px 30px rgba(16,42,86,.075) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .text-\[\#0B192C\],
+.super-admin-theme [data-super-admin-dashboard] .text-slate-900 { color: #102a56 !important; }
+.super-admin-theme [data-super-admin-dashboard] .text-indigo-700,
+.super-admin-theme [data-super-admin-dashboard] .text-indigo-600,
+.super-admin-theme [data-super-admin-dashboard] .text-purple-700,
+.super-admin-theme [data-super-admin-dashboard] .text-purple-600 { color: #175cd3 !important; }
+.super-admin-theme [data-super-admin-dashboard] .bg-indigo-50,
+.super-admin-theme [data-super-admin-dashboard] .bg-purple-50 {
+  background: #eaf2ff !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .border-blue-100,
+.super-admin-theme [data-super-admin-dashboard] .border-blue-100\/90 {
+  border-color: #dce7f5 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] button:not([class*="bg-emerald-"]):not([class*="bg-rose-"]):not([class*="bg-red-"]) {
+  transition: background-color .18s ease,border-color .18s ease,color .18s ease,box-shadow .18s ease;
+}
+.super-admin-theme [data-super-admin-dashboard] input:focus,
+.super-admin-theme [data-super-admin-dashboard] select:focus,
+.super-admin-theme [data-super-admin-dashboard] textarea:focus {
+  border-color: #175cd3 !important;
+  box-shadow: 0 0 0 3px rgba(23,92,211,.12) !important;
+  outline: none;
+}
+@media (max-width: 767px) {
+  .super-admin-theme nav[aria-label="Main"] { box-shadow: 12px 0 32px rgba(16,42,86,.12) !important; }
+  .super-admin-theme .super-admin-main { padding-left: 14px; padding-right: 14px; }
+}
