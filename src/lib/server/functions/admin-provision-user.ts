@@ -24,7 +24,7 @@ function resolveRedirectTo(req: Request): string {
 
   const host = origin.hostname.toLowerCase();
   const trustedHost =
-    host === "wazaschool.app" ||
+    host === "waza-zf9v.vercel.app" ||\n    host === "wazaschool.app" ||
     host === "www.wazaschool.app" ||
     host === "elimu-test-waza.vercel.app" ||
     host === "elimu-test-waza-waza5.vercel.app" ||
@@ -34,7 +34,7 @@ function resolveRedirectTo(req: Request): string {
   if (origin.protocol !== "https:" || !trustedHost) {
     throw new Error("This site is not allowed to receive staff verification links.");
   }
-  return new URL("/?teacherSetup=1", origin.origin).toString();
+  return new URL("/set-password", origin.origin).toString();
 }
 
 export async function POST(req: Request) {
