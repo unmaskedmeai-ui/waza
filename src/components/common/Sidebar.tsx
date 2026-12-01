@@ -212,21 +212,22 @@ export const Sidebar: React.FC<SidebarProps> = ({
           isMobileOpen ? 'translate-x-0 z-[60]' : '-translate-x-full'
         }`}
         style={{
-          background: 'linear-gradient(180deg, #071321 0%, #0b192c 70%, #102746 100%)',
-          boxShadow: '6px 0 28px rgba(7,19,33,.22)',
+          background: role === 'super_admin' ? '#ffffff' : 'linear-gradient(180deg, #071321 0%, #0b192c 70%, #102746 100%)',
+          boxShadow: role === 'super_admin' ? '8px 0 28px rgba(16,42,86,.06)' : '6px 0 28px rgba(7,19,33,.22)',
+          borderRight: role === 'super_admin' ? '1px solid #dce7f5' : undefined,
           padding: '14px 12px 14px',
           gap: '4px',
           fontFamily: "'Manrope', system-ui, -apple-system, sans-serif",
-          color: '#ffffff',
+          color: role === 'super_admin' ? '#102a56' : '#ffffff',
         }}
       >
         <div className="flex-1 flex flex-col min-h-0 justify-between">
           {/* Drawer brand header */}
-          <div className="flex shrink-0 items-center gap-3 border-b border-[#d9b76b]/30 px-2 pb-3 pt-1" style={{ minHeight: '62px', backgroundColor: '#071321' }}>
-            <div aria-label="WazaSchool logo" role="img" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border-2 border-[#d9b76b] bg-[#102746] text-xl font-black text-[#f2d28a] shadow-md" style={{ borderColor: '#d9b76b', backgroundColor: '#102746', color: '#f2d28a' }}>W</div>
+          <div className="flex shrink-0 items-center gap-3 border-b border-[#d9b76b]/30 px-2 pb-3 pt-1" style={{ minHeight: '62px', backgroundColor: role === 'super_admin' ? '#ffffff' : '#071321', borderBottom: role === 'super_admin' ? '1px solid #e5edf7' : undefined }}>
+            <div aria-label="WazaSchool logo" role="img" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border-2 border-[#d9b76b] bg-[#102746] text-xl font-black text-[#f2d28a] shadow-md" style={role === 'super_admin' ? { borderColor: '#c9daf0', backgroundColor: '#102a56', color: '#ffffff' } : { borderColor: '#d9b76b', backgroundColor: '#102746', color: '#f2d28a' }}>W</div>
             <div className="min-w-0">
-              <div className="truncate font-serif text-base font-extrabold tracking-[0.06em] text-white" style={{ color: '#ffffff' }}>WazaSchool</div>
-              <div className="text-[10px] tracking-wide text-[#f2d28a]" style={{ color: '#f2d28a' }}>Think. Understand. Excel.</div>
+              <div className="truncate font-serif text-base font-extrabold tracking-[0.06em] text-white" style={{ color: role === 'super_admin' ? '#102a56' : '#ffffff' }}>WazaSchool</div>
+              <div className="text-[10px] tracking-wide text-[#f2d28a]" style={{ color: role === 'super_admin' ? '#60758f' : '#f2d28a' }}>Think. Understand. Excel.</div>
             </div>
           </div>
           {/* Navigation Groups by Role - Well distributed without overlap */}
