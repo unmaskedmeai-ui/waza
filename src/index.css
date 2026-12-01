@@ -1903,3 +1903,26 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
     box-shadow: 12px 0 32px rgba(16,42,86,.24) !important;
   }
 }
+
+
+/* Super Admin header detail colours, matching the homepage navigation. */
+.super-admin-theme > header button:not(:has(img)) { color: #175CD3 !important; }
+.super-admin-theme > header button:not(:has(img)) svg { color: #175CD3 !important; }
+.super-admin-theme > header [aria-label="WazaSchool logo"] svg path:nth-child(2) {
+  stroke: #FFFFFF !important;
+}
+.super-admin-theme > header [aria-label="WazaSchool logo"] svg path:nth-child(3) {
+  stroke: #175CD3 !important;
+}
+.super-admin-theme > header [aria-label="WazaSchool logo"] svg path:nth-child(4) {
+  stroke: #FFFFFF !important;
+}
+.super-admin-theme > header [aria-label="WazaSchool logo"] svg path:first-child {
+  stroke: #175CD3 !important;
+}
+.super-admin-theme > header button:hover { background-color: #EBF4FE !important; }
+.super-admin-theme > header button > div.rounded-full {
+  background: #EBF4FE !important;
+  border-color: #BFD4F4 !important;
+  color: #102A56 !important;
+}
