@@ -131,11 +131,11 @@ const TeacherPasswordSetup: React.FC<TeacherPasswordSetupProps> = ({
             {user?.email && <div className="rounded-xl bg-slate-50 px-3 py-2 text-xs text-slate-600">Verified email: <strong className="break-all text-slate-900">{user.email}</strong></div>}
             <div>
               <label htmlFor="teacher-new-password" className="mb-1 block text-xs font-bold text-slate-700">Create password *</label>
-              <input id="teacher-new-password" type="password" required minLength={8} autoComplete="new-password" value={password} onChange={(event) => setPassword(event.target.value)} className="w-full rounded-xl border border-slate-200 px-3 py-3 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" placeholder="At least 8 characters" />
+              <input id="teacher-new-password" type="password" required minLength={4} autoComplete="new-password" value={password} onChange={(event) => setPassword(event.target.value)} className="w-full rounded-xl border border-slate-200 px-3 py-3 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" placeholder="At least 4 characters" />
             </div>
             <div>
               <label htmlFor="teacher-confirm-password" className="mb-1 block text-xs font-bold text-slate-700">Confirm password *</label>
-              <input id="teacher-confirm-password" type="password" required minLength={8} autoComplete="new-password" value={confirmPassword} onChange={(event) => setConfirmPassword(event.target.value)} className="w-full rounded-xl border border-slate-200 px-3 py-3 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" placeholder="Re-enter the password" />
+              <input id="teacher-confirm-password" type="password" required minLength={4} autoComplete="new-password" value={confirmPassword} onChange={(event) => setConfirmPassword(event.target.value)} className="w-full rounded-xl border border-slate-200 px-3 py-3 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" placeholder="Re-enter the password" />
             </div>
             <button type="submit" disabled={saving || profileState !== 'ready'} className="w-full rounded-xl bg-[#175CD3] px-4 py-3 text-sm font-bold text-white hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-60">
               {saving ? 'Saving password…' : isPasswordRecovery ? 'Reset password and continue to sign in' : 'Save password and continue to sign in'}
@@ -320,6 +320,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           firstName: recoveryFirstName.trim(),
           grade: Number(recoveryGrade),
           newPassword: recoveryNewPassword,
+          confirmPassword: recoveryConfirmPassword,
         }),
       });
       const result = await response.json().catch(() => null);
