@@ -1132,3 +1132,320 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
  .waza-public-site .waza-home-hero{grid-template-columns:minmax(0,1fr)}
  .waza-public-site .waza-home-copy,.waza-public-site .waza-home-preview{grid-column:1/-1}
 }
+
+
+/* WazaSchool public site redesign v2. Consistent layout, typography and brand colour across every public page. */
+.waza-public-site{
+  --waza-ink:#102746;
+  --waza-navy:#102a56;
+  --waza-blue:#1764d8;
+  --waza-blue-deep:#124fae;
+  --waza-sky:#eaf2ff;
+  --waza-teal:#159b91;
+  --waza-gold:#e5ad43;
+  --waza-muted:#617187;
+  --waza-line:#dce5f0;
+  --waza-surface:#ffffff;
+  background:#f5f8fc;
+  color:var(--waza-ink);
+  font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+}
+.waza-public-site.waza-hero-grid{
+  background:
+    radial-gradient(ellipse at 12% 0%,rgba(23,100,216,.075),transparent 32%),
+    radial-gradient(ellipse at 92% 18%,rgba(21,155,145,.055),transparent 28%),
+    #f5f8fc;
+  background-size:auto;
+}
+.waza-public-site .waza-public-header{
+  min-height:72px;
+  padding-top:12px;
+  padding-bottom:12px;
+  background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--waza-line);
+  box-shadow:0 4px 18px rgba(16,42,86,.045);
+}
+.waza-public-site .waza-public-header nav{
+  border:1px solid #e6edf6;
+  background:#f6f8fc;
+  border-radius:15px;
+  padding:4px;
+}
+.waza-public-site .waza-public-header nav button{
+  min-height:36px;
+  padding:8px 13px;
+  border-radius:11px;
+  font-size:12px;
+}
+.waza-public-site .waza-public-header nav button[aria-current="page"],
+.waza-public-site .waza-public-header nav button:focus-visible{
+  outline:2px solid rgba(23,100,216,.24);
+  outline-offset:1px;
+}
+.waza-public-site .waza-public-header>div:last-child button,
+.waza-public-site .waza-public-header>div:last-child a{
+  min-height:40px;
+  padding:10px 16px;
+  border-radius:12px;
+  font-size:12px;
+}
+.waza-public-site main h1,
+.waza-public-site .waza-jeaf-heading h1,
+.waza-public-site>div.flex-1>div:first-child h1{
+  max-width:820px;
+  margin-left:auto;
+  margin-right:auto;
+  color:var(--waza-navy);
+  font-size:clamp(2rem,3.55vw,3.45rem);
+  font-weight:800;
+  line-height:1.12;
+  letter-spacing:-.045em;
+  text-wrap:balance;
+}
+.waza-public-site h2{
+  letter-spacing:-.035em;
+  text-wrap:balance;
+}
+.waza-public-site p{
+  text-wrap:pretty;
+}
+.waza-public-site .waza-card,
+.waza-public-site .waza-feature-card,
+.waza-public-site .waza-journey-step{
+  border:1px solid var(--waza-line);
+  border-radius:20px;
+  background:#fff;
+  box-shadow:0 8px 24px rgba(16,42,86,.045);
+}
+.waza-public-site .waza-card{
+  padding:clamp(20px,2.2vw,30px);
+}
+.waza-public-site .waza-card:hover,
+.waza-public-site .waza-feature-card:hover{
+  border-color:#c5d9f3;
+  box-shadow:0 14px 34px rgba(16,42,86,.075);
+}
+.waza-public-site .waza-feature-card{
+  border-radius:19px;
+  box-shadow:0 6px 20px rgba(16,42,86,.035);
+}
+.waza-public-site .waza-feature-icon{
+  width:44px;height:44px;border-radius:13px;
+  background:#edf4ff;border-color:#d8e7fb;color:var(--waza-blue);
+}
+.waza-public-site .waza-home-hero{
+  max-width:1240px;
+  min-height:560px;
+  padding-top:clamp(48px,6vw,82px);
+  padding-bottom:clamp(54px,6vw,84px);
+  gap:clamp(34px,5vw,72px);
+}
+.waza-public-site .waza-home-copy h1{
+  max-width:680px;
+  font-size:clamp(2.35rem,4.25vw,4rem);
+  line-height:1.08;
+  letter-spacing:-.05em;
+}
+.waza-public-site .waza-home-copy p{
+  max-width:590px;
+  color:#586b83;
+  font-size:clamp(15px,1.3vw,17px);
+  line-height:1.8;
+}
+.waza-public-site .waza-home-hero [class*="rounded-3xl"],
+.waza-public-site .waza-home-hero [class*="rounded-2xl"]{
+  box-shadow:0 18px 50px rgba(16,42,86,.09);
+}
+.waza-public-site .waza-section-shell{
+  max-width:1240px;
+  padding:76px 30px;
+}
+.waza-public-site .waza-section-heading{
+  max-width:740px;
+  margin-bottom:32px;
+}
+.waza-public-site .waza-section-heading h2,
+.waza-public-site .waza-subject-band h2,
+.waza-public-site .waza-audience-band h2{
+  font-size:clamp(1.75rem,2.8vw,2.55rem);
+  line-height:1.16;
+}
+.waza-public-site .waza-section-heading p{
+  font-size:14px;
+  line-height:1.8;
+}
+.waza-public-site .waza-subject-band,
+.waza-public-site .waza-audience-band{
+  max-width:1240px;
+  margin:0 auto;
+  border-radius:26px;
+}
+.waza-public-site .waza-journey-grid{gap:18px}
+.waza-public-site .waza-journey-step{padding:24px}
+.waza-public-site .waza-page-extension{
+  max-width:1240px;
+  margin:0 auto;
+  padding:72px 30px;
+}
+.waza-public-site>div.flex-1{
+  width:100%;
+  max-width:1240px;
+  margin-left:auto;
+  margin-right:auto;
+  padding:clamp(36px,5vw,64px) clamp(20px,3vw,34px);
+  display:flex;
+  flex-direction:column;
+  gap:clamp(34px,4vw,52px);
+}
+.waza-public-site>div.flex-1>div:first-child{
+  max-width:820px;
+  width:100%;
+  margin-left:auto;
+  margin-right:auto;
+}
+.waza-public-site>div.flex-1>div:first-child p{
+  max-width:700px;
+  margin-left:auto;
+  margin-right:auto;
+  color:var(--waza-muted);
+  font-size:15px;
+  line-height:1.8;
+}
+.waza-public-site>div.flex-1 .grid{
+  gap:20px;
+}
+.waza-public-site>div.flex-1 .waza-card{
+  min-width:0;
+}
+.waza-public-site>div.flex-1 h3{
+  color:#142d4d;
+  font-size:17px;
+  line-height:1.35;
+}
+.waza-public-site>div.flex-1 ul{
+  color:#586b83;
+  font-size:13px;
+  line-height:1.8;
+}
+.waza-public-site .waza-jeaf-page{
+  max-width:1240px;
+}
+.waza-public-site .waza-jeaf-heading{
+  max-width:780px;
+  margin:0 auto;
+}
+.waza-public-site .waza-jeaf-heading h1{
+  max-width:760px;
+  font-size:clamp(2rem,3.4vw,3.25rem);
+}
+.waza-public-site .waza-jeaf-commitment{
+  max-width:940px;
+  width:100%;
+  margin:0 auto;
+  padding:clamp(24px,3vw,38px);
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:24px;
+  background:linear-gradient(120deg,#102a56 0%,#164b83 58%,#1764b5 100%) !important;
+  box-shadow:0 18px 42px rgba(16,42,86,.16);
+}
+.waza-public-site .waza-jeaf-commitment h2{
+  font-size:clamp(1.35rem,2.2vw,1.8rem);
+  line-height:1.2;
+}
+.waza-public-site .waza-jeaf-progress{
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:17px;
+  background:rgba(255,255,255,.11);
+}
+.waza-public-site .waza-jeaf-progress input[type="range"]{accent-color:#e5ad43}
+.waza-public-site .waza-jeaf-progress [class*="text-[#F6D58A]"]{color:#f6d58a}
+.waza-public-site .waza-jeaf-progress [class*="text-blue-100"]{color:#e0ecfb}
+.waza-public-site .waza-jeaf-progress [class*="bg-emerald-"]{color:#c9f5e7}
+.waza-public-site>div.flex-1 .bg-purple-50,
+.waza-public-site>div.flex-1 .text-purple-700,
+.waza-public-site>div.flex-1 .text-purple-600{
+  background-color:#edf4ff !important;
+  color:#1764d8 !important;
+}
+.waza-public-site>div.flex-1 .bg-indigo-50{
+  background-color:#edf4ff !important;
+  color:#1764d8 !important;
+}
+.waza-public-site>div.flex-1 .text-indigo-700,
+.waza-public-site>div.flex-1 .text-indigo-600{color:#1764d8 !important}
+.waza-public-site>div.flex-1 .bg-gradient-to-r.from-blue-900,
+.waza-public-site>div.flex-1 .bg-gradient-to-r.from-blue-900.via-indigo-900{
+  background:linear-gradient(120deg,#102a56,#164b83 58%,#1764b5) !important;
+}
+.waza-public-site>div.flex-1 .bg-gradient-to-br.from-blue-900,
+.waza-public-site>div.flex-1 .bg-gradient-to-r.from-blue-900{
+  background:linear-gradient(120deg,#102a56,#164b83 58%,#1764b5) !important;
+}
+.waza-public-site button,
+.waza-public-site a{transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.waza-public-site button:focus-visible,
+.waza-public-site a:focus-visible,
+.waza-public-site input:focus-visible{
+  outline:3px solid rgba(23,100,216,.32);
+  outline-offset:3px;
+}
+.waza-public-site footer{
+  background:#102a56;
+  color:#e7eef8;
+}
+.waza-public-site footer a{color:#dce9fb}
+.waza-public-site footer a:hover{color:#fff}
+.waza-auth-page{
+  background:
+    radial-gradient(ellipse at 8% 12%,rgba(23,100,216,.09),transparent 30%),
+    linear-gradient(140deg,#f7f9fc,#eef3f9);
+}
+.waza-auth-aside{
+  background:linear-gradient(135deg,#102a56 0%,#164b83 62%,#1764b5 100%);
+  border-radius:26px;
+  box-shadow:0 20px 52px rgba(16,42,86,.16);
+}
+.waza-auth-aside h2{font-size:clamp(2rem,3.3vw,3.4rem);line-height:1.1}
+.waza-auth-card{
+  border:1px solid #e0e8f2;
+  border-radius:22px;
+  box-shadow:0 18px 48px rgba(16,42,86,.085);
+}
+@media(max-width:1023px){
+  .waza-public-site .waza-public-header{padding-left:20px;padding-right:20px}
+  .waza-public-site .waza-home-hero{min-height:0;padding-top:48px}
+  .waza-public-site .waza-home-copy h1{font-size:clamp(2.2rem,6vw,3.35rem)}
+  .waza-public-site .waza-section-shell{padding:58px 24px}
+  .waza-public-site>div.flex-1{padding:42px 24px}
+  .waza-auth-layout{grid-template-columns:minmax(0,1fr) minmax(340px,440px);gap:28px}
+  .waza-auth-aside{min-height:520px;padding:34px}
+}
+@media(max-width:767px){
+  .waza-public-site .waza-public-header{gap:10px;padding:10px 14px}
+  .waza-public-site .waza-public-header>div:last-child{width:100%;justify-content:flex-end;gap:7px}
+  .waza-public-site .waza-public-header>div:last-child button,
+  .waza-public-site .waza-public-header>div:last-child a{padding:9px 11px;font-size:11px}
+  .waza-public-site .waza-home-hero{padding:38px 18px 46px;gap:28px}
+  .waza-public-site .waza-home-copy h1{font-size:clamp(2rem,9vw,2.8rem);line-height:1.1}
+  .waza-public-site .waza-home-copy p{font-size:14px}
+  .waza-public-site .waza-section-shell{padding:48px 18px}
+  .waza-public-site .waza-feature-grid,
+  .waza-public-site .waza-feature-grid-three,
+  .waza-public-site .waza-journey-grid,
+  .waza-public-site .waza-pricing-summary{grid-template-columns:1fr}
+  .waza-public-site .waza-subject-band,
+  .waza-public-site .waza-audience-band{grid-template-columns:1fr;gap:24px;padding:34px 20px}
+  .waza-public-site>div.flex-1{padding:34px 18px;gap:30px}
+  .waza-public-site>div.flex-1>div:first-child h1,
+  .waza-public-site .waza-jeaf-heading h1{font-size:clamp(1.9rem,8vw,2.65rem)}
+  .waza-public-site .waza-jeaf-commitment{padding:22px 18px;border-radius:19px}
+  .waza-public-site>div.flex-1 .grid{grid-template-columns:1fr}
+  .waza-auth-layout{display:flex;flex-direction:column;align-items:stretch;padding:12px 0;gap:18px}
+  .waza-auth-aside{min-height:0;padding:28px 24px;border-radius:20px}
+  .waza-auth-aside-top{margin-bottom:26px}
+  .waza-auth-aside h2{font-size:clamp(1.8rem,8vw,2.5rem)}
+  .waza-auth-aside>p{font-size:13px;margin:14px 0 22px}
+}
+@media(prefers-reduced-motion:reduce){
+  .waza-public-site *, .waza-auth-page *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
