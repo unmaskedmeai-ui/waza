@@ -419,7 +419,7 @@ export const SupabaseAuthProvider: React.FC<{ children: React.ReactNode }> = ({ 
       return { success: false, error: 'Enter a valid email address.' };
     }
     const redirectTo = typeof window !== 'undefined'
-      ? new URL('/?teacherReset=1', window.location.origin).toString()
+      ? new URL('/set-password', window.location.origin).toString()
       : undefined;
     const { error } = await supabase.auth.resetPasswordForEmail(cleanEmail, { redirectTo });
     if (error) {
