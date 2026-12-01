@@ -767,7 +767,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           </div>
 
           {/* Guiding Compass Card */}
-          <div className="waza-card p-8 bg-gradient-to-r from-[#102A56] via-[#164B83] to-[#1769D2] text-white rounded-3xl shadow-xl space-y-4">
+          <div className="waza-card waza-guiding-compass p-8 bg-gradient-to-r from-[#102A56] via-[#164B83] to-[#1769D2] text-white rounded-3xl shadow-xl space-y-4">
             <div className="text-xs font-bold text-amber-300 uppercase tracking-widest">
               Our Guiding Compass
             </div>
