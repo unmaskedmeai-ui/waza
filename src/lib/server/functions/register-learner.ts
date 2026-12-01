@@ -50,7 +50,7 @@ export async function POST(req: Request) {
       return json(400, { success: false, error: "Enter a valid learner first and last name." });
     }
     if (!guardianPhone) return json(400, { success: false, error: "Enter a valid Kenyan parent/guardian mobile number." });
-    if (password.length < 8 || password.length > 128) return json(400, { success: false, error: "Password must be 8–128 characters." });
+    if (password.length < 4 || password.length > 128) return json(400, { success: false, error: "Password must be 4–128 characters." });
     if (![7, 8, 9].includes(grade)) return json(400, { success: false, error: "Select Grade 7, 8, or 9." });
     if (guardianName.length > 100) return json(400, { success: false, error: "Guardian name is too long." });
 
