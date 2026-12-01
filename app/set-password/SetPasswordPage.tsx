@@ -73,8 +73,8 @@ export default function SetPasswordPage() {
       setError("Your secure password session is missing. Request a new email link.");
       return;
     }
-    if (password.length < 8) {
-      setError("Use at least 8 characters for your password.");
+    if (password.length < 4) {
+      setError("Use at least 4 characters for your password.");
       return;
     }
     if (password !== confirmation) {
@@ -113,7 +113,7 @@ export default function SetPasswordPage() {
   };
 
   return (
-    <main className="waza-auth-page min-h-screen flex items-center justify-center bg-slate-50 px-4 py-10">
+    <main className="waza-auth-page min-h-screen min-h-[100dvh] w-full overflow-y-auto overscroll-y-contain flex items-start justify-center bg-slate-50 px-4 py-8">
       <section className="waza-card w-full max-w-md rounded-3xl border border-slate-200 bg-white p-7 shadow-xl sm:p-9">
         <div className="mb-6 text-center">
           <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#0F3577] text-xl font-black text-white">W</div>
@@ -136,7 +136,7 @@ export default function SetPasswordPage() {
             {session?.user.email && <p className="break-all rounded-xl bg-slate-50 px-3 py-2 text-xs text-slate-600">Account: <strong>{session.user.email}</strong>{role && <span className="ml-2 capitalize">({role.replace("_", " ")})</span>}</p>}
             <div>
               <label htmlFor="new-password" className="mb-1.5 block text-sm font-semibold text-slate-800">New password</label>
-              <input id="new-password" type={showPassword ? "text" : "password"} autoComplete="new-password" minLength={8} required value={password} onChange={(event) => setPassword(event.target.value)} className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-blue-600 focus:ring-4 focus:ring-blue-100" placeholder="At least 8 characters" />
+              <input id="new-password" type={showPassword ? "text" : "password"} autoComplete="new-password" minLength={4} required value={password} onChange={(event) => setPassword(event.target.value)} className="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm outline-none transition focus:border-blue-600 focus:ring-4 focus:ring-blue-100" placeholder="At least 4 characters" />
             </div>
             <div>
               <label htmlFor="confirm-password" className="mb-1.5 block text-sm font-semibold text-slate-800">Confirm new password</label>
