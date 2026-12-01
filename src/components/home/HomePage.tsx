@@ -583,7 +583,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
 
             <div className="waza-card p-6 bg-white space-y-4">
-              <div className="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center font-bold">
                 8
               </div>
               <h3 className="text-lg font-bold text-slate-900">Grade 8 Curriculum</h3>
@@ -858,8 +858,8 @@ export const HomePage: React.FC<HomePageProps> = ({
 
               {/* Pillar 6: JEAF 500 Festival Connection */}
               <div className="waza-card p-6 bg-white rounded-3xl border border-blue-100/90 shadow-sm space-y-3">
-                <div className="w-10 h-10 rounded-2xl bg-indigo-50 text-indigo-700 flex items-center justify-center">
-                  <Award className="w-5 h-5 text-indigo-600" />
+                <div className="w-10 h-10 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center">
+                  <Award className="w-5 h-5 text-[#1764D8]" />
                 </div>
                 <h3 className="text-base font-bold text-[#0B192C]">
                   6. Junior Elite Academic Festival (JEAF – 500)
