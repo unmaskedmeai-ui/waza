@@ -570,7 +570,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           {selectedRole === 'teacher' && (
             <div className="space-y-3">
               <div className="text-center text-xs">
-                <button type="button" onClick={() => { setShowPasswordRecovery((value) => !value); setRecoveryMessage(null); setRecoveryEmail(selectedRole === 'admin' ? email.trim() : (teacherPhone.includes('@') ? teacherPhone.trim() : '')); }} className="font-semibold text-[#175CD3] hover:underline">
+                <button type="button" onClick={() => { setShowPasswordRecovery((value) => !value); setRecoveryMessage(null); setRecoveryEmail(teacherPhone.includes('@') ? teacherPhone.trim() : ''); }} className="font-semibold text-[#175CD3] hover:underline">
                   {showPasswordRecovery ? 'Back to teacher sign in' : 'Forgot password?'}
                 </button>
               </div>
