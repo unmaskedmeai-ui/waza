@@ -1593,3 +1593,133 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
   .super-admin-theme nav[aria-label="Main"] { box-shadow: 12px 0 32px rgba(16,42,86,.12) !important; }
   .super-admin-theme .super-admin-main { padding-left: 14px; padding-right: 14px; }
 }
+
+
+/* Super Admin primary-colour refresh. Replace the pale workspace with the core Waza palette. */
+.super-admin-theme {
+  background: #e7effb !important;
+  color: #102a56 !important;
+}
+.super-admin-theme > header {
+  background: linear-gradient(100deg,#102a56 0%,#164b83 58%,#1764d8 100%) !important;
+  color: #ffffff !important;
+  border-bottom: 1px solid rgba(255,255,255,.18) !important;
+  box-shadow: 0 6px 22px rgba(16,42,86,.22) !important;
+}
+.super-admin-theme > header button,
+.super-admin-theme > header button svg,
+.super-admin-theme > header .text-white,
+.super-admin-theme > header .text-slate-300,
+.super-admin-theme > header [class*="text-[#f2d28a]"] {
+  color: #ffffff !important;
+}
+.super-admin-theme > header button:hover { background: rgba(255,255,255,.13) !important; }
+.super-admin-theme > header [class*="border-[#f2d28a]"] { border-color: rgba(229,173,67,.8) !important; }
+.super-admin-theme > header [class*="bg-[#102746]"] { background: #e5ad43 !important; color: #102a56 !important; }
+.super-admin-theme nav[aria-label="Main"] {
+  background: linear-gradient(180deg,#102a56 0%,#123c70 58%,#1764b5 100%) !important;
+  color: #ffffff !important;
+  border-right: 1px solid rgba(255,255,255,.12) !important;
+  box-shadow: 8px 0 28px rgba(16,42,86,.2) !important;
+}
+.super-admin-theme nav[aria-label="Main"] > div > div:first-child {
+  background: rgba(7,25,53,.3) !important;
+  border-bottom: 1px solid rgba(255,255,255,.16) !important;
+}
+.super-admin-theme nav[aria-label="Main"] .text-white { color: #ffffff !important; }
+.super-admin-theme nav[aria-label="Main"] [class*="text-[#f2d28a]"],
+.super-admin-theme nav[aria-label="Main"] [class*="text-[#d9b76b]"] { color: #f5cf79 !important; }
+.super-admin-theme nav[aria-label="Main"] a {
+  color: #eaf2ff !important;
+  border: 1px solid transparent !important;
+}
+.super-admin-theme nav[aria-label="Main"] a span,
+.super-admin-theme nav[aria-label="Main"] a svg { color: inherit !important; }
+.super-admin-theme nav[aria-label="Main"] a:hover {
+  background: rgba(255,255,255,.12) !important;
+  color: #ffffff !important;
+  border-color: rgba(255,255,255,.12) !important;
+}
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"] {
+  background: #e5ad43 !important;
+  color: #102a56 !important;
+  border: 1px solid #f3cc75 !important;
+  box-shadow: 0 5px 14px rgba(4,20,43,.18) !important;
+}
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"] *,
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"] span,
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"] svg { color: #102a56 !important; }
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"] > div > div:first-child {
+  background: rgba(255,255,255,.42) !important;
+}
+.super-admin-theme .super-admin-main {
+  background: linear-gradient(145deg,#e7effb 0%,#dce9fa 48%,#eaf2ff 100%) !important;
+  color: #102a56 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] { color: #243e60 !important; }
+.super-admin-theme [data-super-admin-dashboard] .super-admin-overview-hero {
+  background: linear-gradient(110deg,#102a56 0%,#164b83 55%,#1764d8 100%) !important;
+  border: 1px solid rgba(255,255,255,.16) !important;
+  box-shadow: 0 14px 32px rgba(16,42,86,.2) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .waza-card,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel {
+  background: #dce9fa !important;
+  border: 1px solid #bfd3ef !important;
+  border-radius: 20px !important;
+  box-shadow: 0 8px 22px rgba(16,42,86,.09) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:nth-child(4n+1) {
+  background: linear-gradient(145deg,#ffffff 0%,#dce9fa 100%) !important;
+  border-top: 4px solid #1764d8 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:nth-child(4n+2) {
+  background: linear-gradient(145deg,#e1f5f2 0%,#c6ebe5 100%) !important;
+  border-top: 4px solid #159b91 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:nth-child(4n+3) {
+  background: linear-gradient(145deg,#fff5dc 0%,#f8e5b6 100%) !important;
+  border-top: 4px solid #e5ad43 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:nth-child(4n) {
+  background: linear-gradient(145deg,#e9e7ff 0%,#d9d5fb 100%) !important;
+  border-top: 4px solid #6656c7 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel {
+  background: linear-gradient(145deg,#edf4ff 0%,#dce9fa 100%) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:hover,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel:hover {
+  border-color: #8fb4e5 !important;
+  box-shadow: 0 12px 28px rgba(16,42,86,.13) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .text-\[\#0B192C\],
+.super-admin-theme [data-super-admin-dashboard] .text-slate-900 { color: #102a56 !important; }
+.super-admin-theme [data-super-admin-dashboard] .text-slate-500,
+.super-admin-theme [data-super-admin-dashboard] .text-slate-600 { color: #526b8b !important; }
+.super-admin-theme [data-super-admin-dashboard] .bg-slate-50 {
+  background: #cdddf2 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .bg-indigo-50,
+.super-admin-theme [data-super-admin-dashboard] .bg-purple-50 {
+  background: #cbdcff !important;
+}
+.super-admin-theme [data-super-admin-dashboard] input,
+.super-admin-theme [data-super-admin-dashboard] select,
+.super-admin-theme [data-super-admin-dashboard] textarea {
+  background-color: #f5f8fe !important;
+  border-color: #b7cce8 !important;
+  color: #102a56 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] input:focus,
+.super-admin-theme [data-super-admin-dashboard] select:focus,
+.super-admin-theme [data-super-admin-dashboard] textarea:focus {
+  border-color: #1764d8 !important;
+  box-shadow: 0 0 0 3px rgba(23,100,216,.17) !important;
+  outline: none;
+}
+@media (max-width: 767px) {
+  .super-admin-theme nav[aria-label="Main"] { box-shadow: 12px 0 32px rgba(16,42,86,.25) !important; }
+  .super-admin-theme .super-admin-main { padding-left: 14px; padding-right: 14px; }
+}
