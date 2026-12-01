@@ -101,7 +101,7 @@ export const Header: React.FC<HeaderProps> = ({
             type="button"
             onClick={onToggleSidebar}
             aria-label={isMobileNavOpen ? 'Close Navigation Menu' : 'Open Navigation Menu'}
-            className="flex h-9 w-9 items-center justify-center rounded-xl text-white hover:bg-white/10 cursor-pointer"
+            className={`flex h-9 w-9 items-center justify-center rounded-xl cursor-pointer transition-colors ${currentRole === 'super_admin' ? 'text-[#175CD3] hover:bg-[#EBF4FE]' : 'text-white hover:bg-white/10'}`}
           >
             {isMobileNavOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -110,15 +110,15 @@ export const Header: React.FC<HeaderProps> = ({
           <div className="flex min-w-0 items-center gap-1.5 sm:gap-4">
             <div aria-label="WazaSchool logo" className="relative flex h-9 w-9 shrink-0 items-center justify-center sm:h-[68px] sm:w-[68px]">
               <svg viewBox="0 0 72 72" role="img" aria-hidden="true" className="absolute inset-0 h-full w-full drop-shadow-md">
-                <path d="M36 3 65 13 61 48 36 68 11 48 7 13Z" fill="#102746" stroke="#d9b76b" strokeWidth="2.2"/>
-                <path d="M19 22 29 49 36 35 43 49 53 22" fill="none" stroke="#f2d28a" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M19 13 36 5 53 13 36 21Z" fill="#f8fafc" stroke="#d9b76b" strokeWidth="1.4"/>
-                <path d="M36 21v5" stroke="#f2d28a" strokeWidth="2"/>
+                <path d="M36 3 65 13 61 48 36 68 11 48 7 13Z" fill={currentRole === 'super_admin' ? '#0F3577' : '#102746'} stroke={currentRole === 'super_admin' ? '#175CD3' : '#d9b76b'} strokeWidth="2.2"/>
+                <path d="M19 22 29 49 36 35 43 49 53 22" fill="none" stroke={currentRole === 'super_admin' ? '#FFFFFF' : '#f2d28a'} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"/>
+                <path d="M19 13 36 5 53 13 36 21Z" fill="#FFFFFF" stroke={currentRole === 'super_admin' ? '#175CD3' : '#d9b76b'} strokeWidth="1.4"/>
+                <path d="M36 21v5" stroke={currentRole === 'super_admin' ? '#FFFFFF' : '#f2d28a'} strokeWidth="2"/>
               </svg>
             </div>
             <div className="min-w-0">
-              <div className="truncate font-serif text-[13px] font-bold tracking-[0.04em] text-white sm:text-3xl sm:tracking-[0.08em]">WAZA SCHOOL</div>
-              <div className="hidden text-xs tracking-wide text-[#f2d28a] sm:block sm:text-sm">Think. Understand. Excel.</div>
+              <div className={`truncate font-serif text-[13px] font-bold tracking-[0.04em] sm:text-3xl sm:tracking-[0.08em] ${currentRole === 'super_admin' ? 'text-[#0B192C]' : 'text-white'}`}>WAZA SCHOOL</div>
+              <div className={`hidden text-xs tracking-wide sm:block sm:text-sm ${currentRole === 'super_admin' ? 'text-[#102A56]' : 'text-[#f2d28a]'}`}>Think. Understand. Excel.</div>
             </div>
           </div>
         </div>
@@ -140,7 +140,7 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               type="button"
               onClick={() => setShowNotifications(!showNotifications)}
-              className="relative flex h-9 w-9 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10 cursor-pointer"
+              className={`relative flex h-9 w-9 items-center justify-center rounded-full transition-colors cursor-pointer ${currentRole === 'super_admin' ? 'text-[#175CD3] hover:bg-[#EBF4FE]' : 'text-white hover:bg-white/10'}`}
               title="Notifications"
             >
               <Bell className="w-4 h-4" aria-hidden="true" />
@@ -163,21 +163,21 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               type="button"
               onClick={() => setShowProfileMenu(!showProfileMenu)}
-              className="flex items-center gap-1.5 rounded-xl p-1 text-white transition-colors hover:bg-white/10 cursor-pointer"
+              className={`flex items-center gap-1.5 rounded-xl p-1 transition-colors cursor-pointer ${currentRole === 'super_admin' ? 'text-[#102A56] hover:bg-[#EBF4FE]' : 'text-white hover:bg-white/10'}`}
               title="Profile menu"
             >
-              <div className="flex h-8 w-8 items-center justify-center overflow-hidden rounded-full border-2 border-[#f2d28a] bg-slate-200 text-sm font-bold text-[#102746] shadow-sm sm:h-10 sm:w-10">
+              <div className={`flex h-8 w-8 items-center justify-center overflow-hidden rounded-full border-2 text-sm font-bold shadow-sm sm:h-10 sm:w-10 ${currentRole === 'super_admin' ? 'border-[#BFD4F4] bg-[#EBF4FE] text-[#102A56]' : 'border-[#f2d28a] bg-slate-200 text-[#102746]'}`}>
                 {currentUser?.profileImageUrl ? <img src={currentUser.profileImageUrl} alt="Profile" className="h-full w-full object-cover" /> : (currentUser?.name || currentInfo.title).charAt(0)}
               </div>
               <div className="hidden sm:flex flex-col text-left">
-                <span className="text-xs font-bold leading-tight text-white">
+                <span className={`text-xs font-bold leading-tight ${currentRole === 'super_admin' ? 'text-[#0B192C]' : 'text-white'}`}>
                   {currentUser?.name || currentInfo.title}
                 </span>
-                <span className="text-[10px] font-medium leading-tight text-slate-300">
+                <span className={`text-[10px] font-medium leading-tight ${currentRole === 'super_admin' ? 'text-[#526B8B]' : 'text-slate-300'}`}>
                   {currentInfo.badge}
                 </span>
               </div>
-              <ChevronDown className="w-3.5 h-3.5 text-slate-300" />
+              <ChevronDown className={`w-3.5 h-3.5 ${currentRole === 'super_admin' ? 'text-[#175CD3]' : 'text-slate-300'}`} />
             </button>
 
             {showProfileMenu && (
