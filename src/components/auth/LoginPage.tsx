@@ -100,7 +100,7 @@ const TeacherPasswordSetup: React.FC<TeacherPasswordSetupProps> = ({
   };
 
   return (
-    <div className="min-h-screen w-full waza-hero-grid flex flex-col items-center justify-center p-4 font-sans antialiased text-[#0B192C]">
+    <div className="waza-auth-page min-h-screen w-full waza-hero-grid flex flex-col items-center justify-center p-4 font-sans antialiased text-[#0B192C]">
       <div className="waza-card w-full max-w-md space-y-5 rounded-3xl border border-blue-100 bg-white p-6 shadow-2xl sm:p-8">
         <div className="text-center">
           <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#0F3577] text-xl font-black text-white">W</div>
