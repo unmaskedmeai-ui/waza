@@ -14,6 +14,7 @@ import {
   Phone,
   AlertCircle,
   UserPlus,
+  BookOpen,
 } from 'lucide-react';
 import { Role } from '../../types/waza';
 import { UserAccount } from '../../services/authService';
