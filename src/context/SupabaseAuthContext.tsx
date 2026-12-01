@@ -58,7 +58,9 @@ export const SupabaseAuthProvider: React.FC<{ children: React.ReactNode }> = ({ 
     let roleVal: Role = 'learner';
     // Prefer the database profile. If its read is temporarily unavailable, use only
     // Supabase-managed app_metadata as a trusted fallback, never user-editable metadata.
-    const trustedRole = profileData?.role || sbUser.app_metadata?.role;
+    const appMetadataRole = sbUser.app_metadata?.role;
+    const isTrustedStaffRole = appMetadataRole === 'teacher' || appMetadataRole === 'admin' || appMetadataRole === 'super_admin';
+    const trustedRole = isTrustedStaffRole ? appMetadataRole : (profileData?.role || appMetadataRole);
     if (trustedRole && ['learner', 'teacher', 'admin', 'super_admin'].includes(trustedRole)) {
       roleVal = trustedRole as Role;
     }
@@ -130,8 +132,23 @@ export const SupabaseAuthProvider: React.FC<{ children: React.ReactNode }> = ({ 
       }
 
       if (!profile) {
-        // A missing profile is provisioned as a learner only. Privileged roles
-        // must always be assigned through the trusted server-side admin workflow.
+        // RLS can hide a profile row from a newly authenticated account. A
+        // Supabase-managed app_metadata staff role is trusted and must never be
+        // replaced with the learner default during sign-in.
+        const trustedAppRole = sbUser.app_metadata?.role;
+        if (trustedAppRole === 'teacher' || trustedAppRole === 'admin' || trustedAppRole === 'super_admin') {
+          const trustedAccount = mapSupabaseProfileToAccount(sbUser, {
+            id: sbUser.id,
+            role: trustedAppRole,
+            full_name: sbUser.user_metadata?.full_name || sbUser.email?.split('@')[0] || 'User',
+            email: sbUser.email || '',
+            is_active: true,
+          });
+          setCurrentUserAccount(trustedAccount);
+          return trustedAccount;
+        }
+
+        // A missing profile without a trusted staff role is provisioned as a learner.
         const defaultProfile = {
           id: sbUser.id,
           role: 'learner',
