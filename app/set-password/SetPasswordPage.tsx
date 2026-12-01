@@ -36,11 +36,11 @@ export default function SetPasswordPage() {
         setSession(data.session);
         const { data: profile, error: profileError } = await supabase
           .from("profiles")
-          .select("role,is_active")
+          .select("role,is_active,invitation_status")
           .eq("id", data.session.user.id)
           .maybeSingle();
         if (!active) return;
-        if (profileError || !profile || !["teacher", "admin", "super_admin"].includes(profile.role) || profile.is_active === false) {
+        if (profileError || !profile || !["teacher", "admin", "super_admin"].includes(profile.role) || (profile.is_active === false && profile.invitation_status !== "invited")) {
           setError("This secure link is not associated with an active WazaSchool staff account. Request a new password link.");
         } else {
           setRole(profile.role as StaffRole);
@@ -98,7 +98,7 @@ export default function SetPasswordPage() {
 
     const { error: profileError } = await supabase
       .from("profiles")
-      .update({ must_change_password: false, invitation_status: "active", updated_at: new Date().toISOString() })
+      .update({ is_active: true, must_change_password: false, invitation_status: "active", updated_at: new Date().toISOString() })
       .eq("id", session.user.id);
     if (profileError) {
       console.error("Password saved, but staff profile status did not update:", profileError.message);
