@@ -1511,13 +1511,7 @@ function AppContent() {
           {role === 'admin' && (
             <>
               {activeTab === 'ask_waza_ai' ? (
-                <>
-                  <section className="sa-page-header mb-7 flex flex-col justify-center gap-2 rounded-[22px] px-6 py-6 text-white shadow-lg">
-                    <span className="text-[11px] font-extrabold uppercase tracking-[.18em] text-blue-100">Super Admin · Intelligence</span>
-                    <h1 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">Waza AI Engine</h1>
-                    <p className="max-w-2xl text-sm leading-relaxed text-blue-100">Manage platform-wide AI teaching tools, content generation and assessment workflows.</p>
-                  </section>
-                  <TeacherAdminWazaAI
+                <TeacherAdminWazaAI
                   role={role}
                   units={units}
                   lessons={lessons}
