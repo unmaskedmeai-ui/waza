@@ -1128,7 +1128,7 @@ function AppContent() {
   // 3. AUTHORIZED ROLE WORKSPACES
   return (
     <React.Suspense fallback={<div className="min-h-screen w-full flex items-center justify-center bg-[#F4F8FC] text-slate-600">Loading WazaSchool…</div>}>
-    <div className="h-screen h-[100dvh] w-full overflow-hidden text-slate-800 flex flex-col antialiased super-admin-theme bg-[#F0F4FC]">
+    <div className="h-screen h-[100dvh] w-full overflow-hidden text-slate-800 flex flex-col antialiased super-admin-theme bg-[#F4F8FC]">
       {/* Mandatory First-Time Password Change Modal */}
       {showForcePasswordChangeModal && currentUserAccount && (
         <ForcePasswordChangeModal
