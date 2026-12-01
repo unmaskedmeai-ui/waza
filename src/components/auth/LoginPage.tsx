@@ -288,7 +288,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
     setRecoveryMessage(null);
     const targetEmail = recoveryEmail.trim().toLowerCase();
     if (!targetEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(targetEmail)) {
-      setRecoveryMessage('Enter the email address used for your teacher account.');
+      setRecoveryMessage('Enter the email address used for your WazaSchool staff account.');
       return;
     }
     setIsRecoverySubmitting(true);
@@ -570,15 +570,15 @@ export const LoginPage: React.FC<LoginPageProps> = ({
           {selectedRole === 'teacher' && (
             <div className="space-y-3">
               <div className="text-center text-xs">
-                <button type="button" onClick={() => { setShowPasswordRecovery((value) => !value); setRecoveryMessage(null); setRecoveryEmail(teacherPhone.includes('@') ? teacherPhone.trim() : ''); }} className="font-semibold text-[#175CD3] hover:underline">
+                <button type="button" onClick={() => { setShowPasswordRecovery((value) => !value); setRecoveryMessage(null); setRecoveryEmail(selectedRole === 'admin' ? email.trim() : (teacherPhone.includes('@') ? teacherPhone.trim() : '')); }} className="font-semibold text-[#175CD3] hover:underline">
                   {showPasswordRecovery ? 'Back to teacher sign in' : 'Forgot password?'}
                 </button>
               </div>
               {showPasswordRecovery && (
                 <form onSubmit={handleSendPasswordRecovery} className="space-y-3 rounded-2xl border border-blue-100 bg-blue-50/60 p-4">
                   <div>
-                    <h3 className="text-sm font-bold text-slate-900">Recover teacher account</h3>
-                    <p className="mt-1 text-xs leading-relaxed text-slate-600">Enter the email used to register. We’ll email you a secure link to choose and confirm a new password.</p>
+                    <h3 className="text-sm font-bold text-slate-900">Recover staff account</h3>
+                    <p className="mt-1 text-xs leading-relaxed text-slate-600">Enter your registered staff email. We’ll email you a secure link to choose and confirm a new password.</p>
                   </div>
                   <div>
                     <label htmlFor="teacher-recovery-email" className="mb-1 block text-xs font-bold text-slate-700">Registered email *</label>
