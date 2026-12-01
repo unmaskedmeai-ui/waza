@@ -74,10 +74,11 @@ const TeacherPasswordSetup: React.FC<TeacherPasswordSetupProps> = ({
         .maybeSingle();
       if (cancelled) return;
       const staffRole = data?.role === 'teacher' || data?.role === 'admin' || data?.role === 'super_admin';
+      const allowedRole = staffRole || (isPasswordRecovery && data?.role === 'learner');
       const validInvitation = isPasswordRecovery
-        ? data?.invitation_status === 'active'
+        ? data?.role === 'learner' || data?.invitation_status === 'active'
         : data?.invitation_status === 'invited' || data?.invitation_status === 'active';
-      setProfileState(!error && staffRole && data.is_active === true && validInvitation ? 'ready' : 'invalid');
+      setProfileState(!error && allowedRole && data.is_active === true && validInvitation ? 'ready' : 'invalid');
     };
     void verifyTeacherProfile();
     return () => { cancelled = true; };
