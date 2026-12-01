@@ -87,8 +87,8 @@ const TeacherPasswordSetup: React.FC<TeacherPasswordSetupProps> = ({
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setErrorMessage(null);
-    if (password.length < 8) {
-      setErrorMessage('Choose a password with at least 8 characters.');
+    if (password.length < 4) {
+      setErrorMessage('Choose a password with at least 4 characters.');
       return;
     }
     if (password !== confirmPassword) {
@@ -106,7 +106,7 @@ const TeacherPasswordSetup: React.FC<TeacherPasswordSetupProps> = ({
   };
 
   return (
-    <div className="waza-auth-page min-h-screen w-full waza-hero-grid flex flex-col items-center justify-center p-4 font-sans antialiased text-[#0B192C]">
+    <main className="waza-auth-page min-h-screen min-h-[100dvh] w-full overflow-y-auto overscroll-y-contain waza-hero-grid flex flex-col items-center justify-start sm:justify-center p-4 py-8 font-sans antialiased text-[#0B192C]">
       <div className="waza-card w-full max-w-md space-y-5 rounded-3xl border border-blue-100 bg-white p-6 shadow-2xl sm:p-8">
         <div className="text-center">
           <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#0F3577] text-xl font-black text-white">W</div>
@@ -143,7 +143,7 @@ const TeacherPasswordSetup: React.FC<TeacherPasswordSetupProps> = ({
           </form>
         )}
       </div>
-    </div>
+    </main>
   );
 };
 
@@ -189,6 +189,11 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   const [showTeacherRegisterModal, setShowTeacherRegisterModal] = useState(false);
   const [showPasswordRecovery, setShowPasswordRecovery] = useState(false);
   const [recoveryEmail, setRecoveryEmail] = useState('');
+  const [recoveryGuardianPhone, setRecoveryGuardianPhone] = useState('');
+  const [recoveryFirstName, setRecoveryFirstName] = useState('');
+  const [recoveryGrade, setRecoveryGrade] = useState('');
+  const [recoveryNewPassword, setRecoveryNewPassword] = useState('');
+  const [recoveryConfirmPassword, setRecoveryConfirmPassword] = useState('');
   const [recoveryMessage, setRecoveryMessage] = useState<string | null>(null);
   const [isRecoverySubmitting, setIsRecoverySubmitting] = useState(false);
   const [isPasswordRecoveryMode, setIsPasswordRecoveryMode] = useState(() => typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('teacherReset') === '1');
@@ -285,6 +290,53 @@ export const LoginPage: React.FC<LoginPageProps> = ({
     } catch (err: any) {
       setIsSubmitting(false);
       setErrorMsg(err?.message || 'Authentication error occurred.');
+    }
+  };
+
+  const handleLearnerPasswordRecovery = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setRecoveryMessage(null);
+    if (!recoveryGuardianPhone.trim() || !recoveryFirstName.trim() || !recoveryGrade) {
+      setRecoveryMessage('Enter the parent or guardian phone, learner first name, and grade.');
+      return;
+    }
+    if (recoveryNewPassword.length < 4) {
+      setRecoveryMessage('Your new password must contain at least 4 characters.');
+      return;
+    }
+    if (recoveryNewPassword !== recoveryConfirmPassword) {
+      setRecoveryMessage('The new password and confirmation do not match.');
+      return;
+    }
+    setIsRecoverySubmitting(true);
+    try {
+      const response = await fetch('/api/learner-reset-password', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'same-origin',
+        cache: 'no-store',
+        body: JSON.stringify({
+          guardianPhone: recoveryGuardianPhone.trim(),
+          firstName: recoveryFirstName.trim(),
+          grade: Number(recoveryGrade),
+          newPassword: recoveryNewPassword,
+        }),
+      });
+      const result = await response.json().catch(() => null);
+      if (!response.ok || !result?.success) {
+        setRecoveryMessage(result?.error || 'Password recovery failed. Check your details and try again.');
+      } else {
+        setRecoveryMessage('Your password has been changed. Return to learner sign in and use your new password.');
+        setGuardianPhone(recoveryGuardianPhone.trim());
+        setFirstName(recoveryFirstName.trim());
+        setPassword('');
+        setRecoveryNewPassword('');
+        setRecoveryConfirmPassword('');
+      }
+    } catch {
+      setRecoveryMessage('The password recovery service is unavailable. Please try again later.');
+    } finally {
+      setIsRecoverySubmitting(false);
     }
   };
 
@@ -583,7 +635,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                     ? email.trim()
                     : selectedRole === 'teacher'
                       ? (teacherPhone.includes('@') ? teacherPhone.trim() : '')
-                      : (guardianPhone.includes('@') ? guardianPhone.trim() : '');
+                      : '';
                   setRecoveryEmail(suggestedEmail);
                 }}
                 className="font-semibold text-[#175CD3] hover:underline"
@@ -591,14 +643,46 @@ export const LoginPage: React.FC<LoginPageProps> = ({
                 {showPasswordRecovery ? 'Back to sign in' : 'Forgot password?'}
               </button>
             </div>
-            {showPasswordRecovery && (
+            {showPasswordRecovery && selectedRole === 'learner' && (
+              <form onSubmit={handleLearnerPasswordRecovery} className="space-y-3 rounded-2xl border border-blue-100 bg-blue-50/60 p-4">
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900">Reset learner password</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600">Confirm the learner account using the registered parent or guardian phone number, learner first name, and grade. Then choose a new password.</p>
+                </div>
+                <div>
+                  <label htmlFor="learner-recovery-phone" className="mb-1 block text-xs font-bold text-slate-700">Parent or guardian phone number *</label>
+                  <input id="learner-recovery-phone" type="tel" required autoComplete="tel" value={recoveryGuardianPhone} onChange={(event) => setRecoveryGuardianPhone(event.target.value)} placeholder="e.g. 0712345678" className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" />
+                </div>
+                <div>
+                  <label htmlFor="learner-recovery-first-name" className="mb-1 block text-xs font-bold text-slate-700">Learner first name *</label>
+                  <input id="learner-recovery-first-name" type="text" required autoComplete="given-name" value={recoveryFirstName} onChange={(event) => setRecoveryFirstName(event.target.value)} placeholder="Enter learner first name" className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" />
+                </div>
+                <div>
+                  <label htmlFor="learner-recovery-grade" className="mb-1 block text-xs font-bold text-slate-700">Grade *</label>
+                  <select id="learner-recovery-grade" required value={recoveryGrade} onChange={(event) => setRecoveryGrade(event.target.value)} className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100">
+                    <option value="">Select grade</option>
+                    <option value="7">Grade 7</option>
+                    <option value="8">Grade 8</option>
+                    <option value="9">Grade 9</option>
+                  </select>
+                </div>
+                <div>
+                  <label htmlFor="learner-recovery-new-password" className="mb-1 block text-xs font-bold text-slate-700">New password *</label>
+                  <input id="learner-recovery-new-password" type="password" required minLength={4} autoComplete="new-password" value={recoveryNewPassword} onChange={(event) => setRecoveryNewPassword(event.target.value)} placeholder="At least 4 characters" className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" />
+                </div>
+                <div>
+                  <label htmlFor="learner-recovery-confirm-password" className="mb-1 block text-xs font-bold text-slate-700">Confirm new password *</label>
+                  <input id="learner-recovery-confirm-password" type="password" required minLength={4} autoComplete="new-password" value={recoveryConfirmPassword} onChange={(event) => setRecoveryConfirmPassword(event.target.value)} placeholder="Enter the same password again" className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" />
+                </div>
+                {recoveryMessage && <p role="status" className="rounded-xl border border-blue-100 bg-white p-3 text-xs leading-relaxed text-slate-700">{recoveryMessage}</p>}
+                <button type="submit" disabled={isRecoverySubmitting} className="w-full rounded-xl bg-[#175CD3] px-4 py-3 text-xs font-bold text-white hover:bg-blue-700 disabled:opacity-60">{isRecoverySubmitting ? 'Verifying and saving…' : 'Verify details and reset password'}</button>
+              </form>
+            )}
+            {showPasswordRecovery && selectedRole !== 'learner' && (
               <form onSubmit={handleSendPasswordRecovery} className="space-y-3 rounded-2xl border border-blue-100 bg-blue-50/60 p-4">
                 <div>
-                  <h3 className="text-sm font-bold text-slate-900">Recover your WazaSchool account</h3>
-                  <p className="mt-1 text-xs leading-relaxed text-slate-600">
-                    Enter the email registered to your {selectedRole === 'learner' ? 'learner or parent account' : 'staff account'}.
-                    We will send a secure link to set and confirm a new password.
-                  </p>
+                  <h3 className="text-sm font-bold text-slate-900">Recover your staff account</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600">Enter the email registered to your staff account. We will send a secure link to set and confirm a new password.</p>
                 </div>
                 <div>
                   <label htmlFor="account-recovery-email" className="mb-1 block text-xs font-bold text-slate-700">Registered email *</label>
