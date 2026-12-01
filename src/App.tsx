@@ -1511,7 +1511,13 @@ function AppContent() {
           {role === 'admin' && (
             <>
               {activeTab === 'ask_waza_ai' ? (
-                <TeacherAdminWazaAI
+                <>
+                  <section className="sa-page-header mb-7 flex flex-col justify-center gap-2 rounded-[22px] px-6 py-6 text-white shadow-lg">
+                    <span className="text-[11px] font-extrabold uppercase tracking-[.18em] text-blue-100">Super Admin · Intelligence</span>
+                    <h1 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">Waza AI Engine</h1>
+                    <p className="max-w-2xl text-sm leading-relaxed text-blue-100">Manage platform-wide AI teaching tools, content generation and assessment workflows.</p>
+                  </section>
+                  <TeacherAdminWazaAI
                   role={role}
                   units={units}
                   lessons={lessons}
@@ -1594,7 +1600,8 @@ function AppContent() {
                   }}
                   onAddQuestions={(newQs) => setQuestions((prev) => [...newQs, ...prev])}
                   onAddAssessment={() => setActiveTab('overview')}
-                />
+                  />
+                </>
               ) : (
                 <>
                   <SuperAdminViews
@@ -1611,7 +1618,7 @@ function AppContent() {
                     }}
                     onUpdateLearnerProfile={handleUpdateLearnerProfile}
                   />
-                  {activeTab === 'content' && <div className="mt-6"><CurriculumWorkspace isAdmin /></div>}
+                  {activeTab === 'content' && <div className="mt-7"><CurriculumWorkspace isAdmin /></div>}
                 </>
               )}
             </>
@@ -1620,7 +1627,14 @@ function AppContent() {
 
           {/* Help & Support */}
           {activeTab === 'help' && (
-            <div className="mx-auto max-w-4xl space-y-5">
+            <div className={`mx-auto w-full space-y-6 ${role === 'super_admin' ? 'max-w-[1680px]' : 'max-w-4xl'}`}>
+              {role === 'super_admin' && (
+                <section className="sa-page-header flex flex-col justify-center gap-2 rounded-[22px] px-6 py-6 text-white shadow-lg">
+                  <span className="text-[11px] font-extrabold uppercase tracking-[.18em] text-blue-100">Super Admin · Support</span>
+                  <h1 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">Help &amp; Support Centre</h1>
+                  <p className="max-w-2xl text-sm leading-relaxed text-blue-100">Platform guidance, account support and operational assistance.</p>
+                </section>
+              )}
               <div className="waza-card space-y-2 p-6">
                 <h2 className="text-2xl font-bold text-slate-900">Help & Support</h2>
                 <p className="text-sm leading-relaxed text-slate-600">
