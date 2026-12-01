@@ -73,7 +73,11 @@ const TeacherPasswordSetup: React.FC<TeacherPasswordSetupProps> = ({
         .eq('id', user.id)
         .maybeSingle();
       if (cancelled) return;
-      setProfileState(!error && (data?.role === 'teacher' || data?.role === 'admin') && data.is_active === true && data.invitation_status === 'active' ? 'ready' : 'invalid');
+      const staffRole = data?.role === 'teacher' || data?.role === 'admin' || data?.role === 'super_admin';
+      const validInvitation = isPasswordRecovery
+        ? data?.invitation_status === 'active'
+        : data?.invitation_status === 'invited' || data?.invitation_status === 'active';
+      setProfileState(!error && staffRole && data.is_active === true && validInvitation ? 'ready' : 'invalid');
     };
     void verifyTeacherProfile();
     return () => { cancelled = true; };
@@ -105,18 +109,18 @@ const TeacherPasswordSetup: React.FC<TeacherPasswordSetupProps> = ({
       <div className="waza-card w-full max-w-md space-y-5 rounded-3xl border border-blue-100 bg-white p-6 shadow-2xl sm:p-8">
         <div className="text-center">
           <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#0F3577] text-xl font-black text-white">W</div>
-          <h1 className="mt-4 text-xl font-extrabold">{isPasswordRecovery ? 'Reset your password' : `Create your ${currentUserRole === 'admin' ? 'Admin' : 'teacher'} password`}</h1>
+          <h1 className="mt-4 text-xl font-extrabold">{isPasswordRecovery ? 'Reset your password' : `Create your ${currentUserRole === 'super_admin' ? 'Super Admin' : currentUserRole === 'admin' ? 'Admin' : 'Teacher'} password`}</h1>
           <p className="mt-1 text-xs leading-relaxed text-slate-500">{isPasswordRecovery ? 'Choose a new password and confirm it below.' : 'Email verification is complete. Set a password to finish account setup, then return to sign in.'}</p>
         </div>
 
         {profileState === 'checking' ? (
           <div className="rounded-2xl border border-blue-100 bg-blue-50 p-4 text-center text-sm text-blue-900">
-            Checking your verified teacher account…
+            Checking your verified staff account…
           </div>
         ) : profileState === 'invalid' || !session ? (
           <div className="space-y-4">
             <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-amber-950">
-              This verification session is missing, expired, or not linked to an active staff account. Open the latest WazaSchool verification email on this device, or return to sign in.
+              This verification session is missing, expired, or not linked to an eligible staff account. Open the latest WazaSchool email on this device, or return to sign in.
             </div>
             <button type="button" onClick={() => void onReturn()} className="w-full rounded-xl bg-[#175CD3] px-4 py-3 text-sm font-bold text-white hover:bg-blue-700">Return to sign in</button>
           </div>
@@ -567,29 +571,43 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             </button>
           </form>
 
-          {selectedRole === 'teacher' && (
-            <div className="space-y-3">
-              <div className="text-center text-xs">
-                <button type="button" onClick={() => { setShowPasswordRecovery((value) => !value); setRecoveryMessage(null); setRecoveryEmail(teacherPhone.includes('@') ? teacherPhone.trim() : ''); }} className="font-semibold text-[#175CD3] hover:underline">
-                  {showPasswordRecovery ? 'Back to teacher sign in' : 'Forgot password?'}
-                </button>
-              </div>
-              {showPasswordRecovery && (
-                <form onSubmit={handleSendPasswordRecovery} className="space-y-3 rounded-2xl border border-blue-100 bg-blue-50/60 p-4">
-                  <div>
-                    <h3 className="text-sm font-bold text-slate-900">Recover staff account</h3>
-                    <p className="mt-1 text-xs leading-relaxed text-slate-600">Enter your registered staff email. We’ll email you a secure link to choose and confirm a new password.</p>
-                  </div>
-                  <div>
-                    <label htmlFor="teacher-recovery-email" className="mb-1 block text-xs font-bold text-slate-700">Registered email *</label>
-                    <input id="teacher-recovery-email" type="email" required autoComplete="email" value={recoveryEmail} onChange={(event) => setRecoveryEmail(event.target.value)} placeholder="you@example.com" className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" />
-                  </div>
-                  {recoveryMessage && <p role="status" className="rounded-xl border border-blue-100 bg-white p-3 text-xs leading-relaxed text-slate-700">{recoveryMessage}</p>}
-                  <button type="submit" disabled={isRecoverySubmitting} className="w-full rounded-xl bg-[#175CD3] px-4 py-3 text-xs font-bold text-white hover:bg-blue-700 disabled:opacity-60">{isRecoverySubmitting ? 'Sending secure link…' : 'Email password reset link'}</button>
-                </form>
-              )}
+          <div className="space-y-3">
+            <div className="text-center text-xs">
+              <button
+                type="button"
+                onClick={() => {
+                  setShowPasswordRecovery((value) => !value);
+                  setRecoveryMessage(null);
+                  const suggestedEmail = selectedRole === 'admin'
+                    ? email.trim()
+                    : selectedRole === 'teacher'
+                      ? (teacherPhone.includes('@') ? teacherPhone.trim() : '')
+                      : (guardianPhone.includes('@') ? guardianPhone.trim() : '');
+                  setRecoveryEmail(suggestedEmail);
+                }}
+                className="font-semibold text-[#175CD3] hover:underline"
+              >
+                {showPasswordRecovery ? 'Back to sign in' : 'Forgot password?'}
+              </button>
             </div>
-          )}
+            {showPasswordRecovery && (
+              <form onSubmit={handleSendPasswordRecovery} className="space-y-3 rounded-2xl border border-blue-100 bg-blue-50/60 p-4">
+                <div>
+                  <h3 className="text-sm font-bold text-slate-900">Recover your WazaSchool account</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                    Enter the email registered to your {selectedRole === 'learner' ? 'learner or parent account' : 'staff account'}.
+                    We will send a secure link to set and confirm a new password.
+                  </p>
+                </div>
+                <div>
+                  <label htmlFor="account-recovery-email" className="mb-1 block text-xs font-bold text-slate-700">Registered email *</label>
+                  <input id="account-recovery-email" type="email" required autoComplete="email" value={recoveryEmail} onChange={(event) => setRecoveryEmail(event.target.value)} placeholder="you@example.com" className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100" />
+                </div>
+                {recoveryMessage && <p role="status" className="rounded-xl border border-blue-100 bg-white p-3 text-xs leading-relaxed text-slate-700">{recoveryMessage}</p>}
+                <button type="submit" disabled={isRecoverySubmitting} className="w-full rounded-xl bg-[#175CD3] px-4 py-3 text-xs font-bold text-white hover:bg-blue-700 disabled:opacity-60">{isRecoverySubmitting ? 'Sending secure link…' : 'Email password reset link'}</button>
+              </form>
+            )}
+          </div>
 
           {/* Self-registration links */}
           <div className="pt-3 border-t border-slate-100 text-center space-y-2">
