@@ -33,6 +33,25 @@ body.public-marketing-scroll {
   overscroll-behavior-y: auto;
 }
 
+/* Login, invitation and password-recovery screens must scroll beyond the viewport. */
+html.auth-page-scroll,
+body.auth-page-scroll {
+  height: auto !important;
+  min-height: 100%;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior-y: auto;
+}
+.waza-auth-page {
+  min-height: 100dvh;
+  height: auto;
+  overflow: visible;
+}
+.waza-auth-page .waza-auth-layout,
+.waza-auth-page .waza-auth-form-wrap {
+  min-height: 0;
+}
+
 /* Dark Mode Global Overrides */
 .dark {
   color-scheme: dark;
