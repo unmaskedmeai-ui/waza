@@ -1926,3 +1926,319 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
   border-color: #BFD4F4 !important;
   color: #102A56 !important;
 }
+
+
+/* ==========================================================
+   SUPER ADMIN WORKSPACE OVERHAUL
+   Consistent page hierarchy, responsive grids, data surfaces,
+   and WazaSchool homepage visual identity.
+   ========================================================== */
+.super-admin-theme .super-admin-main {
+  padding-top: 100px !important;
+  padding-left: clamp(16px,2.2vw,36px) !important;
+  padding-right: clamp(16px,2.2vw,36px) !important;
+  padding-bottom: 40px !important;
+  background:
+    radial-gradient(ellipse at 88% 0%,rgba(23,92,211,.055),transparent 34%),
+    #F5F8FC !important;
+}
+.super-admin-theme [data-super-admin-dashboard] {
+  width: 100%;
+  max-width: 1680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px !important;
+  color: #0B192C !important;
+}
+.super-admin-theme [data-super-admin-dashboard] > div:not(.fixed) {
+  min-width: 0;
+}
+.super-admin-theme [data-super-admin-dashboard] .space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 26px;
+}
+.super-admin-theme [data-super-admin-dashboard] .space-y-5 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 22px;
+}
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header {
+  position: relative;
+  isolation: isolate;
+  min-height: 112px;
+  overflow: hidden;
+  padding: 24px 28px !important;
+  border: 1px solid rgba(255,255,255,.16) !important;
+  border-radius: 22px !important;
+  background: linear-gradient(112deg,#102A56 0%,#123D73 52%,#175CD3 100%) !important;
+  box-shadow: 0 14px 34px rgba(16,42,86,.15) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 340px;
+  height: 340px;
+  right: -110px;
+  top: -210px;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 50%;
+  box-shadow: 0 0 0 34px rgba(255,255,255,.035),0 0 0 72px rgba(255,255,255,.025);
+}
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header h2 {
+  color: #ffffff !important;
+  font-size: clamp(20px,2vw,27px) !important;
+  font-weight: 800 !important;
+  letter-spacing: -.035em !important;
+  line-height: 1.2 !important;
+  white-space: normal !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header span {
+  color: #DCEBFF;
+}
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header button {
+  min-height: 42px;
+  padding: 10px 16px !important;
+  border: 1px solid rgba(255,255,255,.25) !important;
+  border-radius: 12px !important;
+  background: rgba(255,255,255,.12) !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header button:hover {
+  background: rgba(255,255,255,.2) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header button svg { color: #ffffff !important; }
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header [class*="bg-white/20"] {
+  background: rgba(255,255,255,.13) !important;
+  border-color: rgba(255,255,255,.2) !important;
+  color: #ffffff !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header [class*="text-cyan-"],
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header [class*="text-indigo-"],
+.super-admin-theme [data-super-admin-dashboard] .sa-page-header [class*="text-purple-"] {
+  color: #D9E9FF !important;
+}
+
+/* KPI and summary blocks become a consistent executive metric system. */
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi-grid {
+  grid-template-columns: repeat(4,minmax(0,1fr)) !important;
+  gap: 16px !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi,
+.super-admin-theme [data-super-admin-dashboard] .waza-card {
+  border: 1px solid #DFE8F3 !important;
+  border-radius: 18px !important;
+  background: #ffffff !important;
+  box-shadow: 0 5px 18px rgba(16,42,86,.045) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi {
+  position: relative;
+  min-height: 142px;
+  padding: 20px !important;
+  overflow: hidden;
+  border-top: 3px solid #175CD3 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:nth-child(4n+2) { border-top-color: #0088FF !important; }
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:nth-child(4n+3) { border-top-color: #159B91 !important; }
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:nth-child(4n) { border-top-color: #E5AD43 !important; }
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi > div:nth-child(2) {
+  font-size: clamp(25px,2.3vw,34px) !important;
+  line-height: 1.1 !important;
+  letter-spacing: -.04em;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel {
+  padding: clamp(18px,2vw,28px) !important;
+  border: 1px solid #DFE8F3 !important;
+  border-radius: 20px !important;
+  background: #ffffff !important;
+  box-shadow: 0 5px 20px rgba(16,42,86,.04) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel h3,
+.super-admin-theme [data-super-admin-dashboard] .waza-card h2,
+.super-admin-theme [data-super-admin-dashboard] .waza-card h3 {
+  color: #102A56 !important;
+  letter-spacing: -.02em;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel:hover,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:hover {
+  transform: translateY(-2px);
+  border-color: #C6D9F2 !important;
+  box-shadow: 0 12px 28px rgba(16,42,86,.08) !important;
+  transition: transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-system-health {
+  border-left: 4px solid #175CD3 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-system-health > div:nth-child(2) > div {
+  border: 1px solid #DFE8F3 !important;
+  border-radius: 14px !important;
+  background: #F5F8FC !important;
+  padding: 18px !important;
+}
+
+/* Data management pages: consistent table, toolbar, row and form layout. */
+.super-admin-theme [data-super-admin-dashboard] table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12px;
+}
+.super-admin-theme [data-super-admin-dashboard] table thead th {
+  padding: 13px 15px !important;
+  background: #EDF3FB !important;
+  color: #27476F !important;
+  font-size: 10px !important;
+  font-weight: 800 !important;
+  letter-spacing: .055em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #DCE6F2 !important;
+  white-space: nowrap;
+}
+.super-admin-theme [data-super-admin-dashboard] table tbody td {
+  padding: 13px 15px !important;
+  border-bottom: 1px solid #EAF0F7 !important;
+  color: #314761;
+  vertical-align: middle;
+}
+.super-admin-theme [data-super-admin-dashboard] table tbody tr:hover td {
+  background: #F5F9FF !important;
+}
+.super-admin-theme [data-super-admin-dashboard] input,
+.super-admin-theme [data-super-admin-dashboard] select,
+.super-admin-theme [data-super-admin-dashboard] textarea {
+  min-height: 42px;
+  border: 1px solid #D4E0EF !important;
+  border-radius: 11px !important;
+  background: #ffffff !important;
+  color: #102A56 !important;
+  padding: 10px 12px !important;
+  font-size: 13px !important;
+}
+.super-admin-theme [data-super-admin-dashboard] textarea { min-height: 104px; }
+.super-admin-theme [data-super-admin-dashboard] input:focus,
+.super-admin-theme [data-super-admin-dashboard] select:focus,
+.super-admin-theme [data-super-admin-dashboard] textarea:focus {
+  border-color: #175CD3 !important;
+  box-shadow: 0 0 0 3px rgba(23,92,211,.11) !important;
+  outline: none;
+}
+.super-admin-theme [data-super-admin-dashboard] button,
+.super-admin-theme [data-super-admin-dashboard] a[class*="rounded"] {
+  border-radius: 11px;
+}
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-[#175CD3]"],
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-blue-"],
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-indigo-"] {
+  background: #175CD3 !important;
+  color: #ffffff !important;
+}
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-[#175CD3]"]:hover,
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-blue-"]:hover,
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-indigo-"]:hover {
+  background: #124DB8 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .overflow-x-auto {
+  border-radius: 16px;
+  scrollbar-color: #AFC6E4 #EFF4FA;
+}
+.super-admin-theme [data-super-admin-dashboard] .divide-y > :not([hidden]) ~ :not([hidden]) {
+  border-color: #E8EEF6 !important;
+}
+
+/* Subscription and revenue plan cards use a shared pricing layout. */
+.super-admin-theme [data-super-admin-dashboard] .grid > .waza-card:has(input[type="number"]) {
+  min-height: 280px;
+  padding: 22px !important;
+  border-top: 3px solid #175CD3 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .bg-blue-50\/60,
+.super-admin-theme [data-super-admin-dashboard] .bg-slate-50 {
+  background: #F2F6FC !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .text-slate-900,
+.super-admin-theme [data-super-admin-dashboard] .text-\[\#0B192C\] { color: #102A56 !important; }
+.super-admin-theme [data-super-admin-dashboard] .text-slate-500,
+.super-admin-theme [data-super-admin-dashboard] .text-slate-600 { color: #5B708B !important; }
+.super-admin-theme [data-super-admin-dashboard] .text-indigo-700,
+.super-admin-theme [data-super-admin-dashboard] .text-indigo-600,
+.super-admin-theme [data-super-admin-dashboard] .text-purple-700,
+.super-admin-theme [data-super-admin-dashboard] .text-purple-600 { color: #175CD3 !important; }
+
+/* Super Admin tools outside the dashboard component, including AI Studio,
+   curriculum workspace and Help & Support. */
+.super-admin-theme .super-admin-main > div:not([data-super-admin-dashboard]) {
+  width: 100%;
+  max-width: 1680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.super-admin-theme .super-admin-main .waza-card {
+  border: 1px solid #DFE8F3 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 6px 22px rgba(16,42,86,.045) !important;
+}
+.super-admin-theme .super-admin-main h1,
+.super-admin-theme .super-admin-main h2,
+.super-admin-theme .super-admin-main h3 {
+  color: #102A56;
+  letter-spacing: -.025em;
+}
+.super-admin-theme .super-admin-main input,
+.super-admin-theme .super-admin-main select,
+.super-admin-theme .super-admin-main textarea {
+  border-color: #D4E0EF;
+  border-radius: 11px;
+}
+.super-admin-theme .super-admin-main button {
+  transition: background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+
+/* Mobile and tablet layout. Keep controls usable without squeezing tables. */
+@media (max-width: 1100px) {
+  .super-admin-theme [data-super-admin-dashboard] .super-admin-kpi-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] .super-admin-revenue-grid {
+    grid-template-columns: minmax(0,1fr) !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] .super-admin-revenue-grid > div {
+    grid-column: auto !important;
+  }
+}
+@media (max-width: 640px) {
+  .super-admin-theme .super-admin-main {
+    padding-top: 88px !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+    padding-bottom: 28px !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] {
+    gap: 20px !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] .sa-page-header {
+    min-height: 96px;
+    padding: 18px !important;
+    border-radius: 17px !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] .sa-page-header h2 {
+    font-size: 19px !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] .super-admin-kpi-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr)) !important;
+    gap: 10px !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] .super-admin-kpi {
+    min-height: 118px;
+    padding: 14px !important;
+    border-radius: 15px !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] .super-admin-kpi > div:nth-child(2) {
+    font-size: 23px !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] .super-admin-panel {
+    padding: 16px !important;
+    border-radius: 16px !important;
+  }
+  .super-admin-theme [data-super-admin-dashboard] table {
+    min-width: 680px;
+  }
+}
