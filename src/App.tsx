@@ -156,6 +156,23 @@ function AppContent() {
     return (window.location.pathname.replace(/\/+$/, '') === '/staff/login' || window.location.pathname.replace(/\/+$/, '') === '/login') || params.get('teacherSetup') === '1' || params.get('teacherReset') === '1' || params.get('registerTeacher') === '1' || params.get('login') === '1' ? 'login' : 'home';
   });
 
+  // Authentication and recovery screens need document scrolling because global app styles lock the body.
+  useEffect(() => {
+    const html = document.documentElement;
+    const body = document.body;
+    if (viewMode === 'login') {
+      html.classList.add('auth-page-scroll');
+      body.classList.add('auth-page-scroll');
+    } else {
+      html.classList.remove('auth-page-scroll');
+      body.classList.remove('auth-page-scroll');
+    }
+    return () => {
+      html.classList.remove('auth-page-scroll');
+      body.classList.remove('auth-page-scroll');
+    };
+  }, [viewMode]);
+
   // Global Session State. Learners must always use the grade saved on their own profile.
   const [currentGrade, setCurrentGrade] = useState<Grade>(7);
   const [currentSubject, setCurrentSubject] = useState<SubjectId>('mathematics');
