@@ -695,3 +695,8 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
 .waza-public-site footer{border-color:#e1e9f3;background:#fff}
 @media(max-width:1023px){.waza-public-site .waza-public-header>nav:not([aria-label]){display:none}.waza-public-site .waza-public-header{padding-left:18px;padding-right:18px}}
 @media(max-width:700px){.waza-public-site .waza-public-header{min-height:0;padding:12px 14px}.waza-public-site .waza-public-header>div:first-child>div:first-child{width:38px;height:38px}.waza-public-site .waza-public-header>div:last-child{width:100%;display:grid;grid-template-columns:1fr 1fr 1fr}.waza-public-site .waza-public-header>div:last-child button,.waza-public-site .waza-public-header>div:last-child a{justify-content:center;padding:9px 7px;font-size:10px;white-space:nowrap}.waza-public-site main.mx-auto.grid{gap:34px;padding-top:42px}.waza-public-site main h1{font-size:clamp(2.45rem,11vw,3.6rem);line-height:1.04}.waza-public-site main aside>div.relative.-mt-5{margin-left:10px;margin-right:10px}.waza-public-site footer>div:last-child{flex-wrap:wrap;justify-content:center}}
+
+.waza-auth-page>.waza-card{width:min(100%,500px);padding:clamp(26px,4vw,42px);border:1px solid rgba(255,255,255,.96);border-radius:27px;background:rgba(255,255,255,.97);box-shadow:0 26px 70px rgba(16,42,86,.13)}
+.waza-auth-page>.waza-card input{min-height:46px;border-color:#d8e2ee;border-radius:12px;background:#fbfdff}
+.waza-auth-page>.waza-card input:focus{border-color:#397bd3;box-shadow:0 0 0 4px rgba(23,100,216,.11)}
+.waza-auth-page>.waza-card button[type=submit],.waza-auth-page>.waza-card>div>button{min-height:46px;border-radius:13px;background:#1764d8}
