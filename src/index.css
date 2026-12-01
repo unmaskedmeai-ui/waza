@@ -1723,3 +1723,183 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
   .super-admin-theme nav[aria-label="Main"] { box-shadow: 12px 0 32px rgba(16,42,86,.25) !important; }
   .super-admin-theme .super-admin-main { padding-left: 14px; padding-right: 14px; }
 }
+
+
+/* Super Admin theme aligned to the public WazaSchool homepage.
+   Homepage palette: ink navy, Waza blue, pale blue surfaces and clean white cards. */
+.super-admin-theme {
+  --waza-home-ink: #0B192C;
+  --waza-home-navy: #102A56;
+  --waza-home-blue: #175CD3;
+  --waza-home-blue-hover: #1553C0;
+  --waza-home-sky: #EBF4FE;
+  background: #F7F9FC !important;
+  color: #0B192C !important;
+}
+.super-admin-theme > header {
+  background: rgba(255,255,255,.97) !important;
+  background-image: none !important;
+  color: #0B192C !important;
+  border: 0 !important;
+  border-bottom: 1px solid #D9E4F1 !important;
+  border-radius: 0 0 16px 16px !important;
+  box-shadow: 0 8px 30px rgba(16,42,86,.06) !important;
+}
+.super-admin-theme > header * { color: #102746; }
+.super-admin-theme > header button:hover { background: #EBF4FE !important; }
+.super-admin-theme > header [class*="bg-[#102746]"],
+.super-admin-theme > header [class*="bg-[#102A56]"] {
+  background: #0F3577 !important;
+  color: #ffffff !important;
+}
+.super-admin-theme > header [class*="bg-[#102746]"] *,
+.super-admin-theme > header [class*="bg-[#102A56]"] * { color: #ffffff !important; }
+.super-admin-theme > header [class*="text-[#f2d28a]"],
+.super-admin-theme > header [class*="text-[#d9b76b]"] { color: #175CD3 !important; }
+.super-admin-theme > header [class*="border-[#f2d28a]"],
+.super-admin-theme > header [class*="border-[#d9b76b]"] { border-color: #D5E8FD !important; }
+
+.super-admin-theme nav[aria-label="Main"],
+.super-admin-theme aside:not(.curriculum-navigator) {
+  background: linear-gradient(180deg,#102A56 0%,#123B70 58%,#164B83 100%) !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  border-right: 1px solid rgba(255,255,255,.12) !important;
+  box-shadow: 8px 0 28px rgba(16,42,86,.16) !important;
+}
+.super-admin-theme nav[aria-label="Main"] > div > div:first-child,
+.super-admin-theme aside:not(.curriculum-navigator) > div > div:first-child {
+  background: rgba(7,25,53,.22) !important;
+  border-bottom: 1px solid rgba(255,255,255,.12) !important;
+}
+.super-admin-theme nav[aria-label="Main"] .text-white,
+.super-admin-theme aside:not(.curriculum-navigator) .text-white { color: #ffffff !important; }
+.super-admin-theme nav[aria-label="Main"] .text-slate-900,
+.super-admin-theme nav[aria-label="Main"] .text-slate-800,
+.super-admin-theme nav[aria-label="Main"] .text-slate-700,
+.super-admin-theme nav[aria-label="Main"] .text-slate-600,
+.super-admin-theme nav[aria-label="Main"] .text-slate-500,
+.super-admin-theme aside:not(.curriculum-navigator) .text-slate-900,
+.super-admin-theme aside:not(.curriculum-navigator) .text-slate-800,
+.super-admin-theme aside:not(.curriculum-navigator) .text-slate-700,
+.super-admin-theme aside:not(.curriculum-navigator) .text-slate-600,
+.super-admin-theme aside:not(.curriculum-navigator) .text-slate-500 { color: #D7E5F7 !important; }
+.super-admin-theme nav[aria-label="Main"] a,
+.super-admin-theme aside:not(.curriculum-navigator) a {
+  color: #EAF2FF !important;
+  border-color: transparent !important;
+}
+.super-admin-theme nav[aria-label="Main"] a:hover,
+.super-admin-theme aside:not(.curriculum-navigator) a:hover {
+  background: rgba(255,255,255,.1) !important;
+  color: #ffffff !important;
+}
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"],
+.super-admin-theme aside:not(.curriculum-navigator) a[aria-current="page"] {
+  background: #175CD3 !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255,255,255,.16) !important;
+  box-shadow: 0 5px 16px rgba(5,24,54,.2) !important;
+}
+.super-admin-theme nav[aria-label="Main"] a[aria-current="page"] *,
+.super-admin-theme aside:not(.curriculum-navigator) a[aria-current="page"] * { color: #ffffff !important; }
+.super-admin-theme nav[aria-label="Main"] [class*="text-[#f2d28a]"],
+.super-admin-theme nav[aria-label="Main"] [class*="text-[#d9b76b]"] { color: #9EC5FF !important; }
+
+.super-admin-theme .super-admin-main {
+  background: #F7F9FC !important;
+  color: #0B192C !important;
+}
+.super-admin-theme [data-super-admin-dashboard] { color: #0B192C !important; }
+.super-admin-theme .super-admin-overview-hero {
+  background: linear-gradient(120deg,#102A56 0%,#164B83 58%,#1769D2 100%) !important;
+  border: 1px solid rgba(23,92,211,.18) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 14px 32px rgba(16,42,86,.16) !important;
+}
+.super-admin-theme .super-admin-overview-hero h1,
+.super-admin-theme .super-admin-overview-hero h2,
+.super-admin-theme .super-admin-overview-hero p { color: #ffffff !important; }
+
+.super-admin-theme [data-super-admin-dashboard] .waza-card,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel,
+.super-admin-theme .waza-card {
+  background: #ffffff !important;
+  color: #0B192C !important;
+  border: 1px solid #E1E9F3 !important;
+  border-radius: 20px !important;
+  box-shadow: 0 10px 30px rgba(16,42,86,.045) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi {
+  border-top: 3px solid #175CD3 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:nth-child(3n+2) {
+  border-top-color: #0088FF !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:nth-child(3n) {
+  border-top-color: #102A56 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] .super-admin-kpi:hover,
+.super-admin-theme [data-super-admin-dashboard] .super-admin-panel:hover,
+.super-admin-theme .waza-card-interactive:hover {
+  border-color: #BFD4F4 !important;
+  box-shadow: 0 18px 38px rgba(16,42,86,.09) !important;
+}
+.super-admin-theme [data-super-admin-dashboard] h1,
+.super-admin-theme [data-super-admin-dashboard] h2,
+.super-admin-theme [data-super-admin-dashboard] h3,
+.super-admin-theme [data-super-admin-dashboard] .text-slate-900,
+.super-admin-theme [data-super-admin-dashboard] .text-slate-800,
+.super-admin-theme [data-super-admin-dashboard] .text-\[\#0B192C\] { color: #0B192C !important; }
+.super-admin-theme [data-super-admin-dashboard] .text-indigo-700,
+.super-admin-theme [data-super-admin-dashboard] .text-indigo-600,
+.super-admin-theme [data-super-admin-dashboard] .text-blue-700,
+.super-admin-theme [data-super-admin-dashboard] .text-blue-600,
+.super-admin-theme [data-super-admin-dashboard] .text-purple-700,
+.super-admin-theme [data-super-admin-dashboard] .text-purple-600 { color: #175CD3 !important; }
+.super-admin-theme [data-super-admin-dashboard] .bg-indigo-50,
+.super-admin-theme [data-super-admin-dashboard] .bg-blue-50,
+.super-admin-theme [data-super-admin-dashboard] .bg-purple-50,
+.super-admin-theme [data-super-admin-dashboard] .bg-sky-50 { background: #EBF4FE !important; }
+.super-admin-theme [data-super-admin-dashboard] .border-blue-100,
+.super-admin-theme [data-super-admin-dashboard] .border-blue-200 { border-color: #D5E8FD !important; }
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-blue-"],
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-indigo-"],
+.super-admin-theme [data-super-admin-dashboard] a[class*="bg-blue-"] {
+  background-color: #175CD3 !important;
+  color: #ffffff !important;
+}
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-blue-"]:hover,
+.super-admin-theme [data-super-admin-dashboard] button[class*="bg-indigo-"]:hover,
+.super-admin-theme [data-super-admin-dashboard] a[class*="bg-blue-"]:hover {
+  background-color: #1553C0 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] input,
+.super-admin-theme [data-super-admin-dashboard] select,
+.super-admin-theme [data-super-admin-dashboard] textarea {
+  background: #ffffff !important;
+  color: #0B192C !important;
+  border-color: #D9E4F1 !important;
+}
+.super-admin-theme [data-super-admin-dashboard] input:focus,
+.super-admin-theme [data-super-admin-dashboard] select:focus,
+.super-admin-theme [data-super-admin-dashboard] textarea:focus {
+  border-color: #175CD3 !important;
+  box-shadow: 0 0 0 3px rgba(23,92,211,.12) !important;
+  outline: none;
+}
+.super-admin-theme table thead th {
+  background: #F0F5FC !important;
+  color: #102746 !important;
+}
+.super-admin-theme aside.curriculum-navigator {
+  background: transparent !important;
+  color: #0B192C !important;
+}
+@media (max-width: 1023px) {
+  .super-admin-theme nav[aria-label="Main"],
+  .super-admin-theme aside:not(.curriculum-navigator) {
+    box-shadow: 12px 0 32px rgba(16,42,86,.24) !important;
+  }
+}
