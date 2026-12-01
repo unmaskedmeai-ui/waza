@@ -1449,3 +1449,15 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
 @media(prefers-reduced-motion:reduce){
   .waza-public-site *, .waza-auth-page *{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* About page guiding compass: preserve its dark brand panel against generic card styles. */
+.waza-public-site .waza-guiding-compass{
+  background:linear-gradient(120deg,#102a56 0%,#164b83 58%,#1769d2 100%) !important;
+  color:#fff !important;
+  border:1px solid rgba(255,255,255,.16) !important;
+  box-shadow:0 18px 42px rgba(16,42,86,.16) !important;
+}
+.waza-public-site .waza-guiding-compass h2{color:#fff !important}
+.waza-public-site .waza-guiding-compass p{color:#e6efff !important}
+.waza-public-site .waza-guiding-compass>div:first-child{color:#f6d58a !important}
