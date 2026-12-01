@@ -1120,3 +1120,15 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
  .waza-public-site .waza-home-preview>div.relative.-mt-5 p{font-size:11px}
  .waza-public-site section.border-y.border-blue-100{padding:42px 18px}
 }
+
+/* Correct the twelve-column hero grid so both content blocks occupy equal halves. */
+.waza-public-site .waza-home-hero{grid-template-columns:repeat(12,minmax(0,1fr))}
+.waza-public-site .waza-home-copy,.waza-public-site .waza-home-preview{grid-column:span 6}
+@media(max-width:1100px){
+ .waza-public-site .waza-home-hero{grid-template-columns:repeat(12,minmax(0,1fr))}
+ .waza-public-site .waza-home-copy,.waza-public-site .waza-home-preview{grid-column:span 6}
+}
+@media(max-width:850px){
+ .waza-public-site .waza-home-hero{grid-template-columns:minmax(0,1fr)}
+ .waza-public-site .waza-home-copy,.waza-public-site .waza-home-preview{grid-column:1/-1}
+}
