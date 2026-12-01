@@ -156,6 +156,23 @@ function AppContent() {
     return (window.location.pathname.replace(/\/+$/, '') === '/staff/login' || window.location.pathname.replace(/\/+$/, '') === '/login') || params.get('teacherSetup') === '1' || params.get('teacherReset') === '1' || params.get('registerTeacher') === '1' || params.get('login') === '1' ? 'login' : 'home';
   });
 
+  // Authentication and recovery screens need document scrolling because global app styles lock the body.
+  useEffect(() => {
+    const html = document.documentElement;
+    const body = document.body;
+    if (viewMode === 'login') {
+      html.classList.add('auth-page-scroll');
+      body.classList.add('auth-page-scroll');
+    } else {
+      html.classList.remove('auth-page-scroll');
+      body.classList.remove('auth-page-scroll');
+    }
+    return () => {
+      html.classList.remove('auth-page-scroll');
+      body.classList.remove('auth-page-scroll');
+    };
+  }, [viewMode]);
+
   // Global Session State. Learners must always use the grade saved on their own profile.
   const [currentGrade, setCurrentGrade] = useState<Grade>(7);
   const [currentSubject, setCurrentSubject] = useState<SubjectId>('mathematics');
@@ -1111,7 +1128,7 @@ function AppContent() {
   // 3. AUTHORIZED ROLE WORKSPACES
   return (
     <React.Suspense fallback={<div className="min-h-screen w-full flex items-center justify-center bg-[#F4F8FC] text-slate-600">Loading WazaSchool…</div>}>
-    <div className="h-screen h-[100dvh] w-full overflow-hidden text-slate-800 flex flex-col antialiased super-admin-theme bg-[#F0F4FC]">
+    <div className="h-screen h-[100dvh] w-full overflow-hidden text-slate-800 flex flex-col antialiased super-admin-theme bg-[#F4F8FC]">
       {/* Mandatory First-Time Password Change Modal */}
       {showForcePasswordChangeModal && currentUserAccount && (
         <ForcePasswordChangeModal
@@ -1494,7 +1511,13 @@ function AppContent() {
           {role === 'admin' && (
             <>
               {activeTab === 'ask_waza_ai' ? (
-                <TeacherAdminWazaAI
+                <>
+                  <section className="sa-page-header mb-7 flex flex-col justify-center gap-2 rounded-[22px] px-6 py-6 text-white shadow-lg">
+                    <span className="text-[11px] font-extrabold uppercase tracking-[.18em] text-blue-100">Super Admin · Intelligence</span>
+                    <h1 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">Waza AI Engine</h1>
+                    <p className="max-w-2xl text-sm leading-relaxed text-blue-100">Manage platform-wide AI teaching tools, content generation and assessment workflows.</p>
+                  </section>
+                  <TeacherAdminWazaAI
                   role={role}
                   units={units}
                   lessons={lessons}
@@ -1564,20 +1587,27 @@ function AppContent() {
           {role === 'super_admin' && (
             <>
               {activeTab === 'ask_waza_ai' ? (
-                <TeacherAdminWazaAI
-                  role={role}
-                  units={units}
-                  lessons={lessons}
-                  questions={questions}
-                  learners={enrolledLearners}
-                  schoolId={activeSchool.id}
-                  schoolName={activeSchool.name}
-                  onAddLesson={(newLesson) => {
-                    setLessons((prev) => ({ ...prev, [newLesson.conceptId]: newLesson }));
-                  }}
-                  onAddQuestions={(newQs) => setQuestions((prev) => [...newQs, ...prev])}
-                  onAddAssessment={() => setActiveTab('overview')}
-                />
+                <>
+                  <section className="sa-page-header mb-7 flex flex-col justify-center gap-2 rounded-[22px] px-6 py-6 text-white shadow-lg">
+                    <span className="text-[11px] font-extrabold uppercase tracking-[.18em] text-blue-100">Super Admin · Intelligence</span>
+                    <h1 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">Waza AI Engine</h1>
+                    <p className="max-w-2xl text-sm leading-relaxed text-blue-100">Manage platform-wide AI teaching tools, content generation and assessment workflows.</p>
+                  </section>
+                  <TeacherAdminWazaAI
+                    role={role}
+                    units={units}
+                    lessons={lessons}
+                    questions={questions}
+                    learners={enrolledLearners}
+                    schoolId={activeSchool.id}
+                    schoolName={activeSchool.name}
+                    onAddLesson={(newLesson) => {
+                      setLessons((prev) => ({ ...prev, [newLesson.conceptId]: newLesson }));
+                    }}
+                    onAddQuestions={(newQs) => setQuestions((prev) => [...newQs, ...prev])}
+                    onAddAssessment={() => setActiveTab('overview')}
+                  />
+                </>
               ) : (
                 <>
                   <SuperAdminViews
@@ -1594,7 +1624,7 @@ function AppContent() {
                     }}
                     onUpdateLearnerProfile={handleUpdateLearnerProfile}
                   />
-                  {activeTab === 'content' && <div className="mt-6"><CurriculumWorkspace isAdmin /></div>}
+                  {activeTab === 'content' && <div className="mt-7"><CurriculumWorkspace isAdmin /></div>}
                 </>
               )}
             </>
@@ -1603,7 +1633,14 @@ function AppContent() {
 
           {/* Help & Support */}
           {activeTab === 'help' && (
-            <div className="mx-auto max-w-4xl space-y-5">
+            <div className={`mx-auto w-full space-y-6 ${role === 'super_admin' ? 'max-w-[1680px]' : 'max-w-4xl'}`}>
+              {role === 'super_admin' && (
+                <section className="sa-page-header flex flex-col justify-center gap-2 rounded-[22px] px-6 py-6 text-white shadow-lg">
+                  <span className="text-[11px] font-extrabold uppercase tracking-[.18em] text-blue-100">Super Admin · Support</span>
+                  <h1 className="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">Help &amp; Support Centre</h1>
+                  <p className="max-w-2xl text-sm leading-relaxed text-blue-100">Platform guidance, account support and operational assistance.</p>
+                </section>
+              )}
               <div className="waza-card space-y-2 p-6">
                 <h2 className="text-2xl font-bold text-slate-900">Help & Support</h2>
                 <p className="text-sm leading-relaxed text-slate-600">

@@ -224,9 +224,9 @@ export const HomePage: React.FC<HomePageProps> = ({
   }, [onOpenLogin]);
 
   return (
-    <div className="min-h-screen waza-hero-grid text-[#0B192C] font-sans antialiased selection:bg-blue-200 selection:text-blue-900 flex flex-col justify-between">
+    <div className="waza-public-site min-h-screen waza-hero-grid text-[#0B192C] font-sans antialiased selection:bg-blue-200 selection:text-blue-900 flex flex-col justify-between">
       {/* Top Header Navigation */}
-      <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-blue-100/80 px-4 sm:px-8 lg:px-12 py-3 flex flex-wrap items-center justify-between gap-y-3 shadow-sm">
+      <header className="waza-public-header sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-blue-100/80 px-4 sm:px-8 lg:px-12 py-3 flex flex-wrap items-center justify-between gap-y-3 shadow-sm">
         {/* Brand identity */}
         <div
           onClick={() => setCurrentPage('overview')}
@@ -312,17 +312,17 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* SUBPAGE 1: OVERVIEW / HERO (Matches exact user screenshot) */}
       {currentPage === 'overview' && (
         <>
-          <main className="mx-auto grid w-full max-w-7xl items-center gap-12 px-5 pb-16 pt-10 sm:px-8 sm:pt-14 lg:grid-cols-12 lg:gap-8 lg:px-12 lg:pt-16">
-            <div className="space-y-7 lg:col-span-7">
+          <main className="waza-home-hero mx-auto grid w-full max-w-7xl items-center gap-10 px-5 pb-16 pt-10 sm:px-8 sm:pt-14 lg:grid-cols-12 lg:gap-12 lg:px-12 lg:pt-16">
+            <div className="waza-home-copy space-y-6 lg:col-span-6">
               <span className="inline-flex items-center gap-2 rounded-full border border-blue-100 bg-blue-50 px-3 py-1 text-xs font-bold tracking-[0.16em] text-[#175CD3]">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#0088FF]" />
                 KENYA · CBE · GRADES 7–9
               </span>
-              <h1 className="max-w-3xl text-5xl font-extrabold leading-[0.98] tracking-tight text-[#0B192C] sm:text-7xl lg:text-[5.4rem]">
-                Learning that<br />moves with<br /><span className="italic text-[#175CD3]">you.</span>
+              <h1 className="waza-home-title max-w-3xl text-5xl font-extrabold leading-[1.04] tracking-tight text-[#0B192C] sm:text-6xl lg:text-[4rem]">
+                Structured CBE learning.<br /><span className="text-[#175CD3]">Personalised support.</span><br />Measurable progress.
               </h1>
               <p className="max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
-                WazaSchool supports Kenya’s CBE learners in Grades 7–9 with curriculum-led Mathematics, Integrated Science and Pre-Technical Studies lessons, guided practice, clear feedback, and progress learners can understand.
+                WazaSchool helps Junior Secondary learners in Kenya build confidence across Mathematics, Integrated Science and Pre-Technical Studies through curriculum-led lessons, guided practice, AI-assisted explanations and progress tracking.
               </p>
               <div className="flex flex-wrap gap-3 pt-1">
                 <button type="button" onClick={() => setShowSelfRegisterModal(true)}
@@ -341,8 +341,9 @@ export const HomePage: React.FC<HomePageProps> = ({
               </div>
             </div>
 
-            <aside className="relative lg:col-span-5">
-              <div className="relative overflow-hidden rounded-[2rem] bg-[#101D32] p-5 text-white shadow-2xl shadow-slate-900/20 sm:p-7">
+            <aside className="waza-home-preview relative lg:col-span-6">
+              <div className="waza-preview-panel relative overflow-hidden rounded-[2rem] bg-[#102A56] p-5 text-white shadow-2xl shadow-slate-900/20 sm:p-7">
+                <div className="mb-4 flex items-center justify-between border-b border-white/10 pb-3"><span className="text-xs font-bold uppercase tracking-[0.18em] text-blue-200">Inside WazaSchool</span><span className="rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[10px] font-semibold text-slate-200">Platform preview</span></div>
                 <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full border border-white/10" />
                 <div className="pointer-events-none absolute -right-8 -top-8 h-40 w-40 rounded-full border border-white/10" />
                 <div className="relative space-y-3">
@@ -360,7 +361,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                       <div><div className="font-bold">7 day streak</div><div className="text-xs text-slate-300">Keep learning</div></div>
                     </div>
                     <div className="rounded-2xl bg-white/[0.07] p-4">
-                      <div className="text-xs text-slate-300">Mastery progress</div>
+                      <div className="text-xs text-slate-300">Illustrative progress</div>
                       <div className="mt-1 text-3xl font-extrabold text-sky-300">78%</div>
                       <div className="mt-2 h-1.5 rounded-full bg-white/15"><div className="h-full w-[78%] rounded-full bg-sky-300" /></div>
                     </div>
@@ -582,7 +583,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
 
             <div className="waza-card p-6 bg-white space-y-4">
-              <div className="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center font-bold">
                 8
               </div>
               <h3 className="text-lg font-bold text-slate-900">Grade 8 Curriculum</h3>
@@ -602,7 +603,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
 
             <div className="waza-card p-6 bg-white space-y-4">
-              <div className="w-10 h-10 rounded-xl bg-purple-50 text-purple-700 flex items-center justify-center font-bold">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center font-bold">
                 9
               </div>
               <h3 className="text-lg font-bold text-slate-900">Grade 9 Curriculum</h3>
@@ -626,35 +627,35 @@ export const HomePage: React.FC<HomePageProps> = ({
 
       {/* SUBPAGE 4: JEAF 500 FESTIVAL */}
       {currentPage === 'jeaf' && (
-        <div className="flex-1 max-w-6xl mx-auto w-full px-6 sm:px-12 py-10 space-y-10">
-          <div className="text-center space-y-2 max-w-2xl mx-auto">
-            <span className="text-xs font-bold uppercase tracking-wider text-purple-700">
+        <div className="waza-jeaf-page flex-1 max-w-6xl mx-auto w-full px-6 sm:px-12 py-10 space-y-10">
+          <div className="waza-jeaf-heading text-center space-y-3 max-w-3xl mx-auto">
+            <span className="text-xs font-bold uppercase tracking-[0.16em] text-[#1769D2]">
               Annual Academic Festival
             </span>
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-[#0B192C]">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#102A56]">
               Junior Elite Academic Festival (JEAF – 500)
             </h1>
-            <p className="text-xs sm:text-sm text-slate-500">
+            <p className="text-sm sm:text-base leading-relaxed text-slate-600">
               Waza Innovation Network’s flagship annual festival — inspiring young learners through STEM, creativity, leadership, hands-on experiences and career mentorship.
             </p>
           </div>
 
           {/* Interactive Days Calculator */}
-          <div className="waza-card p-8 bg-gradient-to-r from-purple-900 to-indigo-900 text-white rounded-3xl space-y-6">
-            <div className="max-w-xl space-y-2">
-              <div className="text-xs font-bold text-amber-300 uppercase tracking-wider">
+          <div className="waza-jeaf-commitment waza-card p-8 bg-gradient-to-br from-[#102A56] via-[#164B83] to-[#1769D2] text-white rounded-3xl space-y-6 shadow-xl shadow-blue-950/15">
+            <div className="max-w-2xl space-y-3">
+              <div className="text-xs font-bold text-[#F6D58A] uppercase tracking-[0.14em]">
                 The Four-Month Commitment
               </div>
-              <h2 className="text-2xl font-bold">JEAF – 500 Sponsorship Readiness</h2>
-              <p className="text-xs text-purple-100">
+              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">JEAF – 500 Sponsorship Readiness</h2>
+              <p className="text-sm leading-relaxed text-blue-100">
                 To be considered for sponsored attendance, be an active WazaSchool learner, attend at least 6 Mathematics sessions each week, and maintain that commitment for a minimum of 4 months.
               </p>
             </div>
 
-            <div className="p-4 bg-white/10 rounded-2xl border border-white/20 space-y-3">
-              <div className="flex justify-between items-center text-xs">
-                <span>Illustrative Commitment Completed:</span>
-                <span className="font-mono font-bold text-lg text-amber-300">{calcWeeksCompleted} / 16 Weeks</span>
+            <div className="waza-jeaf-progress p-5 bg-white/10 rounded-2xl border border-white/20 space-y-4 backdrop-blur-sm">
+              <div className="flex flex-wrap justify-between items-center gap-2 text-sm">
+                <span className="text-blue-50">Illustrative Commitment Completed:</span>
+                <span className="font-mono font-bold text-lg text-[#F6D58A]">{calcWeeksCompleted} / 16 Weeks</span>
               </div>
               <input
                 type="range"
@@ -662,11 +663,12 @@ export const HomePage: React.FC<HomePageProps> = ({
                 max="16"
                 value={calcWeeksCompleted}
                 onChange={(e) => setCalcWeeksCompleted(Number(e.target.value))}
-                className="w-full accent-amber-400 cursor-pointer"
+                className="w-full accent-[#F6D58A] cursor-pointer"
+                aria-label="Illustrative weeks of commitment completed"
               />
-              <div className="text-xs text-purple-200">
+              <div className="text-sm leading-relaxed text-blue-100">
                 {calcWeeksCompleted >= 16 ? (
-                  <span className="text-emerald-300 font-bold">
+                  <span className="text-emerald-200 font-semibold">
                     🎉 You have completed the illustrative four-month timeline. Sponsorship eligibility still requires verification of active learner status and at least six Mathematics sessions every week.
                   </span>
                 ) : (
@@ -765,7 +767,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           </div>
 
           {/* Guiding Compass Card */}
-          <div className="waza-card p-8 bg-gradient-to-r from-blue-900 via-indigo-900 to-[#0F3577] text-white rounded-3xl shadow-xl space-y-4">
+          <div className="waza-card waza-guiding-compass p-8 bg-gradient-to-r from-[#102A56] via-[#164B83] to-[#1769D2] text-white rounded-3xl shadow-xl space-y-4">
             <div className="text-xs font-bold text-amber-300 uppercase tracking-widest">
               Our Guiding Compass
             </div>
@@ -804,8 +806,8 @@ export const HomePage: React.FC<HomePageProps> = ({
 
               {/* Pillar 2: AI Whiteboard & Voice */}
               <div className="waza-card p-6 bg-white rounded-3xl border border-blue-100/90 shadow-sm space-y-3">
-                <div className="w-10 h-10 rounded-2xl bg-purple-50 text-purple-700 flex items-center justify-center">
-                  <Sparkles className="w-5 h-5 text-purple-600" />
+                <div className="w-10 h-10 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center">
+                  <Sparkles className="w-5 h-5 text-[#1764D8]" />
                 </div>
                 <h3 className="text-base font-bold text-[#0B192C]">
                   2. Interactive Digital Whiteboard & Voice
@@ -856,8 +858,8 @@ export const HomePage: React.FC<HomePageProps> = ({
 
               {/* Pillar 6: JEAF 500 Festival Connection */}
               <div className="waza-card p-6 bg-white rounded-3xl border border-blue-100/90 shadow-sm space-y-3">
-                <div className="w-10 h-10 rounded-2xl bg-indigo-50 text-indigo-700 flex items-center justify-center">
-                  <Award className="w-5 h-5 text-indigo-600" />
+                <div className="w-10 h-10 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center">
+                  <Award className="w-5 h-5 text-[#1764D8]" />
                 </div>
                 <h3 className="text-base font-bold text-[#0B192C]">
                   6. Junior Elite Academic Festival (JEAF – 500)
@@ -907,6 +909,68 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       )}
 
+
+
+      {/* Comprehensive public-page content. Existing sections and interactions remain intact. */}
+      {currentPage === 'overview' && (
+        <div className="waza-content-stack">
+          <section className="waza-section-shell">
+            <div className="waza-section-heading"><span className="waza-eyebrow">A complete learning experience</span><h2>Everything learners need to build understanding, step by step.</h2><p>WazaSchool brings curriculum content, guided explanations, practice and progress information into one learning experience for Junior Secondary.</p></div>
+            <div className="waza-feature-grid">
+              <article className="waza-feature-card"><span className="waza-feature-icon"><BookOpen /></span><h3>Curriculum-led lessons</h3><p>Explore learning topics in Mathematics, Integrated Science and Pre-Technical Studies across Grades 7, 8 and 9.</p></article>
+              <article className="waza-feature-card"><span className="waza-feature-icon"><Sparkles /></span><h3>Guided explanations</h3><p>Use worked examples and the interactive whiteboard to follow the reasoning behind a solution.</p></article>
+              <article className="waza-feature-card"><span className="waza-feature-icon"><CheckCircle2 /></span><h3>Practice with feedback</h3><p>Attempt questions, review explanations and use feedback to identify the next concept to strengthen.</p></article>
+              <article className="waza-feature-card"><span className="waza-feature-icon"><TrendingUp /></span><h3>Progress with purpose</h3><p>Build learning consistency and work towards the platform’s configured mastery expectations.</p></article>
+            </div>
+          </section>
+          <section className="waza-subject-band"><div><span className="waza-eyebrow">Learning areas</span><h2>Three core subjects. One connected learning space.</h2><p>Start with the subject and grade you are studying, then work through lessons and practice activities.</p></div><div className="waza-subject-list">
+            <div><Calculator /><span><strong>Mathematics</strong><small>Numbers, algebra, geometry and problem-solving</small></span></div>
+            <div><FlaskConical /><span><strong>Integrated Science</strong><small>Scientific concepts, investigation and application</small></span></div>
+            <div><Wrench /><span><strong>Pre-Technical Studies</strong><small>Technical drawing, tools, safety and practical concepts</small></span></div>
+          </div></section>
+          <section className="waza-section-shell"><div className="waza-section-heading"><span className="waza-eyebrow">How learning works</span><h2>A clear path from a new topic to stronger understanding.</h2></div><div className="waza-journey-grid">{['Choose your grade and subject','Study a focused lesson','Follow a worked example','Practise and review feedback'].map((step,i)=><div className="waza-journey-step" key={step}><span>0{i+1}</span><h3>{step}</h3></div>)}</div></section>
+          <section className="waza-audience-band"><div><span className="waza-eyebrow">Designed around learning</span><h2>Support for learners, teachers and education communities.</h2><p>WazaSchool combines learner-facing study tools with teacher and school access pathways.</p></div><div className="waza-audience-actions"><button type="button" onClick={()=>setShowSelfRegisterModal(true)}>Create a learner account <ArrowRight /></button><a href="/?registerTeacher=1">Teacher registration <ArrowRight /></a><button type="button" onClick={onOpenLogin}>Sign in to your account <ArrowRight /></button></div></section>
+        </div>
+      )}
+      {currentPage === 'whiteboard' && (
+        <section className="waza-section-shell waza-page-extension"><div className="waza-section-heading"><span className="waza-eyebrow">From explanation to understanding</span><h2>See the reasoning, not only the final answer.</h2><p>The demonstration above lets you select a topic, reveal each working step, move backwards and forwards, and listen to the narration where browser speech support is available.</p></div>
+          <div className="waza-feature-grid waza-feature-grid-three">
+            <article className="waza-feature-card"><span className="waza-feature-icon"><Calculator /></span><h3>Follow each step</h3><p>Break a problem into manageable stages and review the explanation attached to each stage.</p></article>
+            <article className="waza-feature-card"><span className="waza-feature-icon"><Volume2 /></span><h3>Listen and review</h3><p>Use the voice control in the demonstration to hear a spoken explanation of the selected example.</p></article>
+            <article className="waza-feature-card"><span className="waza-feature-icon"><RotateCcw /></span><h3>Practise at your pace</h3><p>Reset the example, change topics and revisit earlier working whenever you need to.</p></article>
+          </div><div className="waza-note-panel"><strong>Try the demonstration.</strong><span>Choose algebra, angles or fractions above, then use the step controls to move through the solution.</span></div>
+        </section>
+      )}
+      {currentPage === 'curriculum' && (
+        <section className="waza-section-shell waza-page-extension"><div className="waza-section-heading"><span className="waza-eyebrow">Across the learning areas</span><h2>Connect curriculum topics with practical learning.</h2><p>The grade examples above introduce selected topics. Learners should use the signed-in learning workspace to access available lessons and activities.</p></div>
+          <div className="waza-feature-grid waza-feature-grid-three">
+            <article className="waza-feature-card"><span className="waza-feature-icon"><Calculator /></span><h3>Mathematics</h3><p>Develop number sense, algebraic reasoning, geometry skills and confidence with multi-step problems.</p></article>
+            <article className="waza-feature-card"><span className="waza-feature-icon"><FlaskConical /></span><h3>Integrated Science</h3><p>Study scientific ideas through concepts, examples and connections to everyday contexts.</p></article>
+            <article className="waza-feature-card"><span className="waza-feature-icon"><Wrench /></span><h3>Pre-Technical Studies</h3><p>Explore technical drawing, tools, workshop safety and introductory technical applications.</p></article>
+          </div><div className="waza-note-panel"><strong>Explore the learning workspace.</strong><span>Use the grade cards above to enter the learner area and view the curriculum content available to your account.</span></div>
+        </section>
+      )}
+      {currentPage === 'jeaf' && (
+        <section className="waza-section-shell waza-page-extension"><div className="waza-section-heading"><span className="waza-eyebrow">Participation pathway</span><h2>Understand the commitment behind JEAF – 500.</h2><p>The programme information describes an opportunity for 500 dedicated WazaSchool learners to be sponsored for the annual festival.</p></div>
+          <div className="waza-journey-grid"><div className="waza-journey-step"><span>01</span><h3>Stay active</h3><p>Maintain active learner status on WazaSchool.</p></div><div className="waza-journey-step"><span>02</span><h3>Attend six sessions weekly</h3><p>Complete at least six Mathematics sessions every week.</p></div><div className="waza-journey-step"><span>03</span><h3>Maintain the commitment</h3><p>Sustain the weekly participation for at least four months.</p></div></div>
+          <div className="waza-note-panel"><strong>Important programme detail.</strong><span>The calculator above illustrates a 16-week timeline. Completion alone does not confirm sponsorship. Active learner status and weekly session participation require verification.</span></div>
+        </section>
+      )}
+      {currentPage === 'pricing' && (
+        <section className="waza-section-shell waza-page-extension"><div className="waza-section-heading"><span className="waza-eyebrow">Choosing access</span><h2>Compare the available access options.</h2><p>Switch between monthly and weekly plans above. Review each plan’s price, description and listed entitlements before choosing.</p></div>
+          {filteredPlans.length > 0 ? <div className="waza-pricing-summary">{filteredPlans.map(plan=><div key={plan.id}><span>{plan.name}</span><strong>{plan.currency} {plan.price.toLocaleString()}</strong><small>{plan.billingInterval} access</small></div>)}</div> : <div className="waza-note-panel"><strong>No plans are currently listed for this billing period.</strong><span>Switch the billing option above or contact WazaSchool for current plan information.</span></div>}
+          <div className="waza-note-panel"><strong>Need an account?</strong><span>Use Create account to begin learner registration, or sign in if you already have an account.</span></div>
+        </section>
+      )}
+      {currentPage === 'about' && (
+        <section className="waza-section-shell waza-page-extension"><div className="waza-section-heading"><span className="waza-eyebrow">Our approach</span><h2>Learning should make understanding visible.</h2><p>WazaSchool’s approach connects clear explanations, deliberate practice and constructive feedback so learners can work towards genuine concept mastery.</p></div>
+          <div className="waza-feature-grid waza-feature-grid-three">
+            <article className="waza-feature-card"><span className="waza-feature-icon"><GraduationCap /></span><h3>For learners</h3><p>Structured learning, worked examples and practice activities that support independent study.</p></article>
+            <article className="waza-feature-card"><span className="waza-feature-icon"><Users /></span><h3>For teachers</h3><p>A digital learning environment with a dedicated teacher registration pathway and role-based access.</p></article>
+            <article className="waza-feature-card"><span className="waza-feature-icon"><Building /></span><h3>For education communities</h3><p>A platform built around Junior Secondary learning areas and the Kenyan CBE context.</p></article>
+          </div>
+        </section>
+      )}
 
       {/* Self-Registration Modal */}
       {showSelfRegisterModal && (

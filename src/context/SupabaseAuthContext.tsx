@@ -56,10 +56,13 @@ export const SupabaseAuthProvider: React.FC<{ children: React.ReactNode }> = ({ 
     // Map Supabase User + Profile row to UserAccount retrieving role strictly from the profiles table (bypassing JWT claims)
   const mapSupabaseProfileToAccount = (sbUser: User, profileData?: any): UserAccount => {
     let roleVal: Role = 'learner';
-    if (profileData?.role && ['learner', 'teacher', 'admin', 'super_admin'].includes(profileData.role)) {
-      roleVal = profileData.role as Role;
-    } else {
-      roleVal = 'learner';
+    // Prefer the database profile. If its read is temporarily unavailable, use only
+    // Supabase-managed app_metadata as a trusted fallback, never user-editable metadata.
+    const appMetadataRole = sbUser.app_metadata?.role;
+    const isTrustedStaffRole = appMetadataRole === 'teacher' || appMetadataRole === 'admin' || appMetadataRole === 'super_admin';
+    const trustedRole = isTrustedStaffRole ? appMetadataRole : (profileData?.role || appMetadataRole);
+    if (trustedRole && ['learner', 'teacher', 'admin', 'super_admin'].includes(trustedRole)) {
+      roleVal = trustedRole as Role;
     }
 
     return {
@@ -108,10 +111,47 @@ export const SupabaseAuthProvider: React.FC<{ children: React.ReactNode }> = ({ 
         .eq('id', sbUser.id)
         .maybeSingle();
 
-      if (error || !profile || !profile.role) {
+      if (error) {
+        // Never upsert guessed defaults after a profile read error. Doing so risks
+        // overwriting a privileged role with the learner default during sign-in.
+        console.error('Could not read the authenticated profile:', error.message);
+        const trustedRole = sbUser.app_metadata?.role;
+        if (trustedRole && ['teacher', 'admin', 'super_admin'].includes(trustedRole)) {
+          const fallback = mapSupabaseProfileToAccount(sbUser, {
+            id: sbUser.id,
+            role: trustedRole,
+            full_name: sbUser.user_metadata?.full_name || sbUser.email?.split('@')[0] || 'User',
+            email: sbUser.email || '',
+            is_active: true,
+          });
+          setCurrentUserAccount(fallback);
+          return fallback;
+        }
+        setCurrentUserAccount(null);
+        return null;
+      }
+
+      if (!profile) {
+        // RLS can hide a profile row from a newly authenticated account. A
+        // Supabase-managed app_metadata staff role is trusted and must never be
+        // replaced with the learner default during sign-in.
+        const trustedAppRole = sbUser.app_metadata?.role;
+        if (trustedAppRole === 'teacher' || trustedAppRole === 'admin' || trustedAppRole === 'super_admin') {
+          const trustedAccount = mapSupabaseProfileToAccount(sbUser, {
+            id: sbUser.id,
+            role: trustedAppRole,
+            full_name: sbUser.user_metadata?.full_name || sbUser.email?.split('@')[0] || 'User',
+            email: sbUser.email || '',
+            is_active: true,
+          });
+          setCurrentUserAccount(trustedAccount);
+          return trustedAccount;
+        }
+
+        // A missing profile without a trusted staff role is provisioned as a learner.
         const defaultProfile = {
           id: sbUser.id,
-          role: sbUser.email?.includes('admin') ? 'admin' : sbUser.email?.includes('teacher') ? 'teacher' : 'learner',
+          role: 'learner',
           full_name: sbUser.user_metadata?.full_name || sbUser.email?.split('@')[0] || 'User',
           email: sbUser.email || '',
           grade: sbUser.user_metadata?.grade || 7,
@@ -123,13 +163,17 @@ export const SupabaseAuthProvider: React.FC<{ children: React.ReactNode }> = ({ 
           .select('*')
           .maybeSingle();
 
-        if (!upsertError && upserted) {
-          profile = upserted;
-        } else {
-          const fallback = mapSupabaseProfileToAccount(sbUser, defaultProfile);
-          setCurrentUserAccount(fallback);
-          return fallback;
+        if (upsertError || !upserted) {
+          console.error('Could not provision the learner profile:', upsertError?.message);
+          setCurrentUserAccount(null);
+          return null;
         }
+        profile = upserted;
+      }
+
+      if (!profile.role) {
+        setCurrentUserAccount(null);
+        return null;
       }
 
       if (profile && profile.is_active === false) {
@@ -419,7 +463,7 @@ export const SupabaseAuthProvider: React.FC<{ children: React.ReactNode }> = ({ 
       return { success: false, error: 'Enter a valid email address.' };
     }
     const redirectTo = typeof window !== 'undefined'
-      ? new URL('/?teacherReset=1', window.location.origin).toString()
+      ? new URL('/set-password', window.location.origin).toString()
       : undefined;
     const { error } = await supabase.auth.resetPasswordForEmail(cleanEmail, { redirectTo });
     if (error) {

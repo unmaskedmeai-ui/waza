@@ -1079,7 +1079,7 @@ export const SuperAdminViews: React.FC<SuperAdminViewsProps> = ({
   };
 
   return (
-    <div data-super-admin-dashboard className="space-y-5 animate-in fade-in duration-300">
+    <div data-super-admin-dashboard data-active-tab={activeTab} className="sa-workspace space-y-7 animate-in fade-in duration-300">
       {/* Toast */}
       {toastMsg && (
         <div className="fixed bottom-6 right-6 z-50 bg-[#0F172A] text-white px-5 py-3 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 animate-in slide-in-from-bottom-5">
@@ -1092,7 +1092,7 @@ export const SuperAdminViews: React.FC<SuperAdminViewsProps> = ({
       {(activeTab === 'overview' ||
         !['learners', 'subscription_audit', 'revenue_funnel', 'operations', 'active_sessions', 'content', 'billing', 'governance', 'audit_logs'].includes(activeTab)) && (
         <div className="space-y-6 super-admin-overview-content">
-          <div className="waza-card super-admin-overview-hero px-4 py-2.5 sm:px-5 sm:py-3 bg-gradient-to-r from-blue-700 via-indigo-600 to-violet-700 text-white rounded-2xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="sa-page-header waza-card super-admin-overview-hero px-5 py-4 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-white font-bold text-[11px] tracking-wider border border-white/25 shrink-0">
                 <Shield className="w-3.5 h-3.5 text-cyan-300" />
@@ -1322,7 +1322,7 @@ export const SuperAdminViews: React.FC<SuperAdminViewsProps> = ({
       {/* PLATFORM LEARNER DIRECTORY */}
       {activeTab === 'learners' && (
         <div className="space-y-6">
-          <div className="waza-card super-admin-overview-hero px-4 py-2.5 sm:px-5 sm:py-3 bg-gradient-to-r from-blue-700 via-indigo-600 to-violet-700 text-white rounded-2xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="sa-page-header waza-card super-admin-overview-hero px-5 py-4 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-white font-bold text-[11px] tracking-wider border border-white/25 shrink-0">
                 <GraduationCap className="w-3.5 h-3.5 text-cyan-300" />
@@ -1502,7 +1502,7 @@ export const SuperAdminViews: React.FC<SuperAdminViewsProps> = ({
       {activeTab === 'subscription_audit' && (
         <div className="space-y-6 animate-in fade-in duration-300">
           {/* Compact Top Strip with Only Necessities */}
-          <div className="waza-card super-admin-overview-hero px-4 py-2.5 sm:px-5 sm:py-3 bg-gradient-to-r from-blue-700 via-indigo-600 to-violet-700 text-white rounded-2xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="sa-page-header waza-card super-admin-overview-hero px-5 py-4 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
               <span className="text-[11px] px-2.5 py-0.5 rounded-full bg-white/20 text-cyan-200 font-bold uppercase tracking-wider border border-white/25 shrink-0">
                 Compliance Ledger
@@ -1666,7 +1666,7 @@ export const SuperAdminViews: React.FC<SuperAdminViewsProps> = ({
       {/* 3. OPERATIONS & STAFF (Faculty: Admin or Teacher) */}
       {activeTab === 'operations' && (
         <div className="space-y-6">
-          <div className="waza-card super-admin-overview-hero px-4 py-2.5 sm:px-5 sm:py-3 bg-gradient-to-r from-blue-700 via-indigo-600 to-violet-700 text-white rounded-2xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="sa-page-header waza-card super-admin-overview-hero px-5 py-4 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-white font-bold text-[11px] tracking-wider border border-white/25 shrink-0">
                 <Briefcase className="w-3.5 h-3.5 text-cyan-300" />
@@ -1896,7 +1896,7 @@ export const SuperAdminViews: React.FC<SuperAdminViewsProps> = ({
       {/* 4. LIVE ACTIVE SESSIONS & REALTIME TELEMETRY */}
       {activeTab === 'active_sessions' && (
         <div className="space-y-6">
-          <div className="waza-card super-admin-overview-hero px-4 py-2.5 sm:px-5 sm:py-3 bg-gradient-to-r from-blue-700 via-indigo-600 to-violet-700 text-white rounded-2xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="sa-page-header waza-card super-admin-overview-hero px-5 py-4 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-white font-bold text-[11px] tracking-wider border border-white/25 shrink-0">
                 <Activity className="w-3.5 h-3.5 text-emerald-300" />
@@ -2219,7 +2219,7 @@ export const SuperAdminViews: React.FC<SuperAdminViewsProps> = ({
       {/* 6. BILLING & SUBSCRIPTION PLANS */}
       {activeTab === 'billing' && (
         <div className="space-y-6">
-          <div className="waza-card super-admin-overview-hero px-4 py-2.5 sm:px-5 sm:py-3 bg-gradient-to-r from-blue-700 via-indigo-600 to-violet-700 text-white rounded-2xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="sa-page-header waza-card super-admin-overview-hero px-5 py-4 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-white font-bold text-[11px] tracking-wider border border-white/25 shrink-0">
                 <CreditCard className="w-3.5 h-3.5 text-emerald-300" />
@@ -2461,7 +2461,7 @@ export const SuperAdminViews: React.FC<SuperAdminViewsProps> = ({
       {/* 7. AI ENGINE GOVERNANCE & DIRECT API KEY PASTE */}
       {activeTab === 'governance' && (
         <div className="space-y-6">
-          <div className="waza-card super-admin-overview-hero px-4 py-2.5 sm:px-5 sm:py-3 bg-gradient-to-r from-blue-700 via-indigo-600 to-violet-700 text-white rounded-2xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="sa-page-header waza-card super-admin-overview-hero px-5 py-4 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-white font-bold text-[11px] tracking-wider border border-white/25 shrink-0">
                 <Settings className="w-3.5 h-3.5 text-indigo-300" />
@@ -2662,7 +2662,7 @@ export const SuperAdminViews: React.FC<SuperAdminViewsProps> = ({
       {/* 9. AUDIT & SECURITY LOGS */}
       {activeTab === 'audit_logs' && (
         <div className="space-y-6">
-          <div className="waza-card super-admin-overview-hero px-4 py-2.5 sm:px-5 sm:py-3 bg-gradient-to-r from-blue-700 via-indigo-600 to-violet-700 text-white rounded-2xl shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="sa-page-header waza-card super-admin-overview-hero px-5 py-4 sm:px-7 sm:py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
               <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/20 text-white font-bold text-[11px] tracking-wider border border-white/25 shrink-0">
                 <Shield className="w-3.5 h-3.5 text-cyan-300" />
