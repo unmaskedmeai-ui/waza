@@ -2242,3 +2242,41 @@ body:has(.super-admin-theme) { background: #f0f4fc !important; }
     min-width: 680px;
   }
 }
+
+
+/* Shared title treatment for Super Admin tools rendered outside SuperAdminViews. */
+.super-admin-theme .super-admin-main .sa-page-header {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 112px;
+  padding: 24px 28px !important;
+  border: 1px solid rgba(255,255,255,.16) !important;
+  border-radius: 22px !important;
+  background: linear-gradient(112deg,#102A56 0%,#123D73 52%,#175CD3 100%) !important;
+  box-shadow: 0 14px 34px rgba(16,42,86,.15) !important;
+}
+.super-admin-theme .super-admin-main .sa-page-header h1,
+.super-admin-theme .super-admin-main .sa-page-header p,
+.super-admin-theme .super-admin-main .sa-page-header span { color: #ffffff !important; }
+.super-admin-theme .super-admin-main .sa-page-header p,
+.super-admin-theme .super-admin-main .sa-page-header span { color: #DCEBFF !important; }
+.super-admin-theme .super-admin-main .sa-page-header::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 340px;
+  height: 340px;
+  right: -110px;
+  top: -210px;
+  border: 1px solid rgba(255,255,255,.13);
+  border-radius: 50%;
+  box-shadow: 0 0 0 34px rgba(255,255,255,.035),0 0 0 72px rgba(255,255,255,.025);
+}
+@media (max-width: 640px) {
+  .super-admin-theme .super-admin-main .sa-page-header {
+    min-height: 96px;
+    padding: 18px !important;
+    border-radius: 17px !important;
+  }
+}
