@@ -94,7 +94,7 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-50 flex h-[68px] items-center justify-between border-b border-[#d9b76b]/40 bg-[#071321] px-2.5 text-white shadow-lg sm:h-[88px] sm:px-6 lg:px-7" style={{ backgroundColor: '#071321', backgroundImage: 'none', color: '#ffffff', borderBottomColor: 'rgba(217,183,107,0.4)' }}>
+      <header className={`fixed inset-x-0 top-0 z-50 flex h-[68px] items-center justify-between px-2.5 sm:h-[88px] sm:px-6 lg:px-7 ${currentRole === 'super_admin' ? 'border-b border-[#dce7f5] bg-white text-[#102a56] shadow-[0_4px_18px_rgba(16,42,86,0.07)]' : 'border-b border-[#d9b76b]/40 bg-[#071321] text-white shadow-lg'}`} style={currentRole === 'super_admin' ? { backgroundColor: '#ffffff', backgroundImage: 'none', color: '#102a56', borderBottomColor: '#dce7f5' } : { backgroundColor: '#071321', backgroundImage: 'none', color: '#ffffff', borderBottomColor: 'rgba(217,183,107,0.4)' }}>
         {/* Zone 1: Brand & Context */}
         <div className="flex items-center gap-2.5">
           <button
