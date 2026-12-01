@@ -331,9 +331,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({
   }
 
   return (
-    <div className="min-h-screen min-h-[100dvh] w-full waza-hero-grid flex flex-col justify-start sm:justify-between p-4 sm:p-8 font-sans antialiased text-[#0B192C] overflow-y-auto overscroll-y-contain">
+    <div className="waza-auth-page min-h-screen min-h-[100dvh] w-full waza-hero-grid flex flex-col justify-start sm:justify-between p-4 sm:p-8 font-sans antialiased text-[#0B192C] overflow-y-auto overscroll-y-contain">
       {/* Top Header Bar */}
-      <div className="relative z-40 max-w-7xl mx-auto w-full flex items-center justify-between pb-2">
+      <div className="waza-auth-header relative z-40 max-w-7xl mx-auto w-full flex items-center justify-between pb-2">
         <button
           type="button"
           onClick={onBackToHome}
@@ -369,9 +369,21 @@ export const LoginPage: React.FC<LoginPageProps> = ({
         </div>
       </div>
 
-      {/* Main Form Container */}
-      <div className="relative z-30 max-w-md w-full mx-auto my-4 sm:my-auto py-4 shrink-0">
-        <div className="waza-card p-6 sm:p-8 bg-white/96 backdrop-blur-2xl shadow-2xl shadow-blue-950/20 border border-white/95 rounded-3xl space-y-5">
+      {/* Balanced sign-in layout with role-aware guidance and the existing secure form. */}
+      <div className="waza-auth-layout relative z-30 max-w-7xl w-full mx-auto my-4 sm:my-auto">
+        <aside className="waza-auth-aside" aria-label="WazaSchool learning platform">
+          <div className="waza-auth-aside-top"><span className="waza-auth-kicker">WazaSchool learning platform</span><span className="waza-auth-seal"><Shield /></span></div>
+          <h2>{portal === 'administration' ? 'A secure space for school leadership.' : selectedRole === 'teacher' ? 'Support every learner with clearer insight.' : 'Build confidence, one concept at a time.'}</h2>
+          <p>{portal === 'administration' ? 'Access the authorised administration workspace for platform and school operations.' : selectedRole === 'teacher' ? 'Sign in to your teacher workspace to guide learning, review progress and support your classes.' : 'Continue your learning journey with curriculum-aligned lessons, guided practice and progress tracking.'}</p>
+          <div className="waza-auth-benefits">
+            <div><span><BookOpen /></span><div><strong>Curriculum-led learning</strong><small>Junior Secondary, Grades 7–9</small></div></div>
+            <div><span><Sparkles /></span><div><strong>Guided explanations</strong><small>Work through ideas with clarity</small></div></div>
+            <div><span><Shield /></span><div><strong>Protected account access</strong><small>Role-based WazaSchool workspaces</small></div></div>
+          </div>
+          <div className="waza-auth-aside-foot"><span className="waza-auth-orbit" /><span>Learn with purpose. Progress with confidence.</span></div>
+        </aside>
+        <div className="waza-auth-form-wrap relative z-30 max-w-md w-full mx-auto py-4 shrink-0">
+        <div className="waza-auth-card waza-card p-6 sm:p-8 bg-white/96 backdrop-blur-2xl shadow-2xl shadow-blue-950/20 border border-white/95 rounded-3xl space-y-5">
           <div className="text-center space-y-1.5">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EBF4FE] text-[#0066CC] font-bold text-xs tracking-wider border border-[#D5E8FD]">
               <Sparkles className="w-3.5 h-3.5 text-amber-500 fill-amber-400" />
@@ -613,6 +625,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
             )}
           </div>
         </div>
+        </div>
       </div>
 
       {/* Self-Registration Modal */}
@@ -630,7 +643,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       {portal === 'client' && <TeacherSelfRegisterModal isOpen={showTeacherRegisterModal} onClose={() => setShowTeacherRegisterModal(false)} />}
 
       {/* Footer Notice */}
-      <div className="relative z-40 max-w-md mx-auto text-center text-xs text-slate-400 pt-2">
+      <div className="waza-auth-footer relative z-40 max-w-7xl mx-auto text-center text-xs text-slate-400 pt-2">
         WazaSchool CBE Online School · Secure Tenant Isolation
       </div>
     </div>
